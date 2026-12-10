@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>window.BIZ=/*BIZ*/{"name": "JD Plumbing and Heating (Manchester) Limited", "area": "Manchester", "postcode": "", "phone": "0161 359 9199", "tel": "+441613599199", "rating": 4.8, "reviews": 204, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
+<script>window.BIZ=/*BIZ*/{"maps": "https://www.google.com/maps/search/?api=1&query=JD+Plumbing+and+Heating+%28Manchester%29+Limited+Manchester", "name": "JD Plumbing and Heating (Manchester) Limited", "area": "Manchester", "postcode": "", "phone": "0161 359 9199", "tel": "+441613599199", "rating": 4.8, "reviews": 204, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
 <script>if (window.BIZ && window.BIZ.mockup) document.documentElement.classList.add("is-mockup");</script>
 <title>Kettleby &amp; Daughter · Plumbing &amp; Heating, South Manchester</title>
 <meta name="description" content="Family-run plumbing and heating engineers in Levenshulme, Manchester. 24/7 emergency call-outs, boiler repairs and servicing, leak repairs, radiators and bathroom fitting. Gas Safe registered, fixed prices, 12-month guarantee.">
@@ -182,7 +182,6 @@ p { margin: 0; text-wrap: pretty; }
 .hero-sub { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
 .hero-sub .btn { flex: 1 1 auto; }
 .hero-sub .note { font-size: 0.9375rem; color: var(--on-dark); }
-.hero-photo-note { position: absolute; right: var(--gutter); top: 22px; font-size: 0.8125rem; color: oklch(0.92 0.005 255); background: oklch(0.19 0.012 255 / 0.62); padding: 5px 10px; border-radius: 6px; }
 
 /* ---------- Tick band (attached to the hero) ---------- */
 .ticks { background: var(--ink); color: var(--white); border-top: 1px solid var(--ink-line); }
@@ -191,7 +190,6 @@ p { margin: 0; text-wrap: pretty; }
 .ticks .tick { flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--copper); display: grid; place-items: center; margin-top: 1px; }
 .ticks b { font-weight: 500; display: block; }
 .ticks small { display: block; color: var(--on-dark); font-size: 0.8125rem; margin-top: 2px; }
-.ticks .sample-tag { margin: 14px 0 0; }
 
 /* ---------- Sections ---------- */
 section { padding: 72px 0; }
@@ -223,7 +221,6 @@ section { padding: 72px 0; }
 .tile-foot .from { font-size: 0.9375rem; color: var(--muted); }
 .tile-foot .from b { font-size: 1.375rem; font-weight: 500; color: var(--ink); letter-spacing: -0.02em; }
 .tile .stretched::after { content: ""; position: absolute; inset: 0; }
-.tile .photo-note { position: absolute; left: 12px; top: 12px; background: var(--ink); color: var(--white); font-size: 0.75rem; padding: 4px 9px; border-radius: 6px; }
 
 /* Price list */
 .prices { margin-top: 64px; display: grid; gap: 28px; }
@@ -341,9 +338,13 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
 .review.feature blockquote { font-size: clamp(1.4rem, 1.05rem + 1.6vw, 2.1rem); font-weight: 300; line-height: 1.25; letter-spacing: -0.025em; color: var(--white); }
 .review-sum { margin-top: 26px; font-size: 0.9375rem; color: var(--on-dark); }
 .review-sum strong { color: var(--white); font-weight: 500; }
-.google-card { grid-column: 1 / -1; max-width: 680px; flex-direction: row; align-items: center; gap: 18px; }
+.google-card { grid-column: 1 / -1; max-width: 680px; align-items: flex-start; gap: 12px; padding: 26px 24px; }
+.google-card .g-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--copper-light); font-weight: 500; text-decoration: none; }
+.google-card .g-link:hover { color: var(--white); text-decoration: underline; }
+.engineers { margin-top: 24px; max-width: 60ch; color: var(--muted); font-size: 1.0625rem; }
+.engineers b { color: var(--ink); font-weight: 500; }
 .google-card .g-star { flex: none; width: 54px; height: 54px; border-radius: 50%; background: var(--copper); color: var(--white); display: grid; place-items: center; }
-.google-card p { font-size: 1.0625rem; color: oklch(0.92 0.005 255); }
+.google-card p { font-size: 1.125rem; color: oklch(0.92 0.005 255); }
 .google-card b { font-size: 1.375rem; font-weight: 500; color: var(--white); }
 
 /* FAQ + hours */
@@ -392,8 +393,6 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
 /* Mock-up mode */
 [hidden] { display: none !important; }
 .is-mockup [data-demo-only] { display: none !important; }
-.sample-tag { display: inline-block; margin: 0 0 14px; padding: 4px 10px; border-radius: 6px; border: 1px dashed var(--copper); background: var(--copper-wash); color: var(--copper-deep); font-size: 0.8125rem; font-weight: 500; line-height: 1.35; }
-.sample-tag.on-dark { background: var(--ink-2); color: var(--copper-light); border-color: var(--copper-light); }
 
 /* ---------- Larger screens ---------- */
 @media (min-width: 560px) {
@@ -477,7 +476,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     <a href="../../#demos" data-demo-only>← All demos</a>
     <span class="demo-text" data-demo-only>Demo website by Gunjan Chhetri · This could be your business</span>
     <a class="get" href="../../#contact" data-demo-only>Get one like this →</a>
-    <span class="demo-text mock-text" data-mock-only hidden>Mock-up for <span data-biz="name">Kettleby &amp; Daughter</span> by Gunjan Chhetri · Not the official <span data-biz="name">Kettleby &amp; Daughter</span> website. Photos, prices and opening hours are samples. <a class="get" href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></span>
+    <span class="demo-text mock-text" data-mock-only hidden>Mock-up for <span data-biz="name">Kettleby &amp; Daughter</span> by Gunjan Chhetri · Not the official <span data-biz="name">Kettleby &amp; Daughter</span> website · Example text, photos, prices and hours <a class="get" href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></span>
   </div>
 </div>
 
@@ -529,17 +528,15 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
         </div>
       </div>
     </div>
-    <p class="hero-photo-note" data-mock-only hidden>Sample photo</p>
   </section>
 
   <div class="ticks" role="region" aria-label="Why you can trust us">
     <div class="wrap">
-      <p class="sample-tag on-dark" data-mock-only hidden>Sample: your promises go here</p>
       <ul>
-        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><b>Gas Safe registered</b><small><span data-demo-only>Registration No. 000000</span><span data-mock-only hidden>Sample: your Gas Safe number</span></small></span></li>
-        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><b>Fully insured</b><small><span data-demo-only>£5m public liability</span><span data-mock-only hidden>Sample: your cover</span></small></span></li>
-        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><b>Fixed prices</b><small><span data-demo-only>Agreed before we pick up a tool</span><span data-mock-only hidden>Sample: how you price</span></small></span></li>
-        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><b><span data-demo-only>12-month guarantee</span><span data-mock-only hidden>Guarantee</span></b><small><span data-demo-only>On every job, parts and labour</span><span data-mock-only hidden>Sample: your guarantee</span></small></span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><span data-demo-only><b>Gas Safe registered</b><small>Registration No. 000000</small></span><span data-mock-only hidden><b>Local engineers</b><small>Plumbing and heating in <span data-biz="area-or">Manchester</span></small></span></span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><span data-demo-only><b>Fully insured</b><small>£5m public liability</small></span><span data-mock-only hidden><b>Quick replies</b><small>We call or text you back</small></span></span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><b>Fixed prices</b><small>Agreed before we pick up a tool</small></span></li>
+        <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><span><span data-demo-only><b>12-month guarantee</b><small>On every job, parts and labour</small></span><span data-mock-only hidden><b>Tidy work</b><small>We clean up as we go</small></span></span></li>
       </ul>
     </div>
   </div>
@@ -547,12 +544,17 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
   <section class="statement" aria-label="Our promise">
     <div class="wrap">
       <p class="big" data-demo-only>A family firm that <strong>answers the phone</strong>, turns up when it says, and fixes it for the price it quoted.</p>
-      <p class="big" data-mock-only hidden>Plumbing and heating in <span data-biz="area-or">Manchester</span>, from <strong data-biz="name">Kettleby &amp; Daughter</strong>.</p>
-      <p class="sample-tag" data-mock-only hidden style="margin-top:36px">Sample: your promises go here</p>
-      <ul class="promise" aria-label="Our promises">
+      <p class="big" data-mock-only hidden>Local plumbing and heating that <strong>answers the phone</strong>, turns up when it says, and agrees the price before any work starts.</p>
+      <p class="engineers" data-mock-only hidden><b>Our engineers</b> look after boilers, leaks, radiators and bathrooms across <span data-biz="area-or">Manchester</span>, and treat every home like their own.</p>
+      <ul class="promise" aria-label="Our promises" data-demo-only>
         <li><b>90 min</b><span><strong>Emergency response</strong>or the call-out’s free</span></li>
         <li><b>£0</b><span><strong>Surprises</strong>Fixed price agreed before we start</span></li>
         <li><b>12 mo</b><span><strong>Guarantee</strong>On all parts and labour</span></li>
+      </ul>
+      <ul class="promise" aria-label="Our promises" data-mock-only hidden>
+        <li><b>Fast</b><span><strong>Emergency call-outs</strong>We pick up and get moving quickly</span></li>
+        <li><b>Fixed</b><span><strong>Clear prices</strong>Agreed before any work starts</span></li>
+        <li><b>Tidy</b><span><strong>Careful work</strong>Dust sheets down, mess cleared away</span></li>
       </ul>
     </div>
   </section>
@@ -561,12 +563,11 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     <div class="wrap">
       <div class="sec-head">
         <h2 id="services-title">Plumbing and heating, properly done</h2>
-        <p data-demo-only>From a 2am burst pipe to a new bathroom: one team, written prices, and the same engineers you’ll see again next year.</p><p data-mock-only hidden>From emergency call-outs to new bathrooms: what you do, with a starting price for each.</p>
+        <p data-demo-only>From a 2am burst pipe to a new bathroom: one team, written prices, and the same engineers you’ll see again next year.</p><p data-mock-only hidden>From emergency call-outs to new bathrooms, with a clear starting price for every job.</p>
       </div>
       <div class="tiles">
         <article class="tile big">
           <div class="tile-img"><img src="../../demos/plumber/img/detail.jpg" width="1400" height="933" loading="lazy" alt="Close-up of hands tightening a brass fitting on copper pipework with a spanner."></div>
-          <span class="photo-note" data-mock-only hidden>Sample photo</span>
           <div class="tile-body">
             <h3>Emergency plumbing</h3>
             <p>Burst pipes, leaks you can’t stop, no water or no heating. Ring and a real engineer talks you through the stopcock while they’re on the way.</p>
@@ -575,7 +576,6 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
         </article>
         <article class="tile">
           <div class="tile-img"><img src="../../demos/plumber/img/boiler.jpg" width="1400" height="933" loading="lazy" alt="A heating engineer servicing an open wall-mounted boiler, checking the readings on a flue gas analyser."></div>
-          <span class="photo-note" data-mock-only hidden>Sample photo</span>
           <div class="tile-body">
             <h3>Boilers</h3>
             <p>Annual services, breakdowns and repairs on all the common makes.</p>
@@ -584,7 +584,6 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
         </article>
         <article class="tile">
           <div class="tile-img"><img src="../../demos/plumber/img/sink.jpg" width="1400" height="933" loading="lazy" alt="A plumber kneeling under a kitchen sink, tightening a copper pipe joint, tools laid out on a dust sheet."></div>
-          <span class="photo-note" data-mock-only hidden>Sample photo</span>
           <div class="tile-body">
             <h3>Leaks and radiators</h3>
             <p>Dripping joints, weeping valves, cold radiators and new ones fitted.</p>
@@ -596,16 +595,15 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
       <div class="prices" id="prices">
         <div class="prices-head">
           <h3>Honest prices, written down</h3>
-          <p data-demo-only>Every price starts from here and is fixed before work begins. If it turns out to be a bigger job, we stop and ask you first. Always.</p><p data-mock-only hidden>Clear starting prices, so customers know roughly what a job costs before they call.</p>
+          <p data-demo-only>Every price starts from here and is fixed before work begins. If it turns out to be a bigger job, we stop and ask you first. Always.</p><p data-mock-only hidden>Starting prices for common jobs, so you know roughly what to expect. We confirm a fixed price before any work starts.</p>
         </div>
         <div>
-          <p class="sample-tag" data-mock-only hidden>Sample prices: yours go here</p>
           <ul class="rate-card">
             <li class="rate">
               <h4>Emergency call-out</h4>
               <p class="price"><small>from</small><b>£85</b></p>
               <p>First hour on site, day or night.</p>
-              <p><span class="tag"><span data-demo-only>24/7 · usually with you in 60–90 min</span><span data-mock-only hidden>Sample: your response time</span></span></p>
+              <p><span class="tag"><span data-demo-only>24/7 · usually with you in 60–90 min</span><span data-mock-only hidden>Emergencies put first</span></span></p>
             </li>
             <li class="rate">
               <h4>Boiler service</h4>
@@ -633,7 +631,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
               <p>Strip-out to final silicone, one team, one fixed quote.</p>
             </li>
           </ul>
-          <p class="rate-foot" data-demo-only><strong>Landlord gas safety certificate (CP12): £65.</strong> Prices include VAT. Pay by card on the day, no deposit for repairs.</p><p class="rate-foot" data-mock-only hidden>Sample prices. Your own prices, what’s included and how customers pay go here.</p>
+          <p class="rate-foot" data-demo-only><strong>Landlord gas safety certificate (CP12): £65.</strong> Prices include VAT. Pay by card on the day, no deposit for repairs.</p><p class="rate-foot" data-mock-only hidden>Prices are a guide and include VAT. Every job gets a fixed price, agreed with you before we start.</p>
         </div>
       </div>
     </div>
@@ -646,12 +644,11 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     <div class="bath-panel-wrap">
       <div class="bath-panel">
         <h2 id="bath-title">Bathrooms, done by the people who’ll still answer the phone</h2>
-        <p data-demo-only>This one’s in a terrace in Levenshulme: walk-in shower, bath kept for the kids, finished in nine working days. We do around twenty a year, and we don’t subcontract the plumbing.</p><p data-mock-only hidden>Sample photo. Your own finished bathrooms go here, with how you work from the first visit to the final clean.</p>
-        <p class="sample-tag on-dark" style="margin:22px 0 0" data-mock-only hidden>Sample: your process goes here</p>
+        <p data-demo-only>This one’s in a terrace in Levenshulme: walk-in shower, bath kept for the kids, finished in nine working days. We do around twenty a year, and we don’t subcontract the plumbing.</p><p data-mock-only hidden>From the first visit to the final clean, we plan your new bathroom with you and fit it with care. One team, one fixed quote, no surprises.</p>
         <ol class="bath-steps">
           <li><span><b>Free visit and measure</b>We come round, listen, and tell you honestly what your budget gets.</span></li>
           <li><span><b>One fixed quote, in writing</b>Labour, materials and making good, itemised.</span></li>
-          <li><span><b>Fitted in 7 to 10 days</b>A working toilet every night, tidied up each day.</span></li>
+          <li><span data-demo-only><b>Fitted in 7 to 10 days</b>A working toilet every night, tidied up each day.</span><span data-mock-only hidden><b>Fitted with care</b>A working toilet every night, tidied up each day.</span></li>
         </ol>
         <a class="btn btn-copper" href="#quote">Arrange a free bathroom visit <svg class="chev" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
       </div>
@@ -666,11 +663,10 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
           <p data-demo-only>Tell us what’s going on. A photo helps a lot. Ruth reads every request herself and replies the same day.</p><p data-mock-only hidden>Tell us what’s going on. A photo helps a lot.</p>
         </div>
         <h3 id="next-title" style="margin-bottom:12px">What happens next</h3>
-        <p class="sample-tag" data-mock-only hidden>Sample: your process goes here</p>
         <ol class="next-steps" aria-labelledby="next-title">
-          <li><span class="n" aria-hidden="true">01</span><span><b>We call or text you back</b><p>Same day, usually within the hour during office hours.</p></span></li>
+          <li><span class="n" aria-hidden="true">01</span><span><b>We call or text you back</b><p data-demo-only>Same day, usually within the hour during office hours.</p><p data-mock-only hidden>As soon as we can, at a time that suits you.</p></span></li>
           <li><span class="n" aria-hidden="true">02</span><span><b>You get a fixed price</b><p>From your photo, or after a free visit for bigger jobs.</p></span></li>
-          <li><span class="n" aria-hidden="true">03</span><span><b>We turn up when we say</b><p>A text with a photo of your engineer when they set off.</p></span></li>
+          <li><span class="n" aria-hidden="true">03</span><span><b>We turn up when we say</b><p data-demo-only>A text with a photo of your engineer when they set off.</p><p data-mock-only hidden>And we keep you posted if anything changes.</p></span></li>
         </ol>
         <div class="or-call">
           <p>Water coming through the ceiling? Don’t fill in a form.</p>
@@ -754,7 +750,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
       <div>
         <div class="sec-head">
           <h2 id="areas-title"><span data-demo-only>Based in Levenshulme, covering South Manchester</span><span data-mock-only hidden>Based in <span data-biz="area-full">Manchester</span></span></h2>
-          <p data-demo-only>Short drives are why we’re quick. Our vans stay within about 20 minutes of the M19 yard, day and night.</p><p data-mock-only hidden>Customers check in seconds whether you cover their street.</p>
+          <p data-demo-only>Short drives are why we’re quick. Our vans stay within about 20 minutes of the M19 yard, day and night.</p><p data-mock-only hidden>Plumbing and heating across <span data-biz="area-or">Manchester</span> and the neighbouring areas. Check your postcode below.</p>
         </div>
         <div class="checker">
           <h3 id="check-title">Do we cover you?</h3>
@@ -769,7 +765,6 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
       </div>
       <div>
         <h3 class="visually-hidden">Areas we cover</h3>
-        <p class="sample-tag" data-mock-only hidden>Sample areas: the places you cover go here</p>
         <ul class="area-list">
           <li>Levenshulme <span>M19</span></li>
           <li>Burnage <span>M19</span></li>
@@ -801,7 +796,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
         </ul>
         <figure class="van">
           <img src="../../demos/plumber/img/van.jpg" width="1200" height="800" loading="lazy" alt="A clean dark van parked on a red-brick terraced street on a bright morning.">
-          <figcaption><span data-demo-only>Stocked with common boiler parts, so most jobs are done in one visit</span><span data-mock-only hidden>Sample photo</span></figcaption>
+          <figcaption data-demo-only>Stocked with common boiler parts, so most jobs are done in one visit</figcaption>
         </figure>
       </div>
     </div>
@@ -811,7 +806,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     <div class="wrap">
       <div class="sec-head">
         <h2 id="reviews-title">What our neighbours say</h2>
-        <p data-demo-only>Real jobs, real streets. We ask every customer for a review once the work’s done.</p><p data-mock-only hidden>What customers say about <span data-biz="name">Kettleby &amp; Daughter</span>.</p>
+        <p data-demo-only>Real jobs, real streets. We ask every customer for a review once the work’s done.</p><p data-mock-only hidden>What customers say about <span data-biz="name">Kettleby &amp; Daughter</span> on Google.</p>
       </div>
       <div class="reviews">
         <figure class="review feature" data-demo-only>
@@ -845,8 +840,9 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
           <figcaption><b>Pat O.</b> · Sale, M33</figcaption>
         </figure>
         <figure class="review google-card" data-mock-only hidden>
-          <span class="g-star" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.6-5 4.5 1.5 6.7L12 17l-6 3.5 1.5-6.7-5-4.5 6.6-.6z"/></svg></span>
-          <p id="google-line">Your Google reviews appear here.</p>
+          <div class="stars" id="google-stars" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.6-5 4.5 1.5 6.7L12 17l-6 3.5 1.5-6.7-5-4.5 6.6-.6z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.6-5 4.5 1.5 6.7L12 17l-6 3.5 1.5-6.7-5-4.5 6.6-.6z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.6-5 4.5 1.5 6.7L12 17l-6 3.5 1.5-6.7-5-4.5 6.6-.6z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.6-5 4.5 1.5 6.7L12 17l-6 3.5 1.5-6.7-5-4.5 6.6-.6z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6.2 6.6.6-5 4.5 1.5 6.7L12 17l-6 3.5 1.5-6.7-5-4.5 6.6-.6z"/></svg></div>
+          <p id="google-line"></p>
+          <a class="g-link" id="google-link" href="#" target="_blank" rel="noopener">Read the reviews on Google →</a>
         </figure>
       </div>
       <p class="review-sum" data-demo-only data-rating-line><strong><span data-biz="rating">4.9</span> out of 5</strong> from <span data-biz="reviews">312</span> local reviews.</p>
@@ -857,44 +853,42 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     <div class="wrap faq-grid">
       <div class="faq">
         <div class="sec-head"><h2 id="faq-title">Questions people ask us</h2></div>
-        <p class="sample-tag" data-mock-only hidden>Sample questions: your answers go here</p>
         <details open>
           <summary><span class="q">How quickly can you get to me in an emergency?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p data-demo-only>We aim to be with you within 90 minutes anywhere on our patch, and it’s often under an hour. If we can’t make 90 minutes, we tell you on the phone and the call-out charge is waived.</p><p data-mock-only hidden>Sample answer: your emergency response times go here.</p></div>
+          <div class="answer"><p data-demo-only>We aim to be with you within 90 minutes anywhere on our patch, and it’s often under an hour. If we can’t make 90 minutes, we tell you on the phone and the call-out charge is waived.</p><p data-mock-only hidden>As quickly as we can. Ring us and we’ll tell you honestly when we can be with you, and talk you through making things safe in the meantime.</p></div>
         </details>
         <details>
           <summary><span class="q">Do you charge a call-out fee?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p data-demo-only>Emergency visits are from £85 and that includes the first hour on site. For planned work there’s no call-out charge: you just pay the fixed price we agree.</p><p data-mock-only hidden>Sample answer: your call-out charges go here.</p></div>
+          <div class="answer"><p data-demo-only>Emergency visits are from £85 and that includes the first hour on site. For planned work there’s no call-out charge: you just pay the fixed price we agree.</p><p data-mock-only hidden>We’ll explain any call-out charge on the phone before we set off. For planned work, we agree a fixed price with you first.</p></div>
         </details>
         <details>
-          <summary><span class="q">Are you Gas Safe registered?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p data-demo-only>Yes. Kettleby &amp; Daughter is Gas Safe registered, No. 000000, and both Frank and Ruth carry their Gas Safe ID cards. Ask to see them, we won’t mind.</p><p data-mock-only hidden>Sample answer: your Gas Safe registration number goes here.</p></div>
+          <summary><span class="q"><span data-demo-only>Are you Gas Safe registered?</span><span data-mock-only hidden>Will you show ID when you arrive?</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer"><p data-demo-only>Yes. Kettleby &amp; Daughter is Gas Safe registered, No. 000000, and both Frank and Ruth carry their Gas Safe ID cards. Ask to see them, we won’t mind.</p><p data-mock-only hidden>Of course. Ask to see ID when we arrive. A good engineer will always be happy to show it.</p></div>
         </details>
         <details>
           <summary><span class="q">Water is leaking right now. What should I do?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p>Turn off the stopcock (usually under the kitchen sink, sometimes by the front door or in a downstairs loo). If water is near electrics, switch off at the fuse box. Then ring us on <a href="tel:+441614960723" data-tel><span data-biz="phone">0161 496 0723</span></a> and we’ll talk you through the rest.</p></div>
+          <div class="answer"><p id="stopcock-answer">Turn off the stopcock (usually under the kitchen sink, sometimes by the front door or in a downstairs loo). If water is near electrics, switch off at the fuse box. Then ring us on <a href="tel:+441614960723" data-tel><span data-biz="phone">0161 496 0723</span></a> and we’ll talk you through the rest.</p></div>
         </details>
         <details>
           <summary><span class="q">Which boilers do you work on?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p data-demo-only>All the common gas combi, system and regular boilers found in Manchester homes. We carry the parts that fail most, so most repairs are finished on the first visit.</p><p data-mock-only hidden>Sample answer: the boilers you work on go here.</p></div>
+          <div class="answer"><p data-demo-only>All the common gas combi, system and regular boilers found in Manchester homes. We carry the parts that fail most, so most repairs are finished on the first visit.</p><p data-mock-only hidden>The common gas combi, system and regular boilers found in homes around here. Tell us the make and model when you get in touch and we’ll let you know.</p></div>
         </details>
         <details>
           <summary><span class="q">How do I pay?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p data-demo-only>Card or bank transfer when the job is finished. There’s no deposit for repairs. Bathrooms are paid in three stages, agreed in writing up front.</p><p data-mock-only hidden>Sample answer: how customers pay you goes here.</p></div>
+          <div class="answer"><p data-demo-only>Card or bank transfer when the job is finished. There’s no deposit for repairs. Bathrooms are paid in three stages, agreed in writing up front.</p><p data-mock-only hidden>We agree how and when you pay before any work starts, so there are no surprises at the end.</p></div>
         </details>
         <details>
-          <summary><span class="q">What does <span data-demo-only>the 12-month guarantee</span><span data-mock-only hidden>your guarantee</span> cover?</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="answer"><p data-demo-only>Every part we fit and the work we do. If something we fixed goes wrong within a year, we come back and put it right free of charge. New boilers also carry the manufacturer’s own warranty.</p><p data-mock-only hidden>Sample answer: what your guarantee covers goes here.</p></div>
+          <summary><span class="q"><span data-demo-only>What does the 12-month guarantee cover?</span><span data-mock-only hidden>Do you stand by your work?</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer"><p data-demo-only>Every part we fit and the work we do. If something we fixed goes wrong within a year, we come back and put it right free of charge. New boilers also carry the manufacturer’s own warranty.</p><p data-mock-only hidden>Yes. If something we fixed isn’t right, tell us and we’ll come back and sort it.</p></div>
         </details>
       </div>
 
       <aside class="hours" aria-labelledby="hours-title">
         <h2 id="hours-title">When to reach us</h2>
-        <p class="sample-tag on-dark" style="margin:12px 0 0" data-mock-only hidden>Sample hours</p>
         <div class="always">
           <span class="pilot" aria-hidden="true" data-demo-only></span>
           <span data-demo-only><b>Emergencies: 24/7</b><span>Nights, weekends, Christmas Day. Same number.</span></span>
-          <span data-mock-only hidden><b>Emergencies</b><span>Sample: your emergency cover goes here.</span></span>
+          <span data-mock-only hidden><b>Emergencies</b><span>Ring us. If we can’t come straight away, we’ll say so.</span></span>
         </div>
         <table>
           <caption>Office and planned work</caption>
@@ -920,7 +914,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
       <div>
         <h2>Need a plumber<span data-demo-only> tonight</span>?</h2>
         <a class="big-tel" href="tel:+441614960723" data-tel><span data-biz="phone">0161 496 0723</span></a>
-        <p style="margin-top:10px"><span data-demo-only>Family-run since 1998. Frank and Ruth Kettleby, Levenshulme.</span><span data-mock-only hidden>Plumbing and heating in <span data-biz="area-or">Manchester</span>.</span></p>
+        <p style="margin-top:10px"><span data-demo-only>Family-run since 1998. Frank and Ruth Kettleby, Levenshulme.</span><span data-mock-only hidden>Local plumbing and heating in <span data-biz="area-or">Manchester</span>. Our engineers are a phone call away.</span></p>
       </div>
       <div>
         <h3>Services</h3>
@@ -942,7 +936,7 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
       </div>
     </div>
     <p class="legal" data-demo-only>© <span id="yr">2026</span> Kettleby &amp; Daughter Ltd (a fictional business). A demo website by Gunjan Chhetri. <a href="../../#contact">Get one like this →</a></p>
-    <p class="legal" data-mock-only hidden>Mock-up made by Gunjan Chhetri for <span data-biz="name">Kettleby &amp; Daughter</span>. Not affiliated with or endorsed by <span data-biz="name">Kettleby &amp; Daughter</span>.</p>
+    <p class="legal" data-mock-only hidden>Mock-up made by Gunjan Chhetri for <span data-biz="name">Kettleby &amp; Daughter</span>. Not affiliated with or endorsed by <span data-biz="name">Kettleby &amp; Daughter</span>. Text, photos, prices and hours are examples.</p>
   </div>
 </footer>
 
@@ -983,6 +977,36 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', phone ? 'Call ' + phone : 'Get in touch');
   });
   if (!hasRating) document.querySelectorAll('[data-rating-line]').forEach(function (el) { el.hidden = true; });
+  if (!phone) {
+    // No phone number: every call action becomes a quote request instead.
+    var QUOTE = 'Get a free quote';
+    document.querySelectorAll('.head-tel, .or-call, .hero-sub .btn, .call-bar .btn-ghost-dark').forEach(function (el) { el.hidden = true; });
+    document.querySelectorAll('a[data-tel]').forEach(function (a) { a.href = '#quote'; if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', QUOTE); });
+    var hc = document.querySelector('.head-call');
+    hc.querySelector('svg').style.display = 'none';
+    hc.querySelector('.word').textContent = 'Get a quote';
+    var cb = document.querySelector('.call-big');
+    cb.querySelector('.ring').hidden = true;
+    cb.querySelector('.label').textContent = 'Tell us what’s wrong';
+    cb.querySelector('.number').textContent = QUOTE;
+    document.querySelector('.big-tel').textContent = QUOTE;
+    var bar = document.querySelector('.call-bar');
+    bar.style.gridTemplateColumns = '1fr';
+    bar.querySelector('.btn-copper svg').style.display = 'none';
+    bar.querySelector('[data-biz="call-label"]').textContent = QUOTE;
+    document.querySelectorAll('.tile .text-link[data-tel]').forEach(function (a) { a.firstChild.textContent = 'Get a quote '; });
+    document.querySelector('.emergency-nudge').textContent = 'If water is leaking now, turn off the stopcock (usually under the kitchen sink), then send this request and we’ll get back to you as soon as we can.';
+    document.querySelector('#hero-title em').textContent = 'We can help.';
+    document.querySelectorAll('.hero-sub').forEach(function (el) { el.hidden = true; });
+    var areaOr = vals['area-or'];
+    document.querySelector('.hero-lede [data-mock-only]').innerHTML = '<strong>' + esc(bizName) + '</strong> sorts plumbing and heating in ' + esc(areaOr) + '. Tell us what’s wrong and we’ll get back to you quickly.';
+    var st = document.querySelector('.statement p.big[data-mock-only] strong'); if (st) st.textContent = 'gets back to you quickly';
+    document.querySelector('.tile.big .tile-body p').textContent = 'Burst pipes, leaks you can’t stop, no water or no heating. Tell us what’s happened and we’ll get back to you as soon as we can.';
+    var q1 = document.querySelector('#faq details .answer [data-mock-only]'); if (q1) q1.textContent = 'As quickly as we can. Send a request marked Emergency and we’ll tell you honestly when we can be with you.';
+    var em = document.querySelector('.hours .always [data-mock-only] span'); if (em) em.textContent = 'Send a request marked Emergency and we’ll be in touch as soon as we can.';
+    var fl = document.querySelector('.site-foot p [data-mock-only]'); if (fl) fl.textContent = 'Local plumbing and heating in ' + areaOr + '. Send us a request any time.';
+    document.getElementById('stopcock-answer').textContent = 'Turn off the stopcock (usually under the kitchen sink, sometimes by the front door or in a downstairs loo). If water is near electrics, switch off at the fuse box. Then send us a quote request marked Emergency and we’ll get back to you as soon as we can.';
+  }
   var brand = document.querySelector('.brand');
   brand.setAttribute('aria-label', bizName + ', home');
   if (bizName.length > 22) brand.classList.add('is-long');
@@ -992,11 +1016,23 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     document.querySelector('meta[name="description"]').setAttribute('content',
       bizName + ': plumbing and heating in ' + areaFull + '. Emergency call-outs, boiler repairs and servicing, leak repairs, radiators and bathroom fitting.');
     document.querySelectorAll('[data-mock-only]').forEach(function (el) { el.hidden = false; });
-    document.getElementById('google-line').innerHTML = hasRating
-      ? '<b>★ ' + esc(B.rating) + '</b> from ' + esc(B.reviews) + ' Google reviews. Your newest reviews appear here automatically.'
-      : 'Your Google reviews appear here.';
+    var maps = String(B.maps || '').trim();
+    if (!/^https:\/\//i.test(maps)) maps = '';
+    var gLine = document.getElementById('google-line');
+    var gLink = document.getElementById('google-link');
+    if (maps) gLink.href = maps; else gLink.hidden = true;
+    if (hasRating) {
+      gLine.innerHTML = '<b>' + esc(B.rating) + ' out of 5</b> from ' + esc(B.reviews) + ' Google reviews';
+    } else if (maps) {
+      gLine.hidden = true;
+      document.getElementById('google-stars').hidden = true;
+      gLink.textContent = 'See what customers say on Google →';
+    } else {
+      document.getElementById('reviews').hidden = true;
+      document.querySelectorAll('a[href="#reviews"]').forEach(function (a) { a.hidden = true; });
+    }
   }
-  var phoneLink = '<a href="' + (phone ? 'tel:' + esc(tel) : '#quote') + '">' + esc(vals.phone) + '</a>';
+  var phoneLink = phone ? ' or call <a href="tel:' + esc(tel) + '">' + esc(phone) + '</a>' : '';
 
   var now = new Date();
   var day = now.getDay();
@@ -1052,12 +1088,12 @@ fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
     if (!m) { out.innerHTML = '<p class="huh">That doesn’t look like a postcode. Try the first part, like <b>M20</b> or <b>SK4</b>.</p>'; return; }
     var outward = m[1];
     if (MOCK) {
-      out.innerHTML = '<p class="huh"><span><b>Sample checker.</b> On your site, this answers from the postcodes you cover, for example “Yes, we cover ' + outward + '.”</span></p>';
+      out.innerHTML = '<p class="huh"><span><b>Thanks.</b> Give us a ring or send a quote request and we’ll confirm we can get to ' + outward + '.</span></p>';
       return;
     }
     // A full postcode like M202AB can be ambiguous; trust the inward split.
     if (covered.indexOf(outward) > -1) {
-      out.innerHTML = '<p class="yes">' + tick + '<span><b>Yes, we cover ' + outward + '.</b> That’s ' + names[outward] + ', usually 20 minutes or less from our yard. <a href="#quote">Get a quote</a> or call ' + phoneLink + '.</span></p>';
+      out.innerHTML = '<p class="yes">' + tick + '<span><b>Yes, we cover ' + outward + '.</b> That’s ' + names[outward] + ', usually 20 minutes or less from our yard. <a href="#quote">Get a quote</a>' + phoneLink + '.</span></p>';
     } else {
       out.innerHTML = '<p class="no">' + cross + '<span><b>Sorry, ' + outward + ' is outside our patch.</b> We’d rather not keep you waiting. Ring us anyway and we’ll happily recommend a good local firm we trust.</span></p>';
     }

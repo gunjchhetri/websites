@@ -8,6 +8,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote_plus
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://gunjchhetri.github.io/websites/mockups/"
@@ -64,7 +65,9 @@ class Lead:
         area, postcode = self.area_and_postcode()
         display, tel = self.phones()
         ig = (self.raw.get("instagram") or "").split("instagram.com/")[-1].strip("/")
+        query = quote_plus(f"{self.name} {self.raw.get('address') or 'Manchester'}")
         return {
+            "maps": f"https://www.google.com/maps/search/?api=1&query={query}",
             "name": self.name, "area": area, "postcode": postcode, "phone": display, "tel": tel,
             "rating": self.raw.get("rating"), "reviews": self.raw.get("reviews") or None,
             "instagram": ig, "mockup": True,

@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<script>window.BIZ=/*BIZ*/{"name": "Salon Magic Mirror", "area": "Manchester city centre", "postcode": "M1", "phone": "0161 883 7480", "tel": "+441618837480", "rating": 4.8, "reviews": 342, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
+<script>window.BIZ=/*BIZ*/{"maps": "https://www.google.com/maps/search/?api=1&query=Salon+Magic+Mirror+Unit+B4%2C+City+Tower%2C+Mosley+St%2C+Manchester+M1+4BT", "name": "Salon Magic Mirror", "area": "Manchester city centre", "postcode": "M1", "phone": "0161 883 7480", "tel": "+441618837480", "rating": 4.8, "reviews": 342, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hollin Hair Studio · West Didsbury, Manchester</title>
 <meta name="description" content="Hollin Hair Studio in West Didsbury: cuts, colour, balayage and blow-dries. See real free times and book your stylist online in under a minute.">
@@ -263,7 +263,11 @@ figure { margin: 0; }
 .rev figcaption { color: var(--ink-2); font-size: 0.875rem; margin-top: auto; }
 .rev figcaption b { color: var(--ink); font-weight: 600; }
 .rev-mock { margin: 0 auto; padding: 36px 28px; border-radius: 4px; background: var(--mist); font-size: 1.125rem; max-width: 640px; }
-.rev-mock b { font-family: var(--display); font-weight: 400; font-size: 2.5rem; display: block; line-height: 1.1; margin-bottom: 8px; }
+.rev-mock { display: grid; justify-items: center; gap: 6px; }
+.rev-mock .stars { color: var(--brass-ink); font-size: 1.25rem; letter-spacing: 3px; }
+.rev-mock b { font-family: var(--display); font-weight: 400; font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.1; }
+.rev-mock span { color: var(--ink-2); }
+.rev-mock .rev-link { margin-top: 12px; font-weight: 700; font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink); text-underline-offset: 6px; min-height: 44px; display: inline-flex; align-items: center; }
 
 /* ---------- Instagram band ---------- */
 .band { position: relative; color: var(--ivory); text-align: center; padding: 120px 0; isolation: isolate; overflow: hidden; background: var(--night); }
@@ -309,6 +313,7 @@ figure { margin: 0; }
 /* ---------- Mobile action bar ---------- */
 .m-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky); display: grid; grid-template-columns: 1fr 1.6fr; gap: 10px; padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); background: oklch(0.99 0.003 140 / .96); box-shadow: 0 -10px 28px -14px oklch(0.2 0.02 152 / .4); }
 .m-bar .btn { min-height: 52px; }
+.m-bar:has(> a[hidden]) { grid-template-columns: 1fr; }
 @media (min-width: 900px) { .m-bar { display: none; } }
 
 /* ---------- Booking dialog ---------- */
@@ -412,7 +417,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     <a class="get" href="../../#contact">Get one like this →</a>
   </div>
   <div class="wrap mock-bar" data-mock-show hidden>
-    <p>Mock-up for <b data-biz="name">Hollin Hair Studio</b> by Gunjan Chhetri · Not the official <span data-biz="name">Hollin Hair Studio</span> website. Photos, prices and opening hours are samples. <a class="get" href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></p>
+    <p>Mock-up for <b data-biz="name">Hollin Hair Studio</b> by Gunjan Chhetri · Not the official <span data-biz="name">Hollin Hair Studio</span> website · Example text, photos, prices and hours <a class="get" href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></p>
   </div>
 </div>
 
@@ -430,13 +435,13 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
           <b id="logoName">Hollin</b><small id="logoTag">Hair studio</small>
         </a>
         <div class="head-cta">
-          <a class="head-call" href="tel:+441614960347" data-biz-tel data-biz="phone">0161 496 0347</a>
+          <a class="head-call" href="tel:+441614960347" data-biz-tel data-biz-if="phone" data-biz="phone">0161 496 0347</a>
           <button class="btn btn-outline btn-sm" type="button" data-book>Book</button>
         </div>
       </div>
     </header>
     <div class="hero-media">
-      <img id="heroImg" src="../../demos/salon/img/hero.jpg" width="1500" height="1000" data-mock-alt="Sample photo: a client with long, softly waved honey-brown hair in a salon chair at golden hour" alt="A client with long, softly waved honey-brown hair in a velvet chair at Hollin, golden hour light from the window" fetchpriority="high">
+      <img id="heroImg" src="../../demos/salon/img/hero.jpg" width="1500" height="1000" data-mock-alt="A client with long, softly waved honey-brown hair in a velvet salon chair at golden hour" alt="A client with long, softly waved honey-brown hair in a velvet chair at Hollin, golden hour light from the window" fetchpriority="high">
     </div>
     <div class="wrap hero-inner">
       <p class="label where" data-biz="areaPc">West Didsbury, M20</p>
@@ -448,7 +453,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
         <button class="btn btn-ivory" type="button" data-book>Book online</button>
         <a class="btn btn-outline" href="#services">See the prices</a>
       </div>
-      <p class="next-free" id="nextFree" data-mock="Book online any time, day or night"><span class="dot" aria-hidden="true"></span><span>Next free cut: <strong>checking…</strong></span></p>
+      <p class="next-free" id="nextFree" data-mock="Walk-ins welcome when we can, or book online any time"><span class="dot" aria-hidden="true"></span><span>Next free cut: <strong>checking…</strong></span></p>
       <div class="hero-meta">
         <span data-biz-if="rating"><span class="stars" aria-hidden="true">★★★★★</span> <span data-biz="ratingLine">4.9 from 212 reviews</span></span>
         <a href="tel:+441614960347" data-biz-tel data-biz-if="phone">Call <span data-biz="phone">0161 496 0347</span></a>
@@ -465,10 +470,10 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
 
   <section class="intro" aria-label="About the studio">
     <div class="wrap">
-      <p class="statement" data-mock="A neighbourhood salon in {areaOr}. &lt;em&gt;Your story goes here&lt;/em&gt;: what you do best and why people keep coming back.">A small two-chair studio for cuts and colour that look as good at <em>week ten</em> as they do on the day.</p>
+      <p class="statement" data-mock="A friendly neighbourhood salon in {areaOr}, for cuts and colour that feel like &lt;em&gt;you&lt;/em&gt;, every single visit.">A small two-chair studio for cuts and colour that look as good at <em>week ten</em> as they do on the day.</p>
       <div class="offer-line">
-        <p data-mock="&lt;b&gt;Sample offer.&lt;/b&gt; Your new-client offer goes here, like 20% off a first visit."><b>New to <span data-biz="short">Hollin</span>?</b> 20% off your first visit, Tuesday to Thursday.</p>
-        <a href="#" data-book data-offer data-mock="See how booking works →">Claim it when you book →</a>
+        <p data-mock="&lt;b&gt;New here?&lt;/b&gt; Book online in a minute and tell us what you have in mind. We always talk it through before we start."><b>New to <span data-biz="short">Hollin</span>?</b> 20% off your first visit, Tuesday to Thursday.</p>
+        <a href="#" data-book data-offer data-mock="Book your first visit →">Claim it when you book →</a>
       </div>
     </div>
   </section>
@@ -477,7 +482,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     <div class="wrap">
       <div class="sec-head split">
         <h2 id="svc-h">Services <em>&amp;</em> prices</h2>
-        <p data-mock="Tap any service to see how online booking works. These services, times and prices are samples: yours go here.">Every appointment starts with a proper chat about what you want. Prices start from the figure shown and depend on length and thickness; we always confirm before we begin.</p>
+        <p data-mock="Every visit starts with a proper chat about what you want. Prices start from the figure shown and depend on length and thickness, and we always confirm before we begin.">Every appointment starts with a proper chat about what you want. Prices start from the figure shown and depend on length and thickness; we always confirm before we begin.</p>
       </div>
       <div class="cards">
         <article class="card">
@@ -517,7 +522,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     <div class="wrap">
       <div class="sec-head split">
         <h2 id="team-h">Meet the <em>team</em></h2>
-        <p data-mock="Your team goes here, with a photo of each stylist and what they do best. Clients can book whoever suits them.">Three of us, each with a thing we're a bit obsessive about. Book whoever suits your hair, or let us match you.</p>
+        <p data-mock="A small, friendly team who love what we do. Book whoever suits your hair, or let us match you with the right stylist.">Three of us, each with a thing we're a bit obsessive about. Book whoever suits your hair, or let us match you.</p>
       </div>
       <div class="team-grid" id="teamGrid"></div>
     </div>
@@ -527,7 +532,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     <div class="wrap">
       <div class="sec-head split">
         <h2 id="work-h">Recent <em>work</em></h2>
-        <p data-mock="Your before-and-afters and recent work go here. Drag the slider to compare.">Soft, low-maintenance colour that still looks good at week ten. Drag the slider to see a before and after.</p>
+        <p data-mock="Soft, low-maintenance colour and cuts that still look good weeks later. Drag the slider to see a before and after.">Soft, low-maintenance colour that still looks good at week ten. Drag the slider to see a before and after.</p>
       </div>
       <div class="work-grid">
         <figure class="ba">
@@ -540,16 +545,16 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
             <label class="sr" for="baRange">Before and after comparison: how much of the after photo to show</label>
             <input type="range" id="baRange" min="0" max="100" value="50">
           </div>
-          <figcaption data-mock="Sample photo">Hand-painted balayage with a gloss toner, by Ellie. 3 hours.</figcaption>
+          <figcaption data-mock="Hand-painted balayage with a gloss toner.">Hand-painted balayage with a gloss toner, by Ellie. 3 hours.</figcaption>
         </figure>
         <div class="work-side">
           <figure>
             <div class="shot wide"><img src="../../demos/salon/img/blowdry.jpg" width="1400" height="933" alt="A stylist finishing a client's long brown hair with a round-brush blow-dry" loading="lazy"></div>
-            <figcaption data-mock="Sample photo">The bouncy blow-dry. Ask for it before a night out.</figcaption>
+            <figcaption data-mock="A bouncy blow-dry, ready for a night out.">The bouncy blow-dry. Ask for it before a night out.</figcaption>
           </figure>
           <figure>
             <div class="shot wide"><img src="../../demos/salon/img/interior.jpg" width="1400" height="933" alt="The studio in the afternoon: green velvet chairs, plants and the shop window" loading="lazy"></div>
-            <figcaption data-mock="Sample photo">Tea, decent biscuits and a window seat if you're early.</figcaption>
+            <figcaption data-mock="A quiet afternoon in the salon.">Tea, decent biscuits and a window seat if you're early.</figcaption>
           </figure>
         </div>
       </div>
@@ -588,7 +593,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     <img src="../../demos/salon/img/interior.jpg" width="1400" height="933" alt="" loading="lazy">
     <div class="wrap">
       <h2>Follow the <em>studio</em></h2>
-      <p data-mock="Your latest work, straight from Instagram: &lt;b&gt;@{instagram}&lt;/b&gt;">New colour, fresh cuts and the odd biscuit on Instagram: <b>@<span data-biz="instagram">hollinhairstudio</span></b></p>
+      <p data-mock="Fresh colour, new cuts and a look behind the chair on Instagram: &lt;b&gt;@{instagram}&lt;/b&gt;">New colour, fresh cuts and the odd biscuit on Instagram: <b>@<span data-biz="instagram">hollinhairstudio</span></b></p>
     </div>
   </div>
 
@@ -599,7 +604,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
         <p>Pick a service, a stylist and a time that suits you. It takes under a minute, day or night.</p>
         <div class="row">
           <button class="btn btn-ink" type="button" data-book>Book online</button>
-          <a class="btn btn-ink-outline" href="tel:+441614960347" data-biz-tel data-biz-label="Call {name} on {phone}" aria-label="Call Hollin on 0161 496 0347">Call us</a>
+          <a class="btn btn-ink-outline" href="tel:+441614960347" data-biz-tel data-biz-if="phone" data-biz-label="Call {name} on {phone}" aria-label="Call Hollin on 0161 496 0347">Call us</a>
         </div>
         <div class="map" aria-hidden="true">
           <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
@@ -616,8 +621,8 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
       </div>
       <div class="place find">
         <h3 data-biz="areaFull">West Didsbury, Manchester M20</h3>
-        <p data-mock="Find us in {areaOr}. Directions, parking and transport details go here.">Just off Burton Road, between the bakery and the bike shop. Five minutes' walk from West Didsbury tram stop, with free on-street parking after 6pm.</p>
-        <a class="call-big" href="tel:+441614960347" data-biz-tel data-biz="phone">0161 496 0347</a>
+        <p data-mock="You'll find us in {areaOr}. Get in touch if you need directions or parking tips, and we'll help you find us.">Just off Burton Road, between the bakery and the bike shop. Five minutes' walk from West Didsbury tram stop, with free on-street parking after 6pm.</p>
+        <a class="call-big" href="tel:+441614960347" data-biz-tel data-biz-if="phone" data-biz="phone">0161 496 0347</a>
         <dl>
           <div data-mock="hide"><dt>Email</dt><dd>hello@hollinhair.co.uk</dd></div>
           <div data-biz-if="instagram"><dt>Instagram</dt><dd>@<span data-biz="instagram">hollinhairstudio</span></dd></div>
@@ -625,7 +630,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
           <div data-mock="hide"><dt>Access</dt><dd>Step-free entrance and a quiet chair by the window if you'd rather not be on show.</dd></div>
         </dl>
         <table class="hours" id="hours">
-          <caption>Opening hours <span class="sample" data-mock-show hidden>Sample hours</span></caption>
+          <caption>Opening hours</caption>
           <tbody>
             <tr data-d="1"><th scope="row">Monday</th><td class="closed">Closed</td></tr>
             <tr data-d="2"><th scope="row">Tuesday</th><td>9:00am – 6:00pm</td></tr>
@@ -646,13 +651,13 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     <p class="brand" data-biz="name">Hollin Hair Studio</p>
     <div class="cols">
       <p><span data-biz="areaFull">West Didsbury, Manchester M20</span><span data-biz-if="phone"> · <a href="tel:+441614960347" data-biz-tel data-biz="phone">0161 496 0347</a></span></p>
-      <p data-mock="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}.">A fictional business for a demo website. © 2026</p>
+      <p data-mock="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}. Text, photos, prices and hours are examples.">A fictional business for a demo website. © 2026</p>
     </div>
   </div>
 </footer>
 
 <div class="m-bar">
-  <a class="btn btn-line" href="tel:+441614960347" data-biz-tel data-biz-label="Call {name} on {phone}" aria-label="Call Hollin on 0161 496 0347">
+  <a class="btn btn-line" href="tel:+441614960347" data-biz-tel data-biz-if="phone" data-biz-label="Call {name} on {phone}" aria-label="Call Hollin on 0161 496 0347">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call
   </a>
   <button class="btn btn-green" type="button" data-book>Book online</button>
@@ -743,6 +748,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
   const TEL = has(B.tel) ? String(B.tel).replace(/[^\d+]/g, "") : PHONE ? "+44" + PHONE.replace(/\D/g, "").replace(/^0/, "") : "";
   const RATING = has(B.rating) && !isNaN(+B.rating) ? (+B.rating).toFixed(1) : "";
   const REVIEWS = has(B.reviews) && !isNaN(+B.reviews) ? String(+B.reviews) : "";
+  const MAPS = has(B.maps) && /^https?:\/\//i.test(String(B.maps).trim()) ? String(B.maps).trim() : "";
   const INSTA = has(B.instagram) ? String(B.instagram).replace(/^@/, "").trim() : "";
   const BV = {
     name: NAME, short: SHORT,
@@ -787,10 +793,16 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
       ? "Mock-up website for " + NAME + (AREA ? " in " + AREA : "") + ": services, prices and online booking. Not the official website."
       : NAME + " in " + BV.areaOr + ": cuts, colour, balayage and blow-dries. See real free times and book your stylist online in under a minute.";
     if (MOCK) {
-      $("#revMock").innerHTML = RATING
-        ? `<b>★ ${esc(RATING)}</b>${REVIEWS ? "from " + esc(REVIEWS) + " Google reviews. " : "on Google. "}Your newest reviews appear here automatically.`
-        : "Your Google reviews appear here.";
-      STAFF.forEach((st, i) => { st.name = st.full = "Stylist " + (i + 1); st.role = "Stylist"; st.bio = "Their specialities go here."; st.tags = []; });
+      const link = MAPS ? `<a class="rev-link" href="${esc(MAPS)}" target="_blank" rel="noopener">${RATING ? "Read the reviews on Google" : "See what customers say on Google"} →</a>` : "";
+      if (RATING) $("#revMock").innerHTML = `<span class="stars" aria-hidden="true">★★★★★</span><b>${esc(RATING)} out of 5</b><span>${REVIEWS ? "from " + esc(REVIEWS) + " Google reviews" : "on Google"}</span>${link}`;
+      else if (MAPS) $("#revMock").innerHTML = link;
+      else $(".reviews").hidden = true;
+      const ROLES = {
+        siobhan: ["Senior stylist", "our senior stylist", "Precision cuts, restyles and curly hair, with plenty of time to talk through what suits you."],
+        tom: ["Stylist", "our stylist", "Short cuts, men's grooming and blow-dries that last all weekend."],
+        ellie: ["Colour specialist", "our colour specialist", "Balayage, highlights and soft, lived-in colour that grows out gently."],
+      };
+      STAFF.forEach(st => { const r = ROLES[st.id]; st.name = st.full = r[0]; st.ref = r[1]; st.role = ""; st.bio = r[2]; });
     }
   })();
 
@@ -851,7 +863,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
   const groups = $("#svcGroups");
   groups.innerHTML = CATS.map(c => `
     <div class="svc-group" id="${c.gid}">
-      <h3>${esc(c.name)} ${MOCK ? `<span class="sample">Sample prices: yours go here</span>` : `<small>${SERVICES.filter(s => s.cat === c.id).length} services</small>`}</h3>
+      <h3>${esc(c.name)} <small>${SERVICES.filter(s => s.cat === c.id).length} services</small></h3>
       <ul class="svc-list">${SERVICES.filter(s => s.cat === c.id).map(s => `
         <li><button class="svc on-light" type="button" data-book data-svc="${s.id}" aria-label="Book ${esc(s.name)}, ${dur(s.mins)}, ${s.from === 0 ? "free" : (s.exact ? "" : "from ") + "£" + s.from}">
           <span class="n">${esc(s.name)}</span>
@@ -867,14 +879,13 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     const nf = nextFree(canDo(st, cbd) ? cbd : svcById("blow"), st.id);
     return `
     <article class="person">
-      <div class="ph"><img src="${st.img}" width="800" height="1000" alt="${MOCK ? "Sample photo of a stylist" : esc(st.full) + ", " + esc(st.role.toLowerCase()) + ", smiling in the studio"}" loading="lazy"></div>
-      ${MOCK ? `<p class="sample-cap">Sample photo</p>` : ""}
+      <div class="ph"><img src="${st.img}" width="800" height="1000" alt="${MOCK ? esc(st.full) + ", smiling in the salon" : esc(st.full) + ", " + esc(st.role.toLowerCase()) + ", smiling in the studio"}" loading="lazy"></div>
       <h3>${esc(st.full)}</h3>
-      <p class="role">${esc(st.role)}</p>
+      ${st.role ? `<p class="role">${esc(st.role)}</p>` : ""}
       <p class="bio">${esc(st.bio)}</p>
       ${st.tags.length ? `<ul class="tags" aria-label="Specialties">${st.tags.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
       <div class="foot">
-        <button class="btn btn-green btn-sm" type="button" data-book data-staff="${st.id}">Book with ${esc(st.name)}</button>
+        <button class="btn btn-green btn-sm" type="button" data-book data-staff="${st.id}">${MOCK ? "Book an appointment" : "Book with " + esc(st.name)}</button>
         ${nf && !MOCK ? `<span class="nf">Next free: <b>${fmtDayShort(nf.d)}, ${fmtT(nf.t)}</b></span>` : ""}
       </div>
     </article>`;
@@ -958,11 +969,11 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
 
   function paneService() {
     const st = S.staff && S.staff !== "any" ? staffById(S.staff) : null;
-    return `<h3>${st ? "What would you like with " + esc(st.name) + "?" : "What are you booking?"}</h3>` + CATS.map(c => `
+    return `<h3>${st ? "What would you like with " + esc(st.ref || st.name) + "?" : "What are you booking?"}</h3>` + CATS.map(c => `
       <p class="bk-cat">${esc(c.name)}</p>
       ${SERVICES.filter(s => s.cat === c.id).map(s => { const no = st && !canDo(st, s); return `
         <button class="opt on-light" type="button" data-pick-svc="${s.id}" aria-pressed="${S.svc === s.id}" ${no ? "disabled" : ""}>
-          <span class="grow"><span class="t">${esc(s.name)}</span><span class="s">${no ? "Not offered by " + esc(st.name) : dur(s.mins)}</span></span>
+          <span class="grow"><span class="t">${esc(s.name)}</span><span class="s">${no ? "Not offered by " + esc(st.ref || st.name) : dur(s.mins)}</span></span>
           <span class="pr">${s.exact || s.from === 0 ? "" : "from "}${money(s.from)}</span>
         </button>`; }).join("")}`).join("");
   }
@@ -978,11 +989,11 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
       const nf = nextFree(svc, st.id);
       return `<button class="opt on-light" type="button" data-pick-staff="${st.id}" aria-pressed="${S.staff === st.id}">
         <img class="av" src="${st.img}" alt="" width="52" height="52">
-        <span class="grow"><span class="t">${esc(st.full)}</span><span class="s">${MOCK ? "Stylist" : esc(st.tags.slice(0, 2).join(" · ")) + "<br>" + (nf ? "Next free: " + fmtDayShort(nf.d) + ", " + fmtT(nf.t) : "Fully booked for three weeks")}</span></span>
+        <span class="grow"><span class="t">${esc(st.full)}</span><span class="s">${MOCK ? esc(st.tags.slice(0, 2).join(" · ")) : esc(st.tags.slice(0, 2).join(" · ")) + "<br>" + (nf ? "Next free: " + fmtDayShort(nf.d) + ", " + fmtT(nf.t) : "Fully booked for three weeks")}</span></span>
       </button>`;
     }).join("");
     const cant = STAFF.filter(s => !canDo(s, svc));
-    if (cant.length) html += `<p class="s" style="font-size:.875rem;color:var(--ink-2);margin-top:12px">${esc(cant.map(c => c.name).join(" and "))} ${cant.length > 1 ? "don't" : "doesn't"} do this service.</p>`;
+    if (cant.length) html += `<p class="s" style="font-size:.875rem;color:var(--ink-2);margin-top:12px">${MOCK ? "Only the stylists above offer this service." : esc(cant.map(c => c.name).join(" and ")) + (cant.length > 1 ? " don't" : " doesn't") + " do this service."}</p>`;
     return html;
   }
   function paneTime() {
@@ -1023,7 +1034,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
           <span class="err" id="ePhone"></span></div>
         <div class="field"><label for="fNotes">Anything we should know? <span style="font-weight:400;color:var(--ink-2)">(optional)</span></label>
           <textarea id="fNotes" name="notes" placeholder="e.g. last coloured 8 weeks ago, bringing a photo">${esc(S.notes)}</textarea></div>
-        <label class="check"><input type="checkbox" id="fNew" ${S.isNew ? "checked" : ""}><span><b>${MOCK ? "I'm a new client" : "I'm new to " + esc(SHORT)}</b><br><span style="color:var(--ink-2);font-size:.9375rem">${MOCK ? "Your new-client offer can show here." : "20% off your first visit, Tuesday to Thursday."}</span></span></label>
+        <label class="check"><input type="checkbox" id="fNew" ${S.isNew ? "checked" : ""}><span><b>${"I'm new to " + esc(SHORT)}</b><br><span style="color:var(--ink-2);font-size:.9375rem">${MOCK ? "Let us know and we'll leave time for a proper chat first." : "20% off your first visit, Tuesday to Thursday."}</span></span></label>
       </form>`;
   }
   function priceLine() {
@@ -1040,13 +1051,13 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
     return `<h3>Check it's all right</h3>
       <dl class="summary">
         <div><dt>Service</dt><dd>${esc(svc.name)}</dd></div>
-        <div><dt>Stylist</dt><dd>${esc(who.full)}${S.staff === "any" ? " (first free)" : ""}</dd></div>
+        <div><dt>Stylist</dt><dd>${esc(who.ref ? who.ref.charAt(0).toUpperCase() + who.ref.slice(1) : who.full)}${S.staff === "any" ? " (first free)" : ""}</dd></div>
         <div><dt>When</dt><dd>${fmtDayLong(S.day)}<br>${fmtT(S.time)} – ${fmtT(end)}</dd></div>
         <div><dt>Price</dt><dd>${priceLine()}</dd></div>
         <div><dt>Name</dt><dd>${esc(S.name)}</dd></div>
         <div><dt>Mobile</dt><dd>${esc(S.phone)}</dd></div>
       </dl>
-      <p style="font-size:.9375rem;color:var(--ink-2)">${MOCK ? "Your booking policy goes here: deposits, cancellations and reminders." : "No deposit needed. If plans change, just let us know 24 hours before." + (svc.cat === "colour" && S.isNew ? " As a new colour client, please pop in for a free skin test at least 48 hours before." : "")}</p>`;
+      <p style="font-size:.9375rem;color:var(--ink-2)">${MOCK ? "If your plans change, just let us know as soon as you can and we'll find you a new time." : "No deposit needed. If plans change, just let us know 24 hours before." + (svc.cat === "colour" && S.isNew ? " As a new colour client, please pop in for a free skin test at least 48 hours before." : "")}</p>`;
   }
   function paneDone() {
     const svc = svcById(S.svc), who = staffById(S.who);
@@ -1054,7 +1065,7 @@ dialog.book::backdrop { background: oklch(0.16 0.02 152 / .6); }
         <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
         <h3 id="doneH" tabindex="-1">You're booked in, ${esc(S.name.split(" ")[0])}.</h3>
         <p class="when">${fmtDayLong(S.day)} at ${fmtT(S.time)}</p>
-        <p>${esc(svc.name)} with ${esc(who.name)}. We've texted the details to ${esc(S.phone)}.</p>
+        <p>${esc(svc.name)} with ${esc(who.ref || who.name)}. We've texted the details to ${esc(S.phone)}.</p>
         <p class="demo-note"><b>This is a demo.</b> Nothing was booked or sent. On your site, the booking drops straight into your diary and inbox, you get a text, and your client gets a confirmation plus a reminder the day before.</p>
         <p style="margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
           <button class="btn btn-green" type="button" id="bkDone">Done</button>

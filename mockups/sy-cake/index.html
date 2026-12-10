@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<script>window.BIZ=/*BIZ*/{"name": "Sy cake", "area": "Manchester", "postcode": "M14", "phone": "0161 637 1718", "tel": "+441616371718", "rating": 5, "reviews": 529, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
+<script>window.BIZ=/*BIZ*/{"maps": "https://www.google.com/maps/search/?api=1&query=Sy+cake+1+Dagenham+Rd%2C+Manchester+M14+5ED", "name": "Sy cake", "area": "Manchester", "postcode": "M14", "phone": "0161 637 1718", "tel": "+441616371718", "rating": 5, "reviews": 529, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
 <script>if (window.BIZ && BIZ.mockup) document.documentElement.classList.add('mockup');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lark &amp; Leaven · Bakery &amp; café in Levenshulme, Manchester</title>
@@ -53,8 +53,6 @@
   @media (min-width: 900px) { :root { --gutter: 40px; } }
 
   html.mockup [data-mock="hide"], html:not(.mockup) [data-mock="show"], [data-empty] { display: none !important; }
-  .sample { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 3px 10px; background: var(--wheat); color: var(--ink); font: 500 0.72rem/1.3 var(--sans); letter-spacing: 0.04em; text-transform: none; white-space: nowrap; }
-  .sample-row { margin-top: 16px; }
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   .caps { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.78rem; font-weight: 500; }
@@ -280,6 +278,7 @@
   .story-body p { color: var(--mist); }
   .story-body p + p { margin-top: 14px; }
   .story .title { margin-bottom: 20px; }
+  .signoff-line { margin-top: 4px !important; font-size: 0.95rem; }
   .signoff { font-family: var(--script); font-size: 2.4rem; line-height: 1; color: var(--wheat) !important; margin-top: 22px !important; }
   @media (min-width: 900px) {
     .story-grid { grid-template-columns: 1.1fr 1fr; align-items: center; }
@@ -291,7 +290,9 @@
   .rating-head { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; margin-top: 20px; color: var(--ink-soft); }
   .rating-big { font-size: 2rem; font-weight: 300; color: var(--ink); line-height: 1; }
   .stars { display: inline-flex; gap: 2px; color: var(--crust); }
-  .mock-review { margin: 32px auto 0; max-width: 620px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 28px 0; font-size: 1.25rem; font-weight: 300; text-align: center; }
+  .mock-review { margin: 32px auto 0; max-width: 620px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 32px 0; text-align: center; display: grid; gap: 18px; justify-items: center; }
+  .mock-rating { display: grid; gap: 12px; justify-items: center; font-size: 1.3rem; font-weight: 300; }
+  .mock-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--crust-deep); font-weight: 500; text-underline-offset: 5px; }
   .review-list { list-style: none; margin: 44px 0 0; padding: 0; display: grid; text-align: left; }
   .review { padding: 28px 0; border-top: 1px solid var(--hair); }
   .review blockquote { margin: 0; font-size: 1.15rem; font-weight: 300; line-height: 1.6; }
@@ -380,7 +381,7 @@
     <a class="back" href="../../#demos" data-mock="hide">← All demos</a>
     <p class="msg" data-mock="hide">Demo website by Gunjan Chhetri<span> · This could be your business</span></p>
     <a class="cta" href="../../#contact" data-mock="hide">Get one like this →</a>
-    <p class="msg" data-mock="show">Mock-up for <span data-biz="name">Lark &amp; Leaven</span> by Gunjan Chhetri · Not the official <span data-biz="name">Lark &amp; Leaven</span> website. Photos, prices and opening hours are samples.</p>
+    <p class="msg" data-mock="show">Mock-up for <span data-biz="name">Lark &amp; Leaven</span> by Gunjan Chhetri · Not the official <span data-biz="name">Lark &amp; Leaven</span> website · Example text, photos, prices and hours</p>
     <a class="cta" href="https://gunjchhetri.github.io/websites/#contact" data-mock="show">Get this website →</a>
   </div>
 </div>
@@ -417,7 +418,8 @@
       <p class="hero-lede" data-mock="show">Fresh bread, pastries and coffee every morning, and celebration cakes made to order.</p>
       <div class="hero-meta">
         <p class="open-pill" id="open-pill" data-open="unknown" data-mock="hide"><span class="dot" aria-hidden="true"></span><span id="open-text">Open Tuesday to Sunday from 7:30am</span></p>
-        <p class="hours-mini">Tue–Fri 7:30–4 · Sat 8–4 · Sun 9–2 · Closed Mondays<span class="sample" data-mock="show">Sample hours</span></p>
+        <p class="open-pill" data-mock="show">Pop in for bread and coffee, or order a cake online</p>
+        <p class="hours-mini">Tue–Fri 7:30–4 · Sat 8–4 · Sun 9–2 · Closed Mondays</p>
       </div>
       <div class="hero-actions">
         <a class="btn btn-light" href="#cakes">Order a cake</a>
@@ -431,7 +433,7 @@
     <div class="bakes-head">
       <h2 id="board-title">Out of the oven today</h2>
       <p data-mock="hide">Written up by whoever’s on the counter</p>
-      <p data-mock="show"><span class="sample" style="margin-left:0">Sample bake times: yours go here</span></p>
+      <p data-mock="show">Fresh from the oven all morning</p>
     </div>
     <ol>
       <li><time datetime="06:50">6:50</time><span>Country white sourdough</span></li>
@@ -447,7 +449,7 @@
   <div class="wrap">
     <div class="fresh-head">
       <h2 class="title" id="fresh-title">Fresh this <span class="script">December</span></h2>
-      <p>Seasonal bakes, here until the 24th<span class="sample" data-mock="show">Sample prices: yours go here</span></p>
+      <p>Seasonal bakes, here until the 24th</p>
     </div>
     <ul class="fresh-list">
       <li><h3>Mince pies</h3><p>Orange-zest shortcrust, our own mincemeat with a splash of brandy.</p><span class="price">£3.20 · 6 for £17</span></li>
@@ -463,7 +465,6 @@
   <div class="wrap">
     <h2 class="title" id="menu-title">On the <span class="script">counter</span></h2>
     <p class="intro">Everything is baked here, overnight and through the morning. Sit in with a coffee or take a loaf home.</p>
-    <p class="sample-row" data-mock="show"><span class="sample" style="margin-left:0">Sample prices: yours go here</span></p>
 
     <div class="menu-layout">
       <figure class="menu-photo" style="margin-top:0;margin-bottom:0">
@@ -518,13 +519,17 @@
   <div class="wrap">
     <h2 class="title" id="cakes-title">Celebration <span class="script">cakes</span>, made to order</h2>
     <p class="intro">Birthdays, christenings, retirements, Tuesdays. Build your cake below and see the price as you go.<span data-mock="hide"> We need three days’ notice.</span></p>
-    <p class="sample-row" data-mock="show"><span class="sample" style="margin-left:0">Sample cakes and prices: yours go here</span></p>
 
     <div class="cakes-grid">
       <div class="cake-aside">
         <figure>
           <img src="../../demos/bakery/img/cake.jpg" width="1400" height="933" loading="lazy" alt="A two-tier cake with smooth vanilla buttercream, fresh raspberries, rosemary sprigs and pressed violas, on a ceramic stand.">
         </figure>
+        <ul class="cake-facts" data-mock="show">
+          <li>Your message piped on top</li>
+          <li>Flavours and sizes for every kind of celebration</li>
+          <li>Boxed and ready to collect from the shop</li>
+        </ul>
         <ul class="cake-facts" data-mock="hide">
           <li>Hand-piped message on top, free</li>
           <li>Gluten-free and vegan sponges on request</li>
@@ -582,7 +587,7 @@
             <div class="field">
               <label for="date">Collection date</label>
               <input type="date" id="date" name="date" required aria-describedby="date-hint">
-              <p class="hint" id="date-hint">At least 3 days from today. Closed Mondays.<span data-mock="show"> (Sample rules.)</span></p>
+              <p class="hint" id="date-hint">At least 3 days from today. Closed Mondays.</p>
             </div>
             <div class="field">
               <label for="time">Time</label>
@@ -626,13 +631,14 @@
   <div class="story-grid">
     <figure>
       <img src="../../demos/bakery/img/baker.jpg" width="1400" height="933" loading="lazy" alt="A baker shaping a round of sourdough on a floured wooden bench, with proving baskets on the shelves behind.">
-      <figcaption class="sample" data-mock="show" style="margin-left:0">Sample photo</figcaption>
     </figure>
     <div class="story-body">
-      <h2 class="title" id="story-title"><span data-mock="hide">The dough starts <span class="script">the day before</span></span><span data-mock="show">About <span data-biz="name">Lark &amp; Leaven</span></span></h2>
+      <h2 class="title" id="story-title"><span data-mock="hide">The dough starts <span class="script">the day before</span></span><span data-mock="show">Baked fresh <span class="script">every morning</span></span></h2>
       <div data-mock="show">
-        <p>Your story goes here: who bakes, what comes out of the oven first, and what people queue for. Two or three short paragraphs in your own words.</p>
-        <p class="signoff">Your baker</p>
+        <p>At <span data-biz="name">Lark &amp; Leaven</span> the ovens go on while <span data-biz="area">Levenshulme</span> is still asleep. Bread, pastries and cakes are made here by hand, so what’s on the counter is as fresh as it gets.</p>
+        <p>Come in for a loaf and a coffee, take a box of pastries to work, or order a cake for someone you love. We’ll be glad to see you.</p>
+        <p class="signoff">Our bakers</p>
+        <p class="signoff-line">Up before sunrise, so the shelves are full when you arrive.</p>
       </div>
       <div data-mock="hide">
         <p>Nell mixes tomorrow’s bread every afternoon, folds it by hand, and leaves it to prove slowly overnight. By the time the street wakes up, it’s been shaped, scored and baked, and the shop smells like it.</p>
@@ -645,7 +651,7 @@
 
 <section class="section center" id="reviews" aria-labelledby="reviews-title">
   <div class="wrap">
-    <h2 class="title" id="reviews-title"><span data-mock="hide">What the <span class="script">neighbours</span> say</span><span data-mock="show">Reviews</span></h2>
+    <h2 class="title" id="reviews-title"><span data-mock="hide">What the <span class="script">neighbours</span> say</span><span data-mock="show">What customers <span class="script">say</span></span></h2>
     <div class="rating-head" data-mock="hide" id="rating-head">
       <span class="rating-big" data-biz="rating">4.9</span>
       <span class="stars" role="img" aria-label="Rated 4.9 out of 5" id="rating-stars">
@@ -653,7 +659,10 @@
       </span>
       <span class="rating-count">from <span data-biz="reviews">214</span> Google reviews</span>
     </div>
-    <p class="mock-review" data-mock="show" id="mock-review">Your Google reviews appear here.</p>
+    <div class="mock-review" data-mock="show" id="mock-review">
+      <p class="mock-rating" id="mock-rating"><span class="stars" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg></span><span class="mock-rating-text"><span data-biz="rating">4.9</span> out of 5 from <span data-biz="reviews">214</span> Google reviews</span></p>
+      <p><a class="mock-link" id="mock-link" href="#">Read the reviews on Google →</a></p>
+    </div>
 
     <ul class="review-list" data-mock="hide">
       <li class="review">
@@ -676,7 +685,6 @@
   <div class="wrap">
     <h2 class="title" id="insta-title">From the bakery <span class="script">feed</span></h2>
     <p class="handle caps" data-biz="instagram">@larkandleaven</p>
-    <p class="sample-row" data-mock="show"><span class="sample" style="margin-left:0">Sample posts: your latest Instagram posts appear here</span></p>
     <ul class="insta-grid">
       <li><img src="../../demos/bakery/img/counter.jpg" width="1200" height="800" loading="lazy" alt="Morning counter: loaves on the shelves and a full pastry case."></li>
       <li class="post-a"><div class="post-text"><p>Rye’s out. Still warm if you’re quick.</p><small>Posted at 7:12am</small></div></li>
@@ -692,7 +700,7 @@
   <div class="wrap">
     <h2 class="title" id="find-title">Find <span class="script">us</span></h2>
     <p class="intro" data-mock="hide">Just off Stockport Road in Levenshulme, a two-minute walk from the station. Look for the queue on Saturdays.</p>
-    <p class="intro" data-mock="show">In <span data-biz="place">Levenshulme, Manchester M19</span>.</p>
+    <p class="intro" data-mock="show">You’ll find us in <span data-biz="place">Levenshulme, Manchester M19</span>. Pop in for a coffee and a fresh loaf, or collect your cake.</p>
 
     <div class="find-grid">
       <div>
@@ -710,7 +718,7 @@
       </div>
 
       <div>
-        <h3 class="caps">Opening hours<span class="sample" data-mock="show">Sample hours</span></h3>
+        <h3 class="caps">Opening hours</h3>
         <table class="hours-table" id="hours-table">
           <caption class="sr-only">Opening hours</caption>
           <tbody>
@@ -742,7 +750,7 @@
     <span class="wordmark" data-biz="name">Lark &amp; Leaven</span>
     <p>Bakery &amp; café · <span data-biz="place">Levenshulme, Manchester M19</span><span id="foot-phone"> · <span data-biz="phone">0161 496 0418</span></span></p>
     <p data-mock="hide">A demo website. Lark &amp; Leaven is a fictional bakery; the reviews and photos are for illustration.</p>
-    <p data-mock="show">Mock-up made by Gunjan Chhetri for <span data-biz="name">Lark &amp; Leaven</span>. Not affiliated with or endorsed by <span data-biz="name">Lark &amp; Leaven</span>.</p>
+    <p data-mock="show">Mock-up made by Gunjan Chhetri for <span data-biz="name">Lark &amp; Leaven</span>. Not affiliated with or endorsed by <span data-biz="name">Lark &amp; Leaven</span>. Text, photos, prices and hours are examples.</p>
   </div>
 </footer>
 
@@ -776,8 +784,10 @@
     a.href = B.phone && B.tel ? 'tel:' + B.tel : '#find';
   });
   if (!B.phone) {
+    /* No number: call buttons become "Find us" links, the big call button goes */
     document.getElementById('foot-phone').setAttribute('data-empty', '');
-    document.querySelectorAll('.call-word').forEach(function (el) { el.setAttribute('data-empty', ''); });
+    document.querySelector('.call-big').setAttribute('data-empty', '');
+    document.querySelectorAll('.head-call, .action-bar [data-biz-tel]').forEach(function (a) { a.textContent = 'Find us'; });
   }
   if (name.length > 22) document.querySelector('.site-head .wordmark').classList.add('long');
   document.title = name + ' · Bakery & café in ' + area + ', Manchester';
@@ -785,10 +795,20 @@
   if (desc) desc.setAttribute('content', name + ' is a bakery and café in ' + place + ': fresh bread, pastries, coffee and celebration cakes made to order.');
   if (!(hasRating && hasReviews)) document.getElementById('rating-head').setAttribute('data-empty', '');
   else document.getElementById('rating-stars').setAttribute('aria-label', 'Rated ' + B.rating + ' out of 5');
-  var mock = document.getElementById('mock-review');
-  mock.textContent = hasRating && hasReviews
-    ? '★ ' + B.rating + ' from ' + B.reviews + ' Google reviews. Your newest reviews appear here automatically.'
-    : 'Your Google reviews appear here.';
+  var mapsLink = document.getElementById('mock-link');
+  if (B.maps) {
+    mapsLink.href = B.maps;
+    mapsLink.rel = 'noopener';
+    mapsLink.target = '_blank';
+    if (!(hasRating && hasReviews)) mapsLink.textContent = 'See what customers say on Google →';
+  } else {
+    mapsLink.parentNode.setAttribute('data-empty', '');
+  }
+  if (!(hasRating && hasReviews)) document.getElementById('mock-rating').setAttribute('data-empty', '');
+  if (B.mockup && !(hasRating && hasReviews) && !B.maps) {
+    document.getElementById('reviews').setAttribute('data-empty', '');
+    document.querySelectorAll('a[href="#reviews"]').forEach(function (a) { a.parentNode.setAttribute('data-empty', ''); });
+  }
   document.getElementById('map').setAttribute('aria-label', B.mockup
     ? 'Simple map showing ' + name + ' in ' + area + '.'
     : 'Simple map: ' + name + ' sits just off Stockport Road, north of Levenshulme station, with a park to the north-east.');

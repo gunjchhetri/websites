@@ -7,7 +7,7 @@
 <meta name="description" content="Skin fades, beard trims, hot towel shaves and kids' cuts in Ancoats, Manchester. Walk-ins welcome, late nights Thursday and Friday. Book a chair online.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0d0c0c">
-<script>window.BIZ=/*BIZ*/{"name": "Barbers of Istanbul", "area": "Manchester city centre", "postcode": "M2", "phone": "0161 839 3535", "tel": "+441618393535", "rating": 4.7, "reviews": 248, "instagram": "BARBERSOFISTANBUL", "mockup": true}/*ENDBIZ*/;</script>
+<script>window.BIZ=/*BIZ*/{"maps": "https://www.google.com/maps/search/?api=1&query=Barbers+of+Istanbul+9+John+Dalton+St%2C+Manchester+M2+6FW", "name": "Barbers of Istanbul", "area": "Manchester city centre", "postcode": "M2", "phone": "0161 839 3535", "tel": "+441618393535", "rating": 4.7, "reviews": 248, "instagram": "BARBERSOFISTANBUL", "mockup": true}/*ENDBIZ*/;</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
@@ -395,6 +395,9 @@ section { padding-block: clamp(80px, 12vw, 150px); }
 .quote figcaption b { color: var(--chalk); font-weight: 600; }
 .review-card { margin: 0; padding: 30px 0; border-top: 1px solid var(--hair); font: 400 clamp(1.375rem, 4.4vw, 2rem)/1.3 var(--serif); color: var(--chalk); max-width: 30ch; }
 .review-card b { color: var(--ox-light); font-weight: 400; }
+.review-stars { display: block; color: var(--ox-light); letter-spacing: 4px; font: 400 1.25rem/1 var(--sans); margin-bottom: 14px; }
+.review-score { display: block; }
+.review-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 14px; font: 600 0.8125rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--chalk); text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--ox-light); }
 @media (min-width: 900px) {
   .quotes { grid-template-columns: 1fr 1fr; column-gap: 72px; }
   .quote.big { grid-column: 1 / -1; padding: 44px 0 48px; }
@@ -498,7 +501,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
       <span id="wait-text">Walk-ins welcome · wait now <strong>~15 min</strong></span>
     </p>
     <h1>Sharp cuts, by steady hands.</h1>
-    <p class="lede" data-mock-html="Fades, beard work, hot towel shaves and kids' cuts in {area}. Book a chair online in about thirty seconds.">Fades, beard work, hot towel shaves and kids' cuts from three barbers who take their time. Canal-side in <span data-biz="area">Ancoats</span>, open late Thursday and Friday.</p>
+    <p class="lede" data-mock-html="Fades, beard trims, hot towel shaves and kids' cuts in {area}. Relaxed appointments, clean finishes, and a chair you can book online in seconds.">Fades, beard work, hot towel shaves and kids' cuts from three barbers who take their time. Canal-side in <span data-biz="area">Ancoats</span>, open late Thursday and Friday.</p>
     <div class="hero-ctas">
       <a class="btn btn-light" href="#book">Book a chair</a>
       <a class="link-arrow" href="tel:01614960731" data-biz-tel><span data-biz-call>Call 0161 496 0731</span></a>
@@ -517,10 +520,10 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
 
 <section class="intro" aria-label="About the shop">
   <div class="wrap intro-grid">
-    <p class="intro-text" data-mock-html="Your shop in a sentence: what you do best, and &lt;em&gt;why {area} keeps coming back&lt;/em&gt;.">A three-chair barbershop in an old Ancoats mill. Unhurried cuts, sharp fades, and <em>a hot towel on every finish</em>.</p>
+    <p class="intro-text" data-mock-html="A neighbourhood barbershop in {area}. Sharp fades, careful scissor work and &lt;em&gt;no rush in the chair&lt;/em&gt;.">A three-chair barbershop in an old Ancoats mill. Unhurried cuts, sharp fades, and <em>a hot towel on every finish</em>.</p>
     <figure>
       <img src="../../demos/barber/img/tools.jpg" width="1600" height="1066" loading="lazy" alt="A straight razor, comb, shaving brush, scissors and a folded hot towel on a dark walnut counter">
-      <figcaption data-mock-text="Sample photo">The kit, laid out before the first chair of the day.</figcaption>
+      <figcaption data-mock-text="Everything ready before the first chair of the day.">The kit, laid out before the first chair of the day.</figcaption>
     </figure>
   </div>
 </section>
@@ -529,8 +532,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
   <div class="wrap">
     <div class="sec-head split">
       <h2 id="prices-h">Services &amp; prices</h2>
-      <p data-mock-text="What you see is what you pay. Your services, times and prices, kept up to date by you.">What you see is what you pay. Every cut finishes with a hot towel, a neck shave and a proper look in the mirror before you leave the chair.</p>
-      <p hidden data-mock-show><span class="sample-tag">Sample prices: yours go here</span></p>
+      <p data-mock-text="What you see is what you pay. Clear prices, no upselling, and a proper look in the mirror before you leave the chair.">What you see is what you pay. Every cut finishes with a hot towel, a neck shave and a proper look in the mirror before you leave the chair.</p>
     </div>
     <ul class="price-list">
       <li class="price-row star">
@@ -577,52 +579,52 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
   <div class="wrap">
     <div class="sec-head split">
       <h2 id="barbers-h" data-mock-text="Meet the barbers.">Three chairs. Three barbers.</h2>
-      <p data-mock-text="Book the one you like, or take whoever's free first. Each barber gets a photo, their specialities and the days they're in.">Book the one you like, or take whoever's free first. Everyone here can do a clean fade. These are the things they're best at.</p>
+      <p data-mock-text="Book the barber you like, or take the first free chair. Whoever you sit with, nobody rushes your cut.">Book the one you like, or take whoever's free first. Everyone here can do a clean fade. These are the things they're best at.</p>
     </div>
     <div class="team-grid">
       <article class="barber">
         <figure>
-          <img src="../../demos/barber/img/barber1.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Sample photo of a barber" alt="Deano, bearded, arms folded in a black apron in front of the shop's brick wall">
-          <span class="tag" data-mock-text="Sample photo">Fade specialist</span>
+          <img src="../../demos/barber/img/barber1.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Portrait of a barber in the shop" alt="Deano, bearded, arms folded in a black apron in front of the shop's brick wall">
+          <span class="tag" data-mock-text="Classic cuts">Fade specialist</span>
         </figure>
-        <h3 data-mock-text="Barber 1">Deano</h3>
-        <p class="role" data-mock-text="Specialities">Owner · skin fades &amp; textured crops</p>
-        <p class="bio" data-mock-text="Their specialities go here.">Started the shop in 2014 after ten years in the Northern Quarter. Seamless fades, sharp line-ups, and he'll tell you honestly what will suit your hair.</p>
+        <h3 data-mock-text="Head barber">Deano</h3>
+        <p class="role" data-mock-text="Cuts, restyles &amp; scissor work">Owner · skin fades &amp; textured crops</p>
+        <p class="bio" data-mock-text="Classic cuts and modern restyles, with honest advice on what will actually suit your hair.">Started the shop in 2014 after ten years in the Northern Quarter. Seamless fades, sharp line-ups, and he'll tell you honestly what will suit your hair.</p>
         <dl data-mock-hide><dt>In</dt><dd>Tue to Sat, including late nights</dd><dt>Ask for</dt><dd>Drop fade with a textured top</dd></dl>
-        <button class="btn btn-line" type="button" data-barber="deano" data-mock-text="Book with Barber 1">Book with Deano</button>
+        <button class="btn btn-line" type="button" data-barber="deano" data-mock-text="Book with this barber">Book with Deano</button>
       </article>
       <article class="barber">
         <figure>
-          <img src="../../demos/barber/img/barber2.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Sample photo of a barber" alt="Jess, short bleached crop, smiling and holding clippers in a green work shirt">
-          <span class="tag" data-mock-text="Sample photo">Scissors &amp; kids</span>
+          <img src="../../demos/barber/img/barber2.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Portrait of a barber in the shop" alt="Jess, short bleached crop, smiling and holding clippers in a green work shirt">
+          <span class="tag" data-mock-text="Skin fades">Scissors &amp; kids</span>
         </figure>
-        <h3 data-mock-text="Barber 2">Jess</h3>
-        <p class="role" data-mock-text="Specialities">Scissor cuts, longer styles &amp; kids</p>
-        <p class="bio" data-mock-text="Their specialities go here.">Trained in a Salford salon before swapping to barbering. Best in the shop for curls, mullets and longer scissor work, and the one nervous kids ask for again.</p>
+        <h3 data-mock-text="Fade specialist">Jess</h3>
+        <p class="role" data-mock-text="Skin fades, tapers &amp; line-ups">Scissor cuts, longer styles &amp; kids</p>
+        <p class="bio" data-mock-text="Seamless skin fades and crisp line-ups, blended carefully from the skin up.">Trained in a Salford salon before swapping to barbering. Best in the shop for curls, mullets and longer scissor work, and the one nervous kids ask for again.</p>
         <dl data-mock-hide><dt>In</dt><dd>Thu to Sun</dd><dt>Ask for</dt><dd>Curly crop or a first haircut</dd></dl>
-        <button class="btn btn-line" type="button" data-barber="jess" data-mock-text="Book with Barber 2">Book with Jess</button>
+        <button class="btn btn-line" type="button" data-barber="jess" data-mock-text="Book with this barber">Book with Jess</button>
       </article>
       <article class="barber">
         <figure>
-          <img src="../../demos/barber/img/barber3.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Sample photo of a barber" alt="Imran, neat beard greying at the temples, holding a straight razor and comb">
-          <span class="tag" data-mock-text="Sample photo">Razor man</span>
+          <img src="../../demos/barber/img/barber3.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Portrait of a barber in the shop" alt="Imran, neat beard greying at the temples, holding a straight razor and comb">
+          <span class="tag" data-mock-text="Hot towel shaves">Razor man</span>
         </figure>
-        <h3 data-mock-text="Barber 3">Imran</h3>
-        <p class="role" data-mock-text="Specialities">Hot towel shaves &amp; beard sculpting</p>
-        <p class="bio" data-mock-text="Their specialities go here.">Twenty years with a straight razor. Shaves, beard shaping and razor line-ups done slowly and properly. His hot towel shave is the best half hour of your week.</p>
+        <h3 data-mock-text="Beard &amp; shave specialist">Imran</h3>
+        <p class="role" data-mock-text="Beards, shaves &amp; razor work">Hot towel shaves &amp; beard sculpting</p>
+        <p class="bio" data-mock-text="Beard shaping, razor line-ups and the full hot towel shave, done slowly and properly.">Twenty years with a straight razor. Shaves, beard shaping and razor line-ups done slowly and properly. His hot towel shave is the best half hour of your week.</p>
         <dl data-mock-hide><dt>In</dt><dd>Tue, Wed, Fri, Sat &amp; Sun</dd><dt>Ask for</dt><dd>Cut + beard, finished with a shave</dd></dl>
-        <button class="btn btn-line" type="button" data-barber="imran" data-mock-text="Book with Barber 3">Book with Imran</button>
+        <button class="btn btn-line" type="button" data-barber="imran" data-mock-text="Book with this barber">Book with Imran</button>
       </article>
     </div>
   </div>
 </section>
 
 <section class="shop" aria-labelledby="shop-h">
-  <div class="shop-media"><img src="../../demos/barber/img/interior.jpg" width="1400" height="933" loading="lazy" data-mock-alt="Sample photo of a barbershop interior" alt="Inside the shop: three oxblood leather barber chairs facing big mirrors, brick walls and green tiles"></div>
+  <div class="shop-media"><img src="../../demos/barber/img/interior.jpg" width="1400" height="933" loading="lazy" data-mock-alt="Inside a barbershop: leather chairs facing big mirrors" alt="Inside the shop: three oxblood leather barber chairs facing big mirrors, brick walls and green tiles"></div>
   <div class="shop-copy"><div class="shop-copy-inner">
-    <h2 id="shop-h" data-mock-text="Your shop, front and centre.">An old mill. A kettle that's always on.</h2>
-    <p data-mock-text="A big photo of your chairs and mirrors, and a few lines about what it's like to sit down in your shop.">Ground floor of a converted cotton mill, two minutes off the canal. Sit down, grab a brew, and nobody will try to sell you a pot of wax you don't need.</p>
-    <ul class="shop-facts" data-mock-html="&lt;li&gt;Sample photo&lt;/li&gt;">
+    <h2 id="shop-h" data-mock-text="Pull up a chair.">An old mill. A kettle that's always on.</h2>
+    <p data-mock-text="A relaxed, friendly shop in {area}. Sit back, have a chat (or don't), and leave looking sharper than you came in.">Ground floor of a converted cotton mill, two minutes off the canal. Sit down, grab a brew, and nobody will try to sell you a pot of wax you don't need.</p>
+    <ul class="shop-facts" data-mock-html="&lt;li&gt;Walk-ins welcome&lt;/li&gt;&lt;li&gt;Book online any time&lt;/li&gt;&lt;li&gt;Kids welcome&lt;/li&gt;">
       <li>Free tea &amp; coffee</li><li>Step-free access</li><li>Kids' booster seat</li><li>Card &amp; cash</li>
     </ul>
   </div></div>
@@ -632,25 +634,25 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
   <div class="wrap">
     <div class="sec-head split">
       <h2 id="cuts-h">Fresh off the chair.</h2>
-      <p data-mock-text="Your latest cuts go here. Show customers what you do best, updated whenever you like.">A few from this week. Show us a photo of what you want, or let us suggest something. Either way you'll leave looking sharp.</p>
+      <p data-mock-text="Fresh fades, crops and shaves from the chair. Bring a photo of what you want, or ask us for a suggestion.">A few from this week. Show us a photo of what you want, or let us suggest something. Either way you'll leave looking sharp.</p>
       <p class="insta-line" data-biz-show="instagram" hidden>More every week on Instagram: <b>@<span data-biz="instagram"></span></b></p>
     </div>
     <div class="cut-grid">
       <figure class="cut wide">
         <div class="frame"><img src="../../demos/barber/img/fade.jpg" width="1400" height="933" loading="lazy" alt="Close-up of a skin fade in progress, the line blending from skin to a short top"></div>
-        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Skin fade, 0 to a 3</b>45 min · £22</figcaption>
+        <figcaption><b>Skin fade, 0 to a 3</b>45 min · £22</figcaption>
       </figure>
       <figure class="cut">
         <div class="frame"><img src="../../demos/barber/img/crop.jpg" width="800" height="1000" loading="lazy" alt="Finished textured crop with a mid fade and a clean neckline, seen from the side"></div>
-        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Textured crop, mid fade</b>45 min · £22</figcaption>
+        <figcaption><b>Textured crop, mid fade</b>45 min · £22</figcaption>
       </figure>
       <figure class="cut">
         <div class="frame"><img src="../../demos/barber/img/kids.jpg" width="800" height="1000" loading="lazy" alt="A young boy grinning on a booster seat in a leather barber chair while his hair is trimmed with scissors"></div>
-        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Kids' cut, scissor trim</b>30 min · £14</figcaption>
+        <figcaption><b>Kids' cut, scissor trim</b>30 min · £14</figcaption>
       </figure>
       <figure class="cut long">
         <div class="frame"><img src="../../demos/barber/img/shave.jpg" width="1400" height="933" loading="lazy" alt="A client reclined in a leather chair under a steaming hot towel, razor and brush ready"></div>
-        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Hot towel shave</b>40 min · £22</figcaption>
+        <figcaption><b>Hot towel shave</b>40 min · £22</figcaption>
       </figure>
     </div>
   </div>
@@ -673,14 +675,14 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
         <legend><span class="step-title" tabindex="-1">Who's cutting?</span><span class="step-hint">Pick a barber, or take the first free chair.</span></legend>
         <div class="opts">
           <div class="opt"><input type="radio" name="barber" id="b-any" value="any"><label for="b-any"><span class="av av-any" aria-hidden="true">Any</span><span><span class="t">First free chair</span><span class="s">Most choice of times</span></span><span></span></label></div>
-          <div class="opt"><input type="radio" name="barber" id="b-deano" value="deano"><label for="b-deano"><img class="av" src="../../demos/barber/img/barber1.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Barber 1">Deano</span><span class="s" data-mock-text="Specialities go here · Tue–Sat">Fades &amp; textured crops · Tue–Sat</span></span><span></span></label></div>
-          <div class="opt"><input type="radio" name="barber" id="b-jess" value="jess"><label for="b-jess"><img class="av" src="../../demos/barber/img/barber2.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Barber 2">Jess</span><span class="s" data-mock-text="Specialities go here · Thu–Sun">Scissors, longer styles, kids · Thu–Sun</span></span><span></span></label></div>
-          <div class="opt"><input type="radio" name="barber" id="b-imran" value="imran"><label for="b-imran"><img class="av" src="../../demos/barber/img/barber3.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Barber 3">Imran</span><span class="s" data-mock-text="Specialities go here · Tue, Wed, Fri–Sun">Shaves &amp; beards · Tue, Wed, Fri–Sun</span></span><span></span></label></div>
+          <div class="opt"><input type="radio" name="barber" id="b-deano" value="deano"><label for="b-deano"><img class="av" src="../../demos/barber/img/barber1.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Head barber">Deano</span><span class="s" data-mock-text="Cuts &amp; restyles · Tue–Sat">Fades &amp; textured crops · Tue–Sat</span></span><span></span></label></div>
+          <div class="opt"><input type="radio" name="barber" id="b-jess" value="jess"><label for="b-jess"><img class="av" src="../../demos/barber/img/barber2.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Fade specialist">Jess</span><span class="s" data-mock-text="Skin fades &amp; line-ups · Thu–Sun">Scissors, longer styles, kids · Thu–Sun</span></span><span></span></label></div>
+          <div class="opt"><input type="radio" name="barber" id="b-imran" value="imran"><label for="b-imran"><img class="av" src="../../demos/barber/img/barber3.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Beard &amp; shave specialist">Imran</span><span class="s" data-mock-text="Beards &amp; shaves · Tue, Wed, Fri–Sun">Shaves &amp; beards · Tue, Wed, Fri–Sun</span></span><span></span></label></div>
         </div>
       </fieldset>
 
       <fieldset class="step" data-step="1" hidden>
-        <legend><span class="step-title" tabindex="-1">What are we doing?</span><span class="step-hint" data-mock-text="Sample services and prices: yours go here.">Prices include a hot towel finish.</span></legend>
+        <legend><span class="step-title" tabindex="-1">What are we doing?</span><span class="step-hint" data-mock-text="Pick a service. You pay in the shop after your cut.">Prices include a hot towel finish.</span></legend>
         <div class="opts" id="svc-opts"></div>
       </fieldset>
 
@@ -775,7 +777,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
     </div>
     <div class="visit-grid">
       <div>
-        <h3>Opening hours <span class="sample-tag" hidden data-mock-show>Sample hours</span></h3>
+        <h3>Opening hours</h3>
         <table class="hours" id="hours">
           <caption class="sr-only">Opening hours</caption>
           <tbody>
@@ -800,7 +802,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
       <div>
         <div class="map">
           <svg viewBox="0 0 600 400" role="img" aria-labelledby="map-t">
-            <title id="map-t" data-mock-text="Sketch map of {area}">Sketch map: the shop sits beside the canal in Ancoats, a short walk from the New Islington tram stop and ten minutes from Piccadilly</title>
+            <title id="map-t" data-mock-text="Map of {area}">Sketch map: the shop sits beside the canal in Ancoats, a short walk from the New Islington tram stop and ten minutes from Piccadilly</title>
             <rect width="600" height="400" fill="oklch(0.19 0 0)"/>
             <g fill="oklch(0.235 0 0)">
               <rect x="30" y="30" width="140" height="90" rx="4"/><rect x="200" y="20" width="110" height="120" rx="4"/>
@@ -833,8 +835,8 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
           </svg>
         </div>
         <div class="where">
-          <p data-mock-html="&lt;strong&gt;{areaLine}.&lt;/strong&gt; Your address and how to find the door go here."><strong><span data-biz="area">Ancoats</span>, Manchester <span data-biz="postcode">M4</span>.</strong> Ground floor of the old mill by the canal, with the green door.</p>
-          <p data-mock-text="Directions, parking and the nearest tram stop go here."><strong>Tram:</strong> New Islington, four minutes' walk. <strong>Train:</strong> Piccadilly, ten minutes. <strong>Parking:</strong> pay and display on the next street, free after 6pm.</p>
+          <p data-mock-html="&lt;strong&gt;{areaLine}.&lt;/strong&gt; Pop in, or book ahead and walk straight into the chair."><strong><span data-biz="area">Ancoats</span>, Manchester <span data-biz="postcode">M4</span>.</strong> Ground floor of the old mill by the canal, with the green door.</p>
+          <p data-mock-text="Easy to find, and we're always happy to point you the right way."><strong>Tram:</strong> New Islington, four minutes' walk. <strong>Train:</strong> Piccadilly, ten minutes. <strong>Parking:</strong> pay and display on the next street, free after 6pm.</p>
         </div>
       </div>
     </div>
@@ -859,7 +861,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
         </div>
       </div>
     </div>
-    <p class="foot-legal" data-mock-text="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}.">© 2026 <span data-biz="name">Steady Hand Barbers</span>. A fictional business: this is a demo website by Gunjan Chhetri. <a href="../../#contact">Get one like this →</a></p>
+    <p class="foot-legal" data-mock-text="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}. Text, photos, prices and hours are examples.">© 2026 <span data-biz="name">Steady Hand Barbers</span>. A fictional business: this is a demo website by Gunjan Chhetri. <a href="../../#contact">Get one like this →</a></p>
   </div>
 </footer>
 
@@ -905,15 +907,15 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
   function hide(el) { el.style.display = 'none'; }
   function applyBiz() {
     var $$ = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
-    var vals = { name: NAME, area: AREA, postcode: PC, phone: PHONE || 'Your phone number', rating: HAS_RATING ? B.rating : '', reviews: B.reviews || '', instagram: B.instagram || '' };
+    var vals = { name: NAME, area: AREA, postcode: PC, phone: PHONE || 'Find us', rating: HAS_RATING ? B.rating : '', reviews: B.reviews || '', instagram: B.instagram || '' };
     $$('[data-biz]').forEach(function (el) { var k = el.getAttribute('data-biz'); if (k in vals) el.textContent = vals[k]; });
     $$('[data-biz-show]').forEach(function (el) { el.hidden = !vals[el.getAttribute('data-biz-show')]; });
-    $$('[data-biz-call]').forEach(function (el) { el.textContent = PHONE ? 'Call ' + PHONE : 'Your phone number'; });
+    $$('[data-biz-call]').forEach(function (el) { el.textContent = PHONE ? 'Call ' + PHONE : 'Find us'; });
     $$('[data-biz-tel]').forEach(function (el) {
       if (TEL) { el.href = 'tel:' + TEL; if (el.hasAttribute('aria-label')) el.setAttribute('aria-label', 'Call the shop on ' + PHONE); }
-      else { el.href = '#visit'; if (el.hasAttribute('aria-label')) el.setAttribute('aria-label', 'Contact details'); }
+      else { el.href = '#visit'; if (el.hasAttribute('aria-label')) el.setAttribute('aria-label', 'Find us'); }
     });
-    if (!TEL) document.getElementById('mbar-call').textContent = 'Contact';
+    if (!TEL) document.getElementById('mbar-call').textContent = 'Find us';
     if (!HAS_RATING || !B.reviews) hide(document.getElementById('score'));
 
     var where = AREA ? AREA + ', Manchester' : 'Manchester';
@@ -940,7 +942,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
     var bar = document.querySelector('.demo-bar');
     bar.classList.add('is-mock');
     bar.setAttribute('aria-label', 'About this mock-up');
-    document.getElementById('bar-text').textContent = 'Mock-up for ' + NAME + ' by Gunjan Chhetri · Not the official ' + NAME + ' website. Photos, prices and opening hours are samples.';
+    document.getElementById('bar-text').textContent = 'Mock-up for ' + NAME + ' by Gunjan Chhetri · Not the official ' + NAME + ' website · Example text, photos, prices and hours';
     var link = document.getElementById('bar-link');
     link.textContent = 'Get this website →';
     link.href = 'https://gunjchhetri.github.io/websites/#contact';
@@ -958,15 +960,24 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
     var badge = document.getElementById('wait-badge');
     badge.dataset.state = 'closed';
     badge.removeAttribute('aria-live');
-    document.getElementById('wait-text').innerHTML = 'Sample badge · <strong>your walk-in wait time</strong> shows here';
+    document.getElementById('wait-text').innerHTML = 'Walk-ins welcome, or <strong>book online</strong>';
 
     var card = document.getElementById('review-card');
-    card.innerHTML = (HAS_RATING && B.reviews)
-      ? '<b>★ ' + esc(B.rating) + '</b> from ' + esc(B.reviews) + ' Google reviews. Your newest reviews appear here automatically.'
-      : 'Your Google reviews appear here.';
-    card.hidden = false;
+    var maps = /^https?:\/\//.test(B.maps || '') ? B.maps : '';
+    var link = maps ? '<a class="review-link" href="' + esc(maps) + '" target="_blank" rel="noopener">' : '';
+    if (HAS_RATING && B.reviews) {
+      card.innerHTML = '<span class="review-stars" aria-hidden="true">★★★★★</span>' +
+        '<span class="review-score">' + esc(B.rating) + ' out of 5 from ' + esc(B.reviews) + ' Google reviews</span>' +
+        (maps ? link + 'Read the reviews on Google →</a>' : '');
+      card.hidden = false;
+    } else if (maps) {
+      card.innerHTML = link + 'See what customers say on Google →</a>';
+      card.hidden = false;
+    } else {
+      hide(document.querySelector('.reviews'));
+    }
 
-    BARBERS.deano.name = 'Barber 1'; BARBERS.jess.name = 'Barber 2'; BARBERS.imran.name = 'Barber 3';
+    BARBERS.deano.name = 'the head barber'; BARBERS.jess.name = 'the fade specialist'; BARBERS.imran.name = 'the beard & shave specialist';
   }
   applyBiz();
   var SERVICES = [
@@ -1117,7 +1128,7 @@ footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40p
   function buildSummary() {
     var s = svc();
     var rows = [
-      ['Barber', BARBERS[val('barber')].name],
+      ['Barber', BARBERS[val('barber')].name.replace(/^the /, '').replace(/^./, function (c) { return c.toUpperCase(); })],
       ['Service', s.name + ' · ' + s.mins + ' min'],
       ['When', niceDate(val('day')) + ', ' + fmtHour(+val('time'))],
       ['Name', document.getElementById('f-name').value.trim()],

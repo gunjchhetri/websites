@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<script>window.BIZ=/*BIZ*/{"name":"Fettle Cleaning Co.","area":"Withington","postcode":"M20","phone":"0161 496 0582","tel":"+441614960582","rating":4.9,"reviews":340,"instagram":"","mockup":false}/*ENDBIZ*/;</script>
+<script>window.BIZ=/*BIZ*/{"name":"Fettle Cleaning Co.","area":"Withington","postcode":"M20","phone":"0161 496 0582","tel":"+441614960582","rating":4.9,"reviews":340,"instagram":"","maps":"","mockup":false}/*ENDBIZ*/;</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fettle Cleaning Co. · Home & end-of-tenancy cleaning, Manchester</title>
 <meta name="description" content="Fettle Cleaning Co.: independent home, deep and end-of-tenancy cleaning in Withington. Instant prices and online booking.">
@@ -65,22 +65,11 @@ button, input, select { font: inherit; color: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---------- mock-up helpers ---------- */
-.sample-tag {
-  display: inline-block; font-family: var(--sans); font-size: 0.8rem; font-weight: 700; line-height: 1.3; letter-spacing: 0;
-  padding: 4px 10px; border-radius: 999px; background: var(--honey-wash); color: var(--ink); border: 1px dashed oklch(0.6 0.12 75);
-  vertical-align: middle;
-}
-.on-blue .sample-tag { background: var(--honey); border-color: var(--honey); }
-.sample-tag.block { display: table; margin-top: 12px; }
-.center .sample-tag.block { margin-inline: auto; }
-.photo-tag {
-  position: absolute; left: 12px; bottom: 12px; font-size: 0.8rem; font-weight: 700; padding: 4px 10px;
-  border-radius: 999px; background: oklch(1 0 0 / 0.92); color: var(--ink);
-}
 .trust-photo, .panel-photo { position: relative; }
 .mock-reviews { background: var(--blue); color: var(--on-blue); border-radius: var(--r-lg); padding: clamp(28px, 5vw, 48px); max-width: 760px; margin-inline: auto; text-align: center; }
 .mock-reviews p { font-family: var(--display); font-weight: 700; font-stretch: 80%; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem); line-height: 1.15; }
-.mock-reviews .stars { color: var(--honey); display: block; margin-bottom: 10px; }
+.mock-reviews .stars { color: var(--honey); display: block; margin-bottom: 12px; font-size: 1.5rem; letter-spacing: 4px; }
+.mock-reviews .btn { margin-top: 22px; }
 
 /* ---------- demo bar ---------- */
 .demo-bar { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--ink); color: var(--on-blue); font-size: 0.8125rem; line-height: 1.3; }
@@ -101,7 +90,6 @@ button, input, select { font: inherit; color: inherit; }
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(180deg, oklch(0.18 0.04 258 / 0.86) 0%, oklch(0.18 0.04 258 / 0.62) 45%, oklch(0.18 0.04 258 / 0.2) 75%, oklch(0.18 0.04 258 / 0.45) 100%);
 }
-.mast-tag { left: auto; right: var(--gutter); bottom: auto; top: 92px; }
 @media (min-width: 900px) {
   .masthead::before { background: linear-gradient(90deg, oklch(0.18 0.04 258 / 0.88) 0%, oklch(0.18 0.04 258 / 0.66) 38%, oklch(0.18 0.04 258 / 0.08) 70%), linear-gradient(0deg, oklch(0.18 0.04 258 / 0.35), transparent 30%); }
   .mast-img img { object-position: 70% 35%; }
@@ -441,7 +429,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     <p data-mock="hide">Demo website by Gunjan Chhetri<span class="long"> · This could be your business</span></p>
     <a class="all" href="../../#demos" data-mock="hide">← All demos</a>
     <a href="../../#contact" data-mock="hide">Get one like this →</a>
-    <p class="mock-note" data-mock="show" hidden><span data-mock-text="Mock-up for {name} by Gunjan Chhetri · Not the official {name} website. Photos, prices and opening hours are samples."></span> <a href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></p>
+    <p class="mock-note" data-mock="show" hidden><span data-mock-text="Mock-up for {name} by Gunjan Chhetri · Not the official {name} website · Example text, photos, prices and hours"></span> <a href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></p>
   </div>
 </div>
 
@@ -461,14 +449,13 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     </nav>
     <a class="head-call" href="tel:+441614960582" data-biz="tel">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-      <span class="num" data-biz="phone">0161 496 0582</span><span class="word">Call</span>
+      <span class="num" data-biz="phone">0161 496 0582</span><span class="word" data-biz="call-word">Call</span>
     </a>
   </div>
 </header>
 <main id="top">
 <div class="masthead">
   <div class="mast-img"><img src="img/hero-window.jpg" width="1536" height="1024" alt="A cleaner polishing a tall sash window in a sunny Victorian living room" fetchpriority="high"></div>
-  <span class="photo-tag mast-tag" data-mock="show" hidden>Sample photo</span>
   
   <div class="wrap">
     <div class="hero-copy">
@@ -484,8 +471,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     <form class="calc" id="calc" aria-labelledby="calc-title" novalidate>
       <div class="calc-head">
         <h2 id="calc-title">Your price, right now</h2>
-        <p class="calc-sub" data-mock="hide">Fixed price. No call-out fee, no surprises on the day.</p>
-        <p class="sample-tag" data-mock="show" hidden>Sample prices: yours go here</p>
+        <p class="calc-sub" data-mock-text="Clear, fixed prices before you book.">Fixed price. No call-out fee, no surprises on the day.</p>
       </div>
       <div class="calc-body">
       <div class="calc-col">
@@ -552,7 +538,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
       </div>
       <p class="sr-only" aria-live="polite" id="price-say"></p>
       <button type="button" class="btn btn-primary" id="book-btn">Book this clean</button>
-      <p class="calc-note" data-mock-text="Sample prices and terms. Nothing is sent from this mock-up.">No payment now. Pay by card after the clean.</p>
+      <p class="calc-note" data-mock-text="Pick a day and arrival time on the next step.">No payment now. Pay by card after the clean.</p>
       </div>
       </div>
     </form>
@@ -568,34 +554,32 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
   <div class="wrap trust-grid">
     <div class="trust-photo">
       <img src="img/door.jpg" width="1400" height="933" alt="A smiling cleaner at a red-brick front door, holding a caddy of cleaning products" loading="lazy">
-      <span class="photo-tag" data-mock="show" hidden>Sample photo</span>
     </div>
     <div>
       <div class="sec-head">
         <h2 id="trust-title">Everything you need to hand over a key.</h2>
-        <p data-mock="hide">We’re a small Manchester team, not an app. The same faces turn up, and we put our promises in writing.</p>
-        <p data-mock="show" hidden><span class="sample-tag">Sample guarantees: yours go here</span></p>
+        <p data-mock-text="We’re a friendly local team, and we treat every home we clean as if it were our own.">We’re a small Manchester team, not an app. The same faces turn up, and we put our promises in writing.</p>
       </div>
       <ul class="promises">
         <li>
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
-          <h3 data-mock-text="Vetting and insurance">Vetted, trained and insured</h3>
-          <p data-mock-text="How you check and train your team, and what you are insured for, goes here.">Every cleaner is DBS-checked, referenced and trained by us before they set foot in your home. £5 million public liability cover on every job.</p>
+          <h3 data-mock-text="Careful, trusted cleaners">Vetted, trained and insured</h3>
+          <p data-mock-text="We look after your home, your keys and your belongings with real care, and we always leave things as we found them, only cleaner.">Every cleaner is DBS-checked, referenced and trained by us before they set foot in your home. £5 million public liability cover on every job.</p>
         </li>
         <li>
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19c3-4 6-6 9-8"/></svg></span>
-          <h3 data-mock-text="The products you use">Eco products as standard</h3>
-          <p data-mock-text="Say what you bring to each clean, and whether it is eco-friendly.">Plant-based, refillable cleaners that are kind to kids, pets and Manchester’s water. We bring everything, hoover included.</p>
+          <h3 data-mock-text="Everything we need, brought with us">Eco products as standard</h3>
+          <p data-mock-text="We arrive ready to clean. If you’d rather we used your own products, just say so when you book.">Plant-based, refillable cleaners that are kind to kids, pets and Manchester’s water. We bring everything, hoover included.</p>
         </li>
         <li>
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg></span>
-          <h3 data-mock-text="Your re-clean promise">24-hour re-clean guarantee</h3>
-          <p data-mock-text="If you come back to put anything right, the details go here.">Not happy with anything? Tell us within 24 hours and we’ll come back and put it right, free. No forms, just a text.</p>
+          <h3 data-mock-text="Put right if anything’s missed">24-hour re-clean guarantee</h3>
+          <p data-mock-text="If something isn’t quite right, just tell us and we’ll come back and sort it.">Not happy with anything? Tell us within 24 hours and we’ll come back and put it right, free. No forms, just a text.</p>
         </li>
         <li class="big">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9"/><path d="m17 6 2 2"/><path d="m15 8 2 2"/></svg></span>
-          <h3 data-mock-text="Your end-of-tenancy promise">Deposit-back guarantee on end of tenancy</h3>
-          <p data-mock-text="Any deposit-back or inventory guarantee you offer tenants and landlords goes here.">We clean to the standard letting agents check against. If your landlord or agent flags anything about the cleaning within 72 hours of check-out, we return and sort it at no cost.</p>
+          <h3 data-mock-text="End-of-tenancy cleans done thoroughly">Deposit-back guarantee on end of tenancy</h3>
+          <p data-mock-text="We work through every room in detail, inside the oven, fridge and cupboards too, so the property is ready for check-out.">We clean to the standard letting agents check against. If your landlord or agent flags anything about the cleaning within 72 hours of check-out, we return and sort it at no cost.</p>
         </li>
       </ul>
     </div>
@@ -625,7 +609,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
         <div class="step-art" aria-hidden="true">
           <div class="mini"><div class="done-head">All done</div><div class="done-row"><span class="dot">✓</span>Kitchen</div><div class="done-row"><span class="dot">✓</span>Bathroom</div><div class="done-row"><span class="dot">✓</span>Bedrooms &amp; living</div></div>
         </div>
-        <div class="step-body"><h3>Let us in, or don’t</h3><p data-mock-text="Be home, or arrange access when you book. How and when you pay goes here.">Be home, leave a key, or tell us the key-safe code. You pay by card once it’s done and you’re happy.</p></div>
+        <div class="step-body"><h3>Let us in, or don’t</h3><p data-mock-text="Be home, or arrange access when you book. We’ll take it from there.">Be home, leave a key, or tell us the key-safe code. You pay by card once it’s done and you’re happy.</p></div>
       </li>
     </ol>
   </div>
@@ -636,7 +620,6 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     <div class="sec-head center">
       <h2 id="inc-title">What’s included, room by room</h2>
       <p>No vague “top-to-bottom clean”. Here’s exactly what each visit covers.</p>
-      <p class="sample-tag block" data-mock="show" hidden>Sample checklists and prices: yours go here</p>
     </div>
     <div class="tabs" role="tablist" aria-label="Type of clean">
       <button class="tab" role="tab" id="t-regular" aria-controls="p-regular" aria-selected="true">Regular clean</button>
@@ -653,7 +636,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     <div class="sec-head center">
       <h2 id="rev-title" data-mock-text="What customers say">What tenants, landlords and regulars say</h2>
     </div>
-    <div class="mock-reviews" data-mock="show" hidden><span class="stars" aria-hidden="true" data-biz="mock-stars">★★★★★</span><p data-biz="mock-reviews">Your Google reviews appear here.</p></div>
+    <div class="mock-reviews" data-mock="show" hidden><span class="stars" aria-hidden="true" data-biz="mock-stars">★★★★★</span><p data-biz="mock-reviews"></p><a class="btn btn-honey" data-biz="maps-link" href="#" target="_blank" rel="noopener" hidden>Read the reviews on Google →</a></div>
     <div class="reviews-grid" data-mock="hide">
       <figure class="featured" style="margin:0">
         <div>
@@ -689,7 +672,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
       <div class="sec-head">
         <h2 id="areas-title">Where we clean</h2>
         <p data-mock="hide">Based in <span data-biz="area">Withington</span>. We cover south and central Manchester, Salford, Trafford and the Stockport side.</p>
-        <p data-mock="show" hidden><span data-biz="based-in"></span><span class="sample-tag">Sample areas: yours go here</span></p>
+        <p data-mock="show" hidden data-biz="based-in"></p>
       </div>
       <ul class="area-list">
         <li>City Centre</li><li>Ancoats</li><li>Northern Quarter</li><li>Hulme</li><li>Salford Quays</li><li>Whalley Range</li>
@@ -706,7 +689,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
       </form>
     </div>
     <div class="hours-card">
-      <h3>Opening hours <span class="sample-tag" data-mock="show" hidden>Sample hours</span></h3>
+      <h3>Opening hours</h3>
       <table class="hours" aria-label="Cleaning hours">
         <tbody>
           <tr data-day="1"><th scope="row">Monday</th><td>7:30am – 7pm</td></tr>
@@ -722,22 +705,22 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
         <a class="btn btn-ink" href="tel:+441614960582" data-biz="tel"><span data-biz="call-phone">Call 0161 496 0582</span></a>
         <a class="btn btn-line" href="#price">Get an instant price</a>
       </div>
-      <p class="contact-lines" data-mock="hide">Phones answered Mon–Sat, 8am – 6pm. Or email hello@fettlecleaning.co.uk</p>
+      <p class="contact-lines" data-mock-text="Call us during opening hours, or book online any time.">Phones answered Mon–Sat, 8am – 6pm. Or email hello@fettlecleaning.co.uk</p>
     </div>
   </div>
 </section>
 
 <section id="faq" aria-labelledby="faq-title">
   <div class="wrap">
-    <div class="sec-head center"><h2 id="faq-title">Questions people ask</h2><p class="sample-tag block" data-mock="show" hidden>Sample answers: yours go here</p></div>
+    <div class="sec-head center"><h2 id="faq-title">Questions people ask</h2></div>
     <div class="faq">
-      <details><summary>Do I need to be in?</summary><p>No. Most of our regulars leave a key or give us a key-safe code, and we text when we arrive and when we lock up. Keys are coded and stored securely, never labelled with your address.</p></details>
-      <details><summary>How does the deposit-back guarantee work?</summary><p>Book an end-of-tenancy clean and send us your inventory if you have one. We clean to it, and send you dated photos of every room. If your landlord or agent raises any cleaning issue within 72 hours of check-out, forward it to us and we’ll come back and fix it for free.</p></details>
-      <details><summary>What happens if I’m not happy?</summary><p>Text or call us within 24 hours and we’ll come back to re-clean anything that wasn’t right, free of charge. It rarely happens, but it’s there.</p></details>
-      <details><summary>Do you bring your own products and equipment?</summary><p>Yes: eco, plant-based products, microfibre cloths, mops and a HEPA hoover. If you’d rather we used your own products, just say so when you book.</p></details>
-      <details><summary>Will I get the same cleaner each time?</summary><p>For regular cleans, yes. You’ll have one named cleaner, with a familiar cover if they’re off sick or on holiday.</p></details>
-      <details><summary>Can I cancel or move a booking?</summary><p>Free of charge up to 48 hours before. Inside 48 hours we charge 50%, because your cleaner has kept the slot for you.</p></details>
-      <details><summary>How do I pay?</summary><p>Card or bank transfer after the clean. Regular cleans can be paid automatically after each visit. No deposits, no contracts.</p></details>
+      <details><summary>Do I need to be in?</summary><p data-mock-text="No. Many customers leave a key or a key-safe code, and we let you know when we arrive and when we lock up.">No. Most of our regulars leave a key or give us a key-safe code, and we text when we arrive and when we lock up. Keys are coded and stored securely, never labelled with your address.</p></details>
+      <details><summary data-mock-text="How do end-of-tenancy cleans work?">How does the deposit-back guarantee work?</summary><p data-mock-text="Send us your inventory if you have one and we’ll clean to it, room by room, including inside the oven, fridge and cupboards, so the property is ready for check-out.">Book an end-of-tenancy clean and send us your inventory if you have one. We clean to it, and send you dated photos of every room. If your landlord or agent raises any cleaning issue within 72 hours of check-out, forward it to us and we’ll come back and fix it for free.</p></details>
+      <details><summary>What happens if I’m not happy?</summary><p data-mock-text="Just tell us. If anything has been missed, we’ll come back and put it right.">Text or call us within 24 hours and we’ll come back to re-clean anything that wasn’t right, free of charge. It rarely happens, but it’s there.</p></details>
+      <details><summary>Do you bring your own products and equipment?</summary><p data-mock-text="Yes, we bring everything we need. If you’d rather we used your own products, just say so when you book.">Yes: eco, plant-based products, microfibre cloths, mops and a HEPA hoover. If you’d rather we used your own products, just say so when you book.</p></details>
+      <details><summary>Will I get the same cleaner each time?</summary><p data-mock-text="For regular cleans we aim to send the same cleaner each time, so they get to know your home.">For regular cleans, yes. You’ll have one named cleaner, with a familiar cover if they’re off sick or on holiday.</p></details>
+      <details><summary>Can I cancel or move a booking?</summary><p data-mock-text="Of course. Let us know as early as you can and we’ll find a new time that suits you.">Free of charge up to 48 hours before. Inside 48 hours we charge 50%, because your cleaner has kept the slot for you.</p></details>
+      <details><summary>How do I pay?</summary><p data-mock-text="We’ll confirm the price and how to pay when we confirm your booking.">Card or bank transfer after the clean. Regular cleans can be paid automatically after each visit. No deposits, no contracts.</p></details>
     </div>
   </div>
 </section>
@@ -765,7 +748,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     <p><a href="tel:+441614960582" data-biz="tel"><span data-biz="phone">0161 496 0582</span></a><span data-mock="hide"> · hello@fettlecleaning.co.uk</span></p>
     <p data-biz="insta-line" hidden>Instagram: @<span data-biz="instagram"></span></p>
     <p data-mock="hide">A demo website for a fictional business, made by Gunjan Chhetri. <a href="../../#contact">Get one like this</a></p>
-    <p data-mock="show" hidden data-mock-text="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}."></p>
+    <p data-mock="show" hidden data-mock-text="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}. Text, photos, prices and hours are examples."></p>
   </div>
 </footer>
 
@@ -778,7 +761,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
   <div class="dlg-head on-blue">
     <div>
       <h2 id="book-title">Book this clean</h2>
-      <p data-mock-text="Takes about 30 seconds. Sample booking form.">Takes about 30 seconds. Nothing to pay now.</p>
+      <p data-mock-text="Takes about 30 seconds.">Takes about 30 seconds. Nothing to pay now.</p>
     </div>
     <button type="button" class="x" id="book-close" aria-label="Close booking">×</button>
   </div>
@@ -813,7 +796,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
     </div>
     <p class="small" id="b-err" aria-live="assertive"></p>
     <button type="submit" class="btn btn-primary">Request this booking</button>
-    <p class="small" data-mock-text="Nothing is sent from this mock-up.">We’ll text to confirm within the hour (Mon–Sat, 8am – 6pm).</p>
+    <p class="small" data-mock-text="We’ll be in touch to confirm your booking.">We’ll text to confirm within the hour (Mon–Sat, 8am – 6pm).</p>
   </form>
   <div class="dlg-body" id="book-done" hidden>
     <div class="done">
@@ -855,11 +838,14 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
   if (B.area) set('area', (el) => { el.textContent = B.area; });
   if (B.postcode) set('postcode', (el) => { el.textContent = B.postcode; });
   set('area-line', (el) => { el.textContent = [B.area, 'Manchester'].filter(Boolean).join(', ') + (B.postcode ? ` ${B.postcode}` : ''); });
-  set('based-in', (el) => { el.textContent = B.area ? `Based in ${B.area}. ` : ''; });
+  set('based-in', (el) => { el.textContent = B.area ? `Based in ${B.area}, we clean homes across the neighbourhood and nearby.` : 'We clean homes across Manchester and nearby.'; });
   set('pc-placeholder', (el) => { el.placeholder = `e.g. ${B.postcode || 'M20'} 4AB`; });
   const digits = (B.tel || B.phone || '').replace(/[^\d+]/g, '');
-  set('phone', (el) => { el.textContent = B.phone || 'Your phone number'; });
-  set('call-phone', (el) => { el.textContent = B.phone ? `Call ${B.phone}` : 'Your phone number'; });
+  set('phone', (el) => { el.textContent = B.phone || 'Book online'; });
+  set('call-phone', (el) => { el.textContent = B.phone ? `Call ${B.phone}` : 'Book online'; });
+  if (!digits) set('call-word', (el) => { el.textContent = 'Book'; });
+  if (!digits) all('.head-call svg').forEach((el) => el.setAttribute('hidden', ''));
+  if (!digits) all('.mob-bar [data-biz="tel"]').forEach((el) => { el.textContent = 'Book online'; });
   set('tel', (el) => { el.href = digits ? `tel:${digits}` : '#price'; });
   const has = (v) => v !== null && v !== undefined && v !== '';
   const hasRating = has(B.rating) && has(B.reviews);
@@ -867,10 +853,19 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
   if (hasRating) set('rating-text', (el) => {
     el.textContent = MOCK ? `${B.rating} from ${B.reviews} Google reviews` : `${B.rating} average from ${B.reviews}+ reviews by tenants, landlords and home owners`;
   });
-  set('mock-stars', (el) => { el.hidden = true; });
+  set('mock-stars', (el) => { el.hidden = !hasRating; });
   set('mock-reviews', (el) => {
-    el.textContent = hasRating ? `★ ${B.rating} from ${B.reviews} Google reviews. Your newest reviews appear here automatically.` : 'Your Google reviews appear here.';
+    el.textContent = hasRating ? `${B.rating} out of 5 from ${B.reviews} Google reviews` : '';
+    el.hidden = !hasRating;
   });
+  set('maps-link', (el) => {
+    if (B.maps) { el.href = B.maps; el.hidden = false; if (!hasRating) el.textContent = 'See what customers say on Google →'; }
+  });
+  if (MOCK && !hasRating && !B.maps) {
+    const rev = document.getElementById('reviews');
+    if (rev) rev.hidden = true;
+    all('a[href="#reviews"]').forEach((a) => { a.hidden = true; });
+  }
   if (B.instagram) {
     set('instagram', (el) => { el.textContent = String(B.instagram).replace(/^@/, ''); });
     set('insta-line', (el) => { el.hidden = false; });
@@ -1063,7 +1058,7 @@ dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
         <div class="not"><h3>Not included</h3><ul>${d.not.map((t) => `<li>${crossSvg}<span>${t}</span></li>`).join('')}</ul></div>
       </div>
       <div class="panel-side">
-        <div class="panel-photo" style="position:relative"><img src="${d.img[0]}" width="1400" height="933" alt="${d.img[1]}" loading="lazy">${MOCK ? '<span class="photo-tag">Sample photo</span>' : ''}</div>
+        <div class="panel-photo" style="position:relative"><img src="${d.img[0]}" width="1400" height="933" alt="${d.img[1]}" loading="lazy"></div>
       </div>
       <div class="panel-foot">
         <a class="btn btn-ink" href="#price" data-pick="${k}">${({regular:'Price a regular clean',deep:'Price a deep clean',eot:'Price an end-of-tenancy clean',builders:'Price an after-builders clean'})[k]}</a>
