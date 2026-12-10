@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<script>window.BIZ=/*BIZ*/{"name": "Briscoe Lane Bakery", "area": "Manchester", "postcode": "M40", "phone": "0161 681 3714", "tel": "+441616813714", "rating": 4.5, "reviews": 196, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
+<script>if (window.BIZ && BIZ.mockup) document.documentElement.classList.add('mockup');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lark &amp; Leaven · Bakery &amp; café in Levenshulme, Manchester</title>
+<meta name="description" content="Lark &amp; Leaven is a neighbourhood bakery and café in Levenshulme, Manchester: long-proved sourdough, pastries out of the oven by 7:30, good coffee and celebration cakes made to order.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --oven: oklch(0.19 0.016 45);
+    --oven-2: oklch(0.25 0.018 45);
+    --page: oklch(0.99 0.002 60);
+    --ink: oklch(0.22 0.014 45);
+    --ink-soft: oklch(0.44 0.014 45);
+    --crust: oklch(0.5 0.13 38);
+    --crust-deep: oklch(0.42 0.115 36);
+    --wheat: oklch(0.85 0.075 75);
+    --mist: oklch(0.82 0.012 60);
+    --hair: oklch(0.87 0.008 60);
+    --hair-dark: oklch(1 0 0 / 0.16);
+    --white: oklch(1 0 0);
+
+    --sans: "Jost", "Futura", "Avenir Next", system-ui, sans-serif;
+    --script: "Sacramento", "Snell Roundhand", cursive;
+
+    --gutter: 20px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --z-head: 10;
+    --z-sticky: 200;
+    --z-bar: 210;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 56px; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 400 1.0625rem/1.65 var(--sans);
+    padding-bottom: 74px;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  h1, h2, h3 { font-weight: 300; line-height: 1.1; margin: 0; text-wrap: balance; }
+  p { margin: 0; text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--crust); outline-offset: 3px; }
+  .on-dark :focus-visible { outline-color: var(--wheat); }
+  .wrap { width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+  @media (min-width: 900px) { :root { --gutter: 40px; } }
+
+  html.mockup [data-mock="hide"], html:not(.mockup) [data-mock="show"], [data-empty] { display: none !important; }
+  .sample { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 3px 10px; background: var(--wheat); color: var(--ink); font: 500 0.72rem/1.3 var(--sans); letter-spacing: 0.04em; text-transform: none; white-space: nowrap; }
+  .sample-row { margin-top: 16px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  .caps { text-transform: uppercase; letter-spacing: 0.16em; font-size: 0.78rem; font-weight: 500; }
+  .script { font-family: var(--script); font-weight: 400; font-size: 1.45em; line-height: 0.8; letter-spacing: 0; text-transform: none; }
+
+  /* ---------- Demo bar ---------- */
+  .demo-bar { position: sticky; top: 0; z-index: var(--z-bar); background: var(--oven); color: var(--white); font-size: 0.8125rem; line-height: 1.3; border-bottom: 1px solid var(--hair-dark); }
+  .demo-bar .wrap { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+  .demo-bar a { color: var(--white); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+  .demo-bar a:hover { text-decoration: underline; }
+  .demo-bar .back { color: var(--mist); white-space: nowrap; }
+  .demo-bar .msg { flex: 1; min-width: 0; }
+  .demo-bar .msg[data-mock="hide"] span { display: none; }
+  .demo-bar .msg[data-mock="show"] { padding: 6px 0; font-size: 0.75rem; line-height: 1.3; }
+  .demo-bar .cta { font-weight: 500; color: var(--wheat); white-space: nowrap; }
+  @media (min-width: 640px) {
+    .demo-bar .msg[data-mock="hide"] span { display: inline; }
+    .demo-bar .msg[data-mock="show"] { font-size: 0.8125rem; }
+  }
+
+  /* ---------- Hero with overlaid header ---------- */
+  .site-head { position: relative; z-index: var(--z-head); height: 76px; color: var(--white); }
+  .site-head .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .wordmark {
+    display: inline-flex; align-items: center; min-height: 44px; min-width: 0;
+    text-decoration: none; text-transform: uppercase; letter-spacing: 0.24em; font-weight: 400; font-size: 1rem; line-height: 1.25;
+  }
+  .wordmark span { min-width: 0; overflow-wrap: anywhere; }
+  .site-head .wordmark.long { letter-spacing: 0.12em; font-size: 0.82rem; }
+  .site-nav { display: none; }
+  .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
+  .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; }
+  .site-nav a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+  .head-call {
+    flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px;
+    border: 1px solid oklch(1 0 0 / 0.6); text-decoration: none;
+  }
+  .head-call:hover { background: var(--white); color: var(--ink); }
+  .head-call .num { display: none; }
+  @media (min-width: 960px) {
+    .site-nav { display: block; }
+    .head-call .num { display: inline; }
+    .head-call .word { display: none; }
+  }
+
+  .hero { position: relative; margin-top: -76px; background: var(--oven); color: var(--white); min-height: max(560px, calc(100svh - 118px)); display: flex; align-items: flex-end; overflow: hidden; }
+  @media (min-width: 960px) { .hero { min-height: max(620px, calc(100svh - 44px)); } }
+  .hero-media { position: absolute; inset: 0; }
+  .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; animation: settle 2.6s var(--ease) both; }
+  .hero-media::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, oklch(0.15 0.015 45 / 0.62) 0%, oklch(0.15 0.015 45 / 0.2) 30%, oklch(0.15 0.015 45 / 0.45) 58%, oklch(0.13 0.015 45 / 0.88) 100%);
+  }
+  @keyframes settle { from { transform: scale(1.06); } to { transform: none; } }
+  .hero-content { position: relative; width: 100%; text-align: center; padding-top: 120px; padding-bottom: 40px; }
+  @media (min-width: 900px) { .hero-content { padding-bottom: 64px; } }
+  .hero h1 .script { display: block; font-size: clamp(3.1rem, 13vw, 6rem); line-height: 1.05; color: var(--white); }
+  .hero h1 .sub { display: block; margin: 18px auto 0; max-width: 30ch; font-size: clamp(1.1rem, 3.4vw, 1.4rem); line-height: 1.45; letter-spacing: 0.01em; color: var(--white); }
+  .hero-lede { margin: 14px auto 0; max-width: 46ch; color: var(--mist); font-size: 1rem; }
+  @media (max-width: 479px) { .hero-lede { display: none; } }
+  .hero-meta { margin-top: 22px; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 0.92rem; color: var(--mist); }
+  .open-pill { display: inline-flex; align-items: center; gap: 10px; color: var(--white); }
+  .open-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mist); flex: none; }
+  .open-pill[data-open="true"] .dot { background: oklch(0.78 0.15 150); box-shadow: 0 0 0 4px oklch(0.78 0.15 150 / 0.22); }
+  .open-pill[data-open="false"] .dot { background: var(--wheat); }
+  .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+  .hero-actions .btn { flex: 1 1 140px; max-width: 240px; padding: 0 12px; letter-spacing: 0.12em; }
+  @media (min-width: 640px) { .hero-actions .btn { padding: 0 26px; letter-spacing: 0.16em; } }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 52px; padding: 0 26px; border: 1px solid transparent; border-radius: 0;
+    font: 500 0.8rem/1 var(--sans); letter-spacing: 0.16em; text-transform: uppercase;
+    text-decoration: none; cursor: pointer; transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+  }
+  .btn-light { background: var(--white); color: var(--ink); }
+  .btn-light:hover { background: var(--wheat); }
+  .btn-outline-light { border-color: oklch(1 0 0 / 0.7); color: var(--white); background: transparent; }
+  .btn-outline-light:hover { background: var(--white); color: var(--ink); }
+  .btn-dark { background: var(--ink); color: var(--white); }
+  .btn-dark:hover { background: var(--crust-deep); }
+  .btn-outline { border-color: var(--ink); color: var(--ink); background: transparent; }
+  .btn-outline:hover { background: var(--ink); color: var(--white); }
+
+  /* ---------- Shared section bits ---------- */
+  section { scroll-margin-top: 50px; }
+  .section { padding: 72px 0; }
+  @media (min-width: 900px) { .section { padding: 112px 0; } }
+  .title { font-size: clamp(2.1rem, 7vw, 3.4rem); font-weight: 300; letter-spacing: -0.005em; }
+  .title .script { color: var(--crust); line-height: 1; padding: 0 0.06em; }
+  .on-dark .title .script { color: var(--wheat); }
+  .intro { margin-top: 14px; color: var(--ink-soft); max-width: 56ch; }
+  .on-dark .intro { color: var(--mist); }
+  .center { text-align: center; }
+  .center .intro { margin-left: auto; margin-right: auto; }
+
+  /* ---------- Bake board ---------- */
+  .bakes { padding: 56px 0 64px; border-bottom: 1px solid var(--hair); }
+  .bakes-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; }
+  .bakes-head h2 { font-size: 1.5rem; }
+  .bakes-head p { color: var(--ink-soft); font-size: 0.95rem; }
+  .bakes ol { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--hair); }
+  .bakes li { display: grid; grid-template-columns: 5.2rem 1fr; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--hair); }
+  .bakes time { font-weight: 300; font-size: 1.6rem; line-height: 1; font-variant-numeric: tabular-nums; color: var(--crust); }
+  .bakes .gone { color: var(--ink-soft); text-decoration: line-through; text-decoration-thickness: 1px; }
+  .bakes .tag { white-space: nowrap; display: inline-block; margin-left: 8px; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--crust-deep); }
+  @media (min-width: 900px) {
+    .bakes ol { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 0; }
+    .bakes li { display: block; padding: 6px 24px 4px; border-bottom: 0; border-left: 1px solid var(--hair); }
+    .bakes li:first-child { border-left: 0; padding-left: 0; }
+    .bakes time { display: block; font-size: 2.6rem; margin-bottom: 10px; }
+  }
+
+  /* ---------- Fresh this December (dark band) ---------- */
+  .fresh { background: var(--oven); color: var(--white); padding: 64px 0 68px; }
+  .fresh-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; }
+  .fresh-head p { color: var(--mist); }
+  .fresh-list {
+    list-style: none; margin: 32px calc(var(--gutter) * -1) 0; padding: 0 var(--gutter);
+    display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 74%);
+    gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
+  }
+  .fresh-list li { scroll-snap-align: start; padding: 4px 22px 6px; border-left: 1px solid var(--hair-dark); display: flex; flex-direction: column; gap: 10px; }
+  .fresh-list li:first-child { border-left: 0; padding-left: 0; }
+  .fresh-list h3 { font-size: 1.35rem; font-weight: 400; }
+  .fresh-list p { color: var(--mist); font-size: 0.95rem; }
+  .fresh-list .price { margin-top: auto; padding-top: 8px; color: var(--wheat); font-weight: 500; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+  @media (min-width: 900px) {
+    .fresh { padding: 96px 0; }
+    .fresh-list { grid-auto-flow: row; grid-template-columns: repeat(5, 1fr); margin: 44px 0 0; padding: 0; overflow: visible; }
+  }
+
+  /* ---------- Menu ---------- */
+  .menu-layout { display: grid; gap: 40px; margin-top: 40px; }
+  .menu-photo { margin: 0 calc(var(--gutter) * -1); }
+  .menu-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .menu-lists { display: grid; gap: 44px; }
+  .menu-col h3 { padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
+  .menu-col ul { list-style: none; margin: 0; padding: 0; }
+  .menu-col li { padding: 13px 0; border-bottom: 1px solid var(--hair); }
+  .item-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+  .item-row .p { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .menu-col li small { display: block; color: var(--ink-soft); font-size: 0.92rem; margin-top: 1px; }
+  .menu-coffee { display: grid; gap: 20px; align-content: start; }
+  .menu-coffee img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+  .menu-note { margin-top: 36px; font-size: 0.92rem; color: var(--ink-soft); max-width: 70ch; }
+  @media (min-width: 760px) { .menu-lists { grid-template-columns: 1fr 1fr; gap: 44px 48px; } .menu-photo { margin: 0; } }
+  @media (min-width: 1040px) {
+    .menu-layout { grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: start; }
+    .menu-photo { position: sticky; top: 72px; }
+    .menu-photo img { aspect-ratio: 4 / 5; }
+  }
+
+  /* ---------- Cakes ---------- */
+  .cakes { border-top: 1px solid var(--hair); }
+  .cakes-grid { display: grid; gap: 40px; margin-top: 40px; }
+  .cake-aside figure { margin: 0 calc(var(--gutter) * -1); }
+  .cake-aside img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .cake-facts { list-style: none; margin: 22px 0 0; padding: 0; }
+  .cake-facts li { padding: 12px 0; border-bottom: 1px solid var(--hair); }
+  .cake-facts li:first-child { border-top: 1px solid var(--hair); }
+
+  .cake-form { border: 1px solid var(--hair); padding: 24px 18px 26px; background: var(--white); }
+  fieldset { border: 0; margin: 0 0 28px; padding: 0; min-width: 0; }
+  legend { display: block; padding: 0; margin-bottom: 12px; }
+  .hint { font-weight: 400; color: var(--ink-soft); font-size: 0.9rem; }
+
+  .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .choice { position: relative; }
+  .choice input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+  .choice span {
+    display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 64px; height: 100%;
+    padding: 10px 14px; border: 1px solid var(--hair); line-height: 1.3; transition: border-color 0.2s, background-color 0.2s;
+  }
+  .choice small { color: var(--ink-soft); font-size: 0.86rem; }
+  .choice input:hover + span { border-color: var(--ink-soft); }
+  .choice input:checked + span { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: oklch(0.97 0.006 60); }
+  .choice input:focus-visible + span { outline: 2px solid var(--crust); outline-offset: 2px; }
+  .sizes { grid-template-columns: repeat(3, 1fr); }
+  .sizes .choice span { align-items: center; text-align: center; }
+  .nw { white-space: nowrap; }
+
+  .field { margin-bottom: 18px; }
+  .field label { display: block; margin-bottom: 6px; font-weight: 500; }
+  input[type="text"], input[type="tel"], input[type="date"], select {
+    width: 100%; min-height: 50px; padding: 10px 14px; font: inherit; color: var(--ink);
+    background: var(--white); border: 1px solid var(--ink-soft); border-radius: 0;
+  }
+  select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23332a26' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px; }
+  input::placeholder { color: oklch(0.5 0.01 45); }
+  input:focus-visible, select:focus-visible { outline: 2px solid var(--crust); outline-offset: 1px; border-color: var(--crust); }
+  .counter { font-size: 0.85rem; color: var(--ink-soft); margin-top: 4px; text-align: right; font-variant-numeric: tabular-nums; }
+  .two { display: grid; gap: 0 14px; }
+  @media (min-width: 520px) { .two { grid-template-columns: 1fr 1fr; } }
+  .checks { display: grid; gap: 2px; }
+  .check { display: flex; align-items: center; gap: 12px; min-height: 44px; cursor: pointer; }
+  .check input { width: 20px; height: 20px; accent-color: var(--ink); flex: none; margin: 0; }
+
+  .total { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 16px; margin-top: 8px; padding: 20px; background: var(--oven); color: var(--white); }
+  .total-label { color: var(--mist); }
+  .total-amount { font-weight: 300; font-size: 2.6rem; line-height: 1; color: var(--white); font-variant-numeric: tabular-nums; }
+  .total-break { font-size: 0.88rem; color: var(--mist); width: 100%; }
+  .total .btn { flex: 1 1 200px; }
+  .form-error { color: var(--crust-deep); font-weight: 500; margin-top: 12px; }
+  .demo-note { margin-top: 16px; padding: 16px 18px; background: oklch(0.96 0.03 150); color: oklch(0.3 0.06 150); border: 1px solid oklch(0.75 0.08 150); }
+  .demo-note[hidden], .form-error[hidden] { display: none; }
+  @media (min-width: 900px) {
+    .cakes-grid { grid-template-columns: 0.9fr 1.1fr; gap: 64px; align-items: start; }
+    .cake-aside { position: sticky; top: 72px; }
+    .cake-aside figure { margin: 0; }
+    .cake-aside img { aspect-ratio: 4 / 5; }
+    .cake-form { padding: 36px; }
+  }
+
+  /* ---------- Story ---------- */
+  .story { background: var(--oven); color: var(--white); }
+  .story-grid { display: grid; }
+  .story figure { margin: 0; position: relative; }
+  .story img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; }
+  .story figcaption { position: absolute; left: 12px; bottom: 12px; }
+  .story-body { padding: 56px var(--gutter) 64px; max-width: 620px; }
+  .story-body p { color: var(--mist); }
+  .story-body p + p { margin-top: 14px; }
+  .story .title { margin-bottom: 20px; }
+  .signoff { font-family: var(--script); font-size: 2.4rem; line-height: 1; color: var(--wheat) !important; margin-top: 22px !important; }
+  @media (min-width: 900px) {
+    .story-grid { grid-template-columns: 1.1fr 1fr; align-items: center; }
+    .story img { aspect-ratio: auto; min-height: 640px; }
+    .story-body { padding: 80px 64px; }
+  }
+
+  /* ---------- Reviews ---------- */
+  .rating-head { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 14px; margin-top: 20px; color: var(--ink-soft); }
+  .rating-big { font-size: 2rem; font-weight: 300; color: var(--ink); line-height: 1; }
+  .stars { display: inline-flex; gap: 2px; color: var(--crust); }
+  .mock-review { margin: 32px auto 0; max-width: 620px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); padding: 28px 0; font-size: 1.25rem; font-weight: 300; text-align: center; }
+  .review-list { list-style: none; margin: 44px 0 0; padding: 0; display: grid; text-align: left; }
+  .review { padding: 28px 0; border-top: 1px solid var(--hair); }
+  .review blockquote { margin: 0; font-size: 1.15rem; font-weight: 300; line-height: 1.6; }
+  .review .who { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+  .review .who .caps { color: var(--ink); }
+  .review-meta { font-size: 0.86rem; color: var(--ink-soft); }
+  @media (min-width: 900px) {
+    .review-list { grid-template-columns: repeat(3, 1fr); }
+    .review { padding: 8px 36px; border-top: 0; border-left: 1px solid var(--hair); }
+    .review:first-child { border-left: 0; padding-left: 0; }
+  }
+
+  /* ---------- Instagram grid ---------- */
+  .insta { padding-top: 0; }
+  .handle { margin-top: 10px; color: var(--crust-deep); }
+  .insta-grid { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; text-align: left; }
+  .insta-grid li { aspect-ratio: 1; overflow: hidden; position: relative; }
+  .insta-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease); }
+  .insta-grid li:hover img { transform: scale(1.04); }
+  .post-text { height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding: 16px; }
+  .post-text p { font-family: var(--script); font-size: clamp(1.7rem, 7.4vw, 2.6rem); line-height: 1.05; }
+  .post-text small { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; }
+  .post-a { background: var(--crust-deep); color: var(--white); }
+  .post-b { background: var(--oven); color: var(--white); }
+  .post-b small, .post-a small { color: oklch(0.92 0.02 60); }
+  @media (min-width: 760px) { .insta-grid { grid-template-columns: repeat(3, 1fr); } .post-text { padding: 26px; } .post-text p { font-size: 2.6rem; } }
+
+  /* ---------- Find us ---------- */
+  .find { background: var(--oven); color: var(--white); }
+  .find-grid { display: grid; gap: 40px; margin-top: 40px; }
+  .find-grid > * { min-width: 0; }
+  .map {
+    position: relative; overflow: hidden; aspect-ratio: 4 / 3.4;
+    background-color: oklch(0.29 0.012 45);
+    background-image:
+      linear-gradient(90deg, transparent 0 22%, oklch(0.38 0.012 45) 22% 23.4%, transparent 23.4% 61%, oklch(0.38 0.012 45) 61% 62.2%, transparent 62.2%),
+      linear-gradient(0deg, transparent 0 30%, oklch(0.38 0.012 45) 30% 31.6%, transparent 31.6% 71%, oklch(0.38 0.012 45) 71% 72.4%, transparent 72.4%);
+  }
+  .map .park { position: absolute; left: 66%; top: 6%; width: 28%; height: 20%; background: oklch(0.36 0.045 140); }
+  .map .road-main { position: absolute; left: 40%; top: -10%; width: 26px; height: 130%; background: oklch(0.48 0.035 70); transform: rotate(-12deg); }
+  .map .rail { position: absolute; left: -5%; top: 82%; width: 110%; height: 0; border-top: 3px dashed oklch(0.62 0.01 60); transform: rotate(-4deg); }
+  .map .label { position: absolute; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--white); background: oklch(0.19 0.016 45 / 0.9); padding: 3px 7px; white-space: nowrap; }
+  .map .station { position: absolute; left: 70%; top: 79%; width: 14px; height: 14px; border-radius: 50%; background: var(--oven); border: 3px solid var(--white); }
+  .map .pin { position: absolute; left: 58%; top: 44%; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; }
+  .map .pin-flag { background: var(--white); color: var(--ink); padding: 7px 12px; font-size: 0.76rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; line-height: 1.3; width: max-content; max-width: min(220px, 56vw); text-align: center; }
+  .map .pin-stem { width: 1px; height: 22px; background: var(--white); }
+  .map .pin-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--wheat); box-shadow: 0 0 0 6px oklch(0.85 0.075 75 / 0.25); }
+  .map-cap { margin-top: 12px; font-size: 0.9rem; color: var(--mist); }
+  .find h3 { margin-bottom: 14px; color: var(--white); }
+  .hours-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .hours-table th, .hours-table td { text-align: left; padding: 12px 0; border-bottom: 1px solid var(--hair-dark); font-weight: 300; }
+  .hours-table td { text-align: right; }
+  .hours-table tr.today th, .hours-table tr.today td { font-weight: 500; color: var(--wheat); }
+  .hours-table tr.today th::after { content: "Today"; margin-left: 10px; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; border: 1px solid var(--wheat); padding: 2px 7px; vertical-align: 2px; }
+  .contact-block { margin-top: 32px; display: grid; gap: 16px; }
+  .call-big { justify-self: start; }
+  .find address { font-style: normal; color: var(--white); }
+  .find .muted { color: var(--mist); }
+  @media (min-width: 900px) { .find-grid { grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: start; } }
+
+  /* ---------- Footer ---------- */
+  .site-foot { background: oklch(0.15 0.014 45); color: var(--mist); padding: 48px 0 44px; font-size: 0.92rem; border-top: 1px solid var(--hair-dark); }
+  .site-foot .wrap { display: grid; gap: 10px; }
+  .site-foot .wordmark { color: var(--white); min-height: 0; margin-bottom: 6px; }
+
+  /* ---------- Mobile action bar ---------- */
+  .action-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky);
+    display: grid; grid-template-columns: 1fr 1.3fr; gap: 8px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: oklch(0.99 0.002 60 / 0.97); border-top: 1px solid var(--hair);
+  }
+  .action-bar .btn { min-height: 48px; padding: 0 12px; }
+  @media (min-width: 960px) { .action-bar { display: none; } body { padding-bottom: 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar on-dark" role="region" aria-label="About this demo">
+  <div class="wrap">
+    <a class="back" href="../../#demos" data-mock="hide">← All demos</a>
+    <p class="msg" data-mock="hide">Demo website by Gunjan Chhetri<span> · This could be your business</span></p>
+    <a class="cta" href="../../#contact" data-mock="hide">Get one like this →</a>
+    <p class="msg" data-mock="show">Mock-up for <span data-biz="name">Lark &amp; Leaven</span> by Gunjan Chhetri · Not the official <span data-biz="name">Lark &amp; Leaven</span> website. Photos, prices and opening hours are samples.</p>
+    <a class="cta" href="https://gunjchhetri.github.io/websites/#contact" data-mock="show">Get this website →</a>
+  </div>
+</div>
+
+<header class="site-head on-dark">
+    <div class="wrap">
+      <a class="wordmark" href="#top"><span data-biz="name">Lark &amp; Leaven</span></a>
+      <nav class="site-nav caps" aria-label="Main">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#cakes">Cakes</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#find">Find us</a></li>
+        </ul>
+      </nav>
+      <a class="head-call caps" href="tel:+441614960418" data-biz-tel>
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+        <span class="word">Call</span><span class="num" data-biz="phone">0161 496 0418</span>
+      </a>
+    </div>
+</header>
+
+<main id="top">
+  <section class="hero on-dark" aria-labelledby="hero-title">
+    <div class="hero-media">
+      <img src="../../demos/bakery/img/hero.jpg" width="1400" height="933" alt="Dark-crusted sourdough loaves cooling on a floured wooden bench in the low light before dawn." fetchpriority="high">
+    </div>
+    <div class="wrap hero-content">
+      <h1 id="hero-title">
+        <span class="script">Baked before sunrise</span>
+        <span class="sub">Sourdough, pastries &amp; celebration cakes in <span data-biz="area">Levenshulme</span>, Manchester</span>
+      </h1>
+      <p class="hero-lede" data-mock="hide">A small bakery and café near the station. Bread proved for 36 hours, croissants out by 7:30, and when it’s gone, it’s gone.</p>
+      <p class="hero-lede" data-mock="show">Fresh bread, pastries and coffee every morning, and celebration cakes made to order.</p>
+      <div class="hero-meta">
+        <p class="open-pill" id="open-pill" data-open="unknown" data-mock="hide"><span class="dot" aria-hidden="true"></span><span id="open-text">Open Tuesday to Sunday from 7:30am</span></p>
+        <p class="hours-mini">Tue–Fri 7:30–4 · Sat 8–4 · Sun 9–2 · Closed Mondays<span class="sample" data-mock="show">Sample hours</span></p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#cakes">Order a cake</a>
+        <a class="btn btn-outline-light" href="#find">Find us</a>
+      </div>
+    </div>
+  </section>
+
+<section class="bakes" aria-labelledby="board-title">
+  <div class="wrap">
+    <div class="bakes-head">
+      <h2 id="board-title">Out of the oven today</h2>
+      <p data-mock="hide">Written up by whoever’s on the counter</p>
+      <p data-mock="show"><span class="sample" style="margin-left:0">Sample bake times: yours go here</span></p>
+    </div>
+    <ol>
+      <li><time datetime="06:50">6:50</time><span>Country white sourdough</span></li>
+      <li><time datetime="07:10">7:10</time><span>Seeded rye &amp; spelt</span></li>
+      <li><time datetime="07:25">7:25</time><span>Croissants &amp; pain au chocolat</span></li>
+      <li><time datetime="08:40">8:40</time><span><span class="gone">Cardamom buns</span><span class="tag">Sold out</span></span></li>
+      <li><time datetime="11:30">11:30</time><span>Rosemary focaccia, second tray</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fresh on-dark" aria-labelledby="fresh-title">
+  <div class="wrap">
+    <div class="fresh-head">
+      <h2 class="title" id="fresh-title">Fresh this <span class="script">December</span></h2>
+      <p>Seasonal bakes, here until the 24th<span class="sample" data-mock="show">Sample prices: yours go here</span></p>
+    </div>
+    <ul class="fresh-list">
+      <li><h3>Mince pies</h3><p>Orange-zest shortcrust, our own mincemeat with a splash of brandy.</p><span class="price">£3.20 · 6 for £17</span></li>
+      <li><h3>Stollen</h3><p>Marzipan all the way through. Sold by the slice or as a whole loaf.</p><span class="price">£3.80 a slice</span></li>
+      <li><h3>Clementine &amp; almond cake</h3><p>Gluten-free, damp and sticky. Lovely with a flat white.</p><span class="price">£4.20</span></li>
+      <li><h3>Gingerbread morning bun</h3><p>Laminated dough, black treacle and ginger sugar.</p><span class="price">£3.70</span></li>
+      <li><h3>Panettone</h3><p>Three-day dough, candied peel and sultanas. Pre-order for Christmas.</p><span class="price">£24 a loaf</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="menu" aria-labelledby="menu-title">
+  <div class="wrap">
+    <h2 class="title" id="menu-title">On the <span class="script">counter</span></h2>
+    <p class="intro">Everything is baked here, overnight and through the morning. Sit in with a coffee or take a loaf home.</p>
+    <p class="sample-row" data-mock="show"><span class="sample" style="margin-left:0">Sample prices: yours go here</span></p>
+
+    <div class="menu-layout">
+      <figure class="menu-photo" style="margin-top:0;margin-bottom:0">
+        <img src="../../demos/bakery/img/pastries.jpg" width="1200" height="800" loading="lazy" alt="A dark tray of just-baked croissants and sugared cardamom knots.">
+      </figure>
+
+      <div class="menu-lists">
+        <div class="menu-col">
+          <h3 class="caps">Bread</h3>
+          <ul>
+            <li><div class="item-row"><span>Country white sourdough</span><span class="p">£4.80</span></div><small>Our everyday loaf. 36-hour prove.</small></li>
+            <li><div class="item-row"><span>Seeded rye &amp; spelt</span><span class="p">£5.20</span></div><small>Sunflower, pumpkin, linseed.</small></li>
+            <li><div class="item-row"><span>Wholemeal tin</span><span class="p">£4.20</span></div><small>Slices well for toast and sandwiches.</small></li>
+            <li><div class="item-row"><span>Baguette</span><span class="p">£2.80</span></div></li>
+            <li><div class="item-row"><span>Rosemary focaccia</span><span class="p">£3.50</span></div><small>Per slab. Sea salt and good olive oil.</small></li>
+          </ul>
+        </div>
+
+        <div class="menu-col">
+          <h3 class="caps">Pastries &amp; savoury</h3>
+          <ul>
+            <li><div class="item-row"><span>Butter croissant</span><span class="p">£3.20</span></div></li>
+            <li><div class="item-row"><span>Pain au chocolat</span><span class="p">£3.50</span></div></li>
+            <li><div class="item-row"><span>Almond croissant</span><span class="p">£3.90</span></div></li>
+            <li><div class="item-row"><span>Cardamom bun</span><span class="p">£3.60</span></div><small>The one that sells out first.</small></li>
+            <li><div class="item-row"><span>Cinnamon bun</span><span class="p">£3.40</span></div></li>
+            <li><div class="item-row"><span>Pork &amp; fennel sausage roll</span><span class="p">£4.20</span></div></li>
+            <li><div class="item-row"><span>Cheese &amp; leek scone</span><span class="p">£3.30</span></div><small>Vegetarian.</small></li>
+          </ul>
+        </div>
+
+        <div class="menu-col menu-coffee">
+          <img src="../../demos/bakery/img/coffee.jpg" width="1400" height="933" loading="lazy" alt="A flat white with leaf latte art in a speckled cup beside a golden croissant on a marble café table.">
+          <div>
+            <h3 class="caps">Coffee &amp; drinks</h3>
+            <ul>
+              <li><div class="item-row"><span>Espresso</span><span class="p">£2.60</span></div></li>
+              <li><div class="item-row"><span>Flat white</span><span class="p">£3.40</span></div></li>
+              <li><div class="item-row"><span>Latte / cappuccino</span><span class="p">£3.60</span></div><small>Oat or soya at no extra charge.</small></li>
+              <li><div class="item-row"><span>Hot chocolate</span><span class="p">£3.70</span></div></li>
+              <li><div class="item-row"><span>Pot of tea</span><span class="p">£2.80</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="menu-note">Our bakery uses wheat, rye, eggs, milk, nuts and sesame. Ask at the counter and we’ll tell you exactly what’s in anything. Prices include VAT.</p>
+  </div>
+</section>
+
+<section class="section cakes" id="cakes" aria-labelledby="cakes-title">
+  <div class="wrap">
+    <h2 class="title" id="cakes-title">Celebration <span class="script">cakes</span>, made to order</h2>
+    <p class="intro">Birthdays, christenings, retirements, Tuesdays. Build your cake below and see the price as you go.<span data-mock="hide"> We need three days’ notice.</span></p>
+    <p class="sample-row" data-mock="show"><span class="sample" style="margin-left:0">Sample cakes and prices: yours go here</span></p>
+
+    <div class="cakes-grid">
+      <div class="cake-aside">
+        <figure>
+          <img src="../../demos/bakery/img/cake.jpg" width="1400" height="933" loading="lazy" alt="A two-tier cake with smooth vanilla buttercream, fresh raspberries, rosemary sprigs and pressed violas, on a ceramic stand.">
+        </figure>
+        <ul class="cake-facts" data-mock="hide">
+          <li>Hand-piped message on top, free</li>
+          <li>Gluten-free and vegan sponges on request</li>
+          <li>Boxed and ready to collect from the shop</li>
+        </ul>
+      </div>
+
+      <form class="cake-form" id="cake-form" novalidate>
+        <fieldset>
+          <legend class="caps">1 · Cake</legend>
+          <div class="choice-grid" id="type-choices">
+            <label class="choice"><input type="radio" name="type" value="sponge" checked><span>Victoria sponge<small>from £34</small></span></label>
+            <label class="choice"><input type="radio" name="type" value="layer"><span>Buttercream layer cake<small>from £42</small></span></label>
+            <label class="choice"><input type="radio" name="type" value="choc"><span>Chocolate fudge<small>from £44</small></span></label>
+            <label class="choice"><input type="radio" name="type" value="naked"><span>Naked cake with fruit<small>from £40</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend class="caps">2 · Size</legend>
+          <div class="choice-grid sizes">
+            <label class="choice"><input type="radio" name="size" value="8" checked><span>Serves 8<small>6 inch</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="12"><span>Serves 12<small>8 inch</small></span></label>
+            <label class="choice"><input type="radio" name="size" value="20"><span>Serves 20<small>10 inch</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend class="caps">3 · Flavour &amp; finish</legend>
+          <div class="field">
+            <label for="flavour">Flavour</label>
+            <select id="flavour" name="flavour">
+              <option value="vanilla">Vanilla &amp; raspberry jam</option>
+              <option value="lemon">Lemon &amp; elderflower</option>
+              <option value="coffee">Coffee &amp; walnut</option>
+              <option value="carrot">Carrot &amp; orange</option>
+              <option value="caramel">Chocolate &amp; salted caramel (+£3)</option>
+              <option value="pistachio">Pistachio &amp; raspberry (+£4)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message on top <span class="hint">(optional, free)</span></label>
+            <input type="text" id="message" name="message" maxlength="30" placeholder="Happy 40th, Jo!" aria-describedby="msg-count">
+            <p class="counter" id="msg-count" aria-live="polite">0 of 30 characters</p>
+          </div>
+          <div class="checks" role="group" aria-label="Extras">
+            <label class="check"><input type="checkbox" name="flowers" id="flowers"> <span>Pressed flowers &amp; fresh berries <span class="nw">(+£6)</span></span></label>
+            <label class="check"><input type="checkbox" name="candles" id="candles"> <span>Candles in the box <span class="nw">(+£2)</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend class="caps">4 · Collection</legend>
+          <div class="two">
+            <div class="field">
+              <label for="date">Collection date</label>
+              <input type="date" id="date" name="date" required aria-describedby="date-hint">
+              <p class="hint" id="date-hint">At least 3 days from today. Closed Mondays.<span data-mock="show"> (Sample rules.)</span></p>
+            </div>
+            <div class="field">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="">Choose a time</option>
+                <option>8:00am</option><option>8:30am</option><option>9:00am</option><option>9:30am</option>
+                <option>10:00am</option><option>10:30am</option><option>11:00am</option><option>11:30am</option>
+                <option>12:00pm</option><option>12:30pm</option><option>1:00pm</option><option>1:30pm</option>
+                <option>2:00pm</option><option>2:30pm</option><option>3:00pm</option><option>3:30pm</option>
+              </select>
+            </div>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="total on-dark">
+          <div>
+            <p class="total-label caps">Your cake</p>
+            <p class="total-amount"><output id="total" aria-live="polite">£34</output></p>
+          </div>
+          <button class="btn btn-light" type="submit">Request this cake</button>
+          <p class="total-break" id="breakdown">Victoria sponge, serves 8 · Pay on collection</p>
+        </div>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <p class="demo-note" id="demo-note" role="status" hidden>This is a demo, so nothing was sent. On your own site, this cake order goes straight to your inbox (and you get a text), with the price already worked out.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="story on-dark" aria-labelledby="story-title">
+  <div class="story-grid">
+    <figure>
+      <img src="../../demos/bakery/img/baker.jpg" width="1400" height="933" loading="lazy" alt="A baker shaping a round of sourdough on a floured wooden bench, with proving baskets on the shelves behind.">
+      <figcaption class="sample" data-mock="show" style="margin-left:0">Sample photo</figcaption>
+    </figure>
+    <div class="story-body">
+      <h2 class="title" id="story-title"><span data-mock="hide">The dough starts <span class="script">the day before</span></span><span data-mock="show">About <span data-biz="name">Lark &amp; Leaven</span></span></h2>
+      <div data-mock="show">
+        <p>Your story goes here: who bakes, what comes out of the oven first, and what people queue for. Two or three short paragraphs in your own words.</p>
+        <p class="signoff">Your baker</p>
+      </div>
+      <div data-mock="hide">
+        <p>Nell mixes tomorrow’s bread every afternoon, folds it by hand, and leaves it to prove slowly overnight. By the time the street wakes up, it’s been shaped, scored and baked, and the shop smells like it.</p>
+        <p>We use flour from a mill in the Pennines, butter from Lancashire, and eggs from a farm outside Glossop. Nothing clever, just time.</p>
+        <p class="signoff">Nell, Sam &amp; the early shift</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section center" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <h2 class="title" id="reviews-title"><span data-mock="hide">What the <span class="script">neighbours</span> say</span><span data-mock="show">Reviews</span></h2>
+    <div class="rating-head" data-mock="hide" id="rating-head">
+      <span class="rating-big" data-biz="rating">4.9</span>
+      <span class="stars" role="img" aria-label="Rated 4.9 out of 5" id="rating-stars">
+        <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 6-5.3-3-5.3 3 1.1-6L1.4 7.7l6-.7z"/></svg>
+      </span>
+      <span class="rating-count">from <span data-biz="reviews">214</span> Google reviews</span>
+    </div>
+    <p class="mock-review" data-mock="show" id="mock-review">Your Google reviews appear here.</p>
+
+    <ul class="review-list" data-mock="hide">
+      <li class="review">
+        <blockquote><p>“Ordered a lemon &amp; elderflower cake for my mum’s 70th through the website. Took two minutes, the price was right there, and they texted to confirm the same afternoon. Not a crumb left.”</p></blockquote>
+        <p class="who"><span class="caps">Priya K.</span><span class="review-meta"><span aria-label="5 out of 5 stars">★★★★★</span> · 3 weeks ago</span></p>
+      </li>
+      <li class="review">
+        <blockquote><p>“Best sourdough I’ve had in Manchester. The cardamom buns are gone by eleven on a Saturday, so get there early.”</p></blockquote>
+        <p class="who"><span class="caps">Callum T.</span><span class="review-meta"><span aria-label="5 out of 5 stars">★★★★★</span> · 2 months ago</span></p>
+      </li>
+      <li class="review">
+        <blockquote><p>“Lovely staff, dog-friendly, and a really good flat white. My Thursday treat after the school run.”</p></blockquote>
+        <p class="who"><span class="caps">Joanne B.</span><span class="review-meta"><span aria-label="5 out of 5 stars">★★★★★</span> · 1 month ago</span></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section insta center" aria-labelledby="insta-title">
+  <div class="wrap">
+    <h2 class="title" id="insta-title">From the bakery <span class="script">feed</span></h2>
+    <p class="handle caps" data-biz="instagram">@larkandleaven</p>
+    <p class="sample-row" data-mock="show"><span class="sample" style="margin-left:0">Sample posts: your latest Instagram posts appear here</span></p>
+    <ul class="insta-grid">
+      <li><img src="../../demos/bakery/img/counter.jpg" width="1200" height="800" loading="lazy" alt="Morning counter: loaves on the shelves and a full pastry case."></li>
+      <li class="post-a"><div class="post-text"><p>Rye’s out. Still warm if you’re quick.</p><small>Posted at 7:12am</small></div></li>
+      <li><img src="../../demos/bakery/img/cake.jpg" width="1400" height="933" loading="lazy" alt="A two-tier raspberry and pressed-flower birthday cake ready for collection."></li>
+      <li><img src="../../demos/bakery/img/pastries.jpg" width="1200" height="800" loading="lazy" alt="Croissants and cardamom knots straight from the oven."></li>
+      <li class="post-b"><div class="post-text"><p>Sold out of buns by 10:45. Back Tuesday.</p><small>Saturday</small></div></li>
+      <li><img src="../../demos/bakery/img/coffee.jpg" width="1400" height="933" loading="lazy" alt="A flat white and a croissant by the café window."></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section find on-dark" id="find" aria-labelledby="find-title">
+  <div class="wrap">
+    <h2 class="title" id="find-title">Find <span class="script">us</span></h2>
+    <p class="intro" data-mock="hide">Just off Stockport Road in Levenshulme, a two-minute walk from the station. Look for the queue on Saturdays.</p>
+    <p class="intro" data-mock="show">In <span data-biz="place">Levenshulme, Manchester M19</span>.</p>
+
+    <div class="find-grid">
+      <div>
+        <div class="map" role="img" id="map" aria-label="Simple map: Lark and Leaven sits just off Stockport Road, north of Levenshulme station, with a park to the north-east.">
+          <span class="park" aria-hidden="true"></span>
+          <span class="road-main" aria-hidden="true"></span>
+          <span class="rail" aria-hidden="true"></span>
+          <span class="station" aria-hidden="true" data-mock="hide"></span>
+          <span class="label" style="left: 6%; top: 56%" aria-hidden="true" data-mock="hide">A6 Stockport Rd</span>
+          <span class="label" style="left: 44%; top: 88%" aria-hidden="true" data-mock="hide">Levenshulme station</span>
+          <span class="label" style="left: 74%; top: 11%" aria-hidden="true" data-mock="hide">Park</span>
+          <span class="pin" aria-hidden="true"><span class="pin-flag" data-biz="name">Lark &amp; Leaven</span><span class="pin-stem"></span><span class="pin-dot"></span></span>
+        </div>
+        <p class="map-cap" data-mock="hide">Street parking on the side roads. Buses 50, 192 and 197 stop outside.</p>
+      </div>
+
+      <div>
+        <h3 class="caps">Opening hours<span class="sample" data-mock="show">Sample hours</span></h3>
+        <table class="hours-table" id="hours-table">
+          <caption class="sr-only">Opening hours</caption>
+          <tbody>
+            <tr data-day="1"><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>7:30am – 4pm</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>7:30am – 4pm</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>7:30am – 4pm</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>7:30am – 4pm</td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>8am – 4pm</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>9am – 2pm</td></tr>
+          </tbody>
+        </table>
+
+        <div class="contact-block">
+          <a class="btn btn-light call-big" href="tel:+441614960418" data-biz-tel>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+            <span><span class="call-word">Call </span><span data-biz="phone">0161 496 0418</span></span>
+          </a>
+          <address><span data-biz="place">Levenshulme, Manchester M19</span><br data-mock="hide"><span class="muted" data-mock="hide">hello@larkandleaven.co.uk</span></address>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot on-dark">
+  <div class="wrap">
+    <span class="wordmark" data-biz="name">Lark &amp; Leaven</span>
+    <p>Bakery &amp; café · <span data-biz="place">Levenshulme, Manchester M19</span><span id="foot-phone"> · <span data-biz="phone">0161 496 0418</span></span></p>
+    <p data-mock="hide">A demo website. Lark &amp; Leaven is a fictional bakery; the reviews and photos are for illustration.</p>
+    <p data-mock="show">Mock-up made by Gunjan Chhetri for <span data-biz="name">Lark &amp; Leaven</span>. Not affiliated with or endorsed by <span data-biz="name">Lark &amp; Leaven</span>.</p>
+  </div>
+</footer>
+
+<nav class="action-bar" aria-label="Quick actions">
+  <a class="btn btn-outline" href="tel:+441614960418" data-biz-tel>Call</a>
+  <a class="btn btn-dark" href="#cakes">Order a cake</a>
+</nav>
+
+<script>
+(function () {
+  /* ---- Fill business details from window.BIZ ---- */
+  var B = window.BIZ || {};
+  var name = B.name || 'Lark & Leaven';
+  var area = B.area || 'Manchester';
+  var place = (B.area ? B.area + ', Manchester' : 'Manchester') + (B.postcode ? ' ' + B.postcode : '');
+  var hasRating = B.rating !== null && B.rating !== undefined && B.rating !== '';
+  var hasReviews = B.reviews !== null && B.reviews !== undefined && B.reviews !== '';
+  var values = {
+    name: name, area: area, place: place,
+    phone: B.phone || 'Your phone number',
+    rating: hasRating ? String(B.rating) : '',
+    reviews: hasReviews ? String(B.reviews) : '',
+    instagram: B.instagram ? '@' + String(B.instagram).replace(/^@/, '') : ''
+  };
+  document.querySelectorAll('[data-biz]').forEach(function (el) {
+    var v = values[el.getAttribute('data-biz')];
+    el.textContent = v;
+    if (v === '') el.setAttribute('data-empty', ''); else el.removeAttribute('data-empty');
+  });
+  document.querySelectorAll('[data-biz-tel]').forEach(function (a) {
+    a.href = B.phone && B.tel ? 'tel:' + B.tel : '#find';
+  });
+  if (!B.phone) {
+    document.getElementById('foot-phone').setAttribute('data-empty', '');
+    document.querySelectorAll('.call-word').forEach(function (el) { el.setAttribute('data-empty', ''); });
+  }
+  if (name.length > 22) document.querySelector('.site-head .wordmark').classList.add('long');
+  document.title = name + ' · Bakery & café in ' + area + ', Manchester';
+  var desc = document.querySelector('meta[name="description"]');
+  if (desc) desc.setAttribute('content', name + ' is a bakery and café in ' + place + ': fresh bread, pastries, coffee and celebration cakes made to order.');
+  if (!(hasRating && hasReviews)) document.getElementById('rating-head').setAttribute('data-empty', '');
+  else document.getElementById('rating-stars').setAttribute('aria-label', 'Rated ' + B.rating + ' out of 5');
+  var mock = document.getElementById('mock-review');
+  mock.textContent = hasRating && hasReviews
+    ? '★ ' + B.rating + ' from ' + B.reviews + ' Google reviews. Your newest reviews appear here automatically.'
+    : 'Your Google reviews appear here.';
+  document.getElementById('map').setAttribute('aria-label', B.mockup
+    ? 'Simple map showing ' + name + ' in ' + area + '.'
+    : 'Simple map: ' + name + ' sits just off Stockport Road, north of Levenshulme station, with a park to the north-east.');
+
+  /* ---- Opening hours, in UK time ---- */
+  var HOURS = { 0: [9, 14], 1: null, 2: [7.5, 16], 3: [7.5, 16], 4: [7.5, 16], 5: [7.5, 16], 6: [8, 16] };
+  function ukNow() {
+    try {
+      var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+      var get = function (t) { return parts.find(function (p) { return p.type === t; }).value; };
+      var days = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+      return { day: days[get('weekday')], hour: +get('hour') + (+get('minute')) / 60 };
+    } catch (e) { var d = new Date(); return { day: d.getDay(), hour: d.getHours() + d.getMinutes() / 60 }; }
+  }
+  function fmt(h) {
+    var hr = Math.floor(h), m = Math.round((h - hr) * 60);
+    var s = (hr % 12 || 12) + (m ? ':' + String(m).padStart(2, '0') : '');
+    return s + (hr < 12 ? 'am' : 'pm');
+  }
+  var now = ukNow();
+  var pill = document.getElementById('open-pill');
+  var text = document.getElementById('open-text');
+  var today = HOURS[now.day];
+  if (today && now.hour >= today[0] && now.hour < today[1]) {
+    pill.dataset.open = 'true';
+    text.textContent = 'Open now · until ' + fmt(today[1]) + ' today';
+  } else {
+    pill.dataset.open = 'false';
+    var label = 'Closed now';
+    for (var i = 0; i < 8; i++) {
+      var d = (now.day + i) % 7, h = HOURS[d];
+      if (!h) continue;
+      if (i === 0 && now.hour < h[0]) { label += ' · opens ' + fmt(h[0]) + ' today'; break; }
+      if (i > 0) {
+        var dayName = i === 1 ? 'tomorrow' : ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][d];
+        label += ' · opens ' + fmt(h[0]) + ' ' + dayName; break;
+      }
+    }
+    text.textContent = label;
+  }
+  var row = document.querySelector('#hours-table tr[data-day="' + now.day + '"]');
+  if (row) row.classList.add('today');
+
+  /* ---- Cake builder ---- */
+  var form = document.getElementById('cake-form');
+  var PRICES = {
+    sponge: { name: 'Victoria sponge', 8: 34, 12: 48, 20: 75 },
+    layer: { name: 'Buttercream layer cake', 8: 42, 12: 58, 20: 88 },
+    choc: { name: 'Chocolate fudge', 8: 44, 12: 60, 20: 92 },
+    naked: { name: 'Naked cake with fruit', 8: 40, 12: 55, 20: 85 }
+  };
+  var FLAVOUR_EXTRA = { caramel: 3, pistachio: 4 };
+  var totalEl = document.getElementById('total');
+  var breakEl = document.getElementById('breakdown');
+
+  function update() {
+    var type = form.type.value, size = form.size.value;
+    var base = PRICES[type][size];
+    var parts = [PRICES[type].name + ', serves ' + size + ' £' + base];
+    var total = base;
+    var fx = FLAVOUR_EXTRA[form.flavour.value] || 0;
+    if (fx) { total += fx; parts.push('flavour +£' + fx); }
+    if (form.flowers.checked) { total += 6; parts.push('flowers & berries +£6'); }
+    if (form.candles.checked) { total += 2; parts.push('candles +£2'); }
+    totalEl.textContent = '£' + total;
+    breakEl.textContent = parts.join(' · ') + ' · Pay on collection';
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  update();
+
+  var msg = document.getElementById('message');
+  var count = document.getElementById('msg-count');
+  msg.addEventListener('input', function () { count.textContent = msg.value.length + ' of 30 characters'; });
+
+  var date = document.getElementById('date');
+  function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  var min = new Date(); min.setDate(min.getDate() + 3);
+  date.min = iso(min);
+
+  var err = document.getElementById('form-error');
+  var note = document.getElementById('demo-note');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    note.hidden = true;
+    var problem = '';
+    if (!date.value) problem = 'Please choose a collection date.';
+    else if (date.value < date.min) problem = 'We need at least three days’ notice. The earliest date is ' + new Date(date.min + 'T12:00').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }) + '.';
+    else {
+      var dow = new Date(date.value + 'T12:00').getDay();
+      var t = form.time.value;
+      if (dow === 1) problem = 'We’re closed on Mondays. Could you pick another day?';
+      else if (!t) problem = 'Please choose a collection time.';
+      else if (dow === 0 && /^(2|3):/.test(t)) problem = 'On Sundays we close at 2pm, so the last collection is 1:30pm.';
+    }
+    if (!problem && !form.name.value.trim()) problem = 'Please add your name.';
+    if (!problem && form.phone.value.replace(/\D/g, '').length < 10) problem = 'Please add a phone number so we can confirm your cake.';
+    if (problem) { err.textContent = problem; err.hidden = false; return; }
+    err.hidden = true;
+    note.hidden = false;
+    note.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+  });
+})();
+</script>
+</body>
+</html>

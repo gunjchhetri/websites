@@ -1,0 +1,1231 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steady Hand Barbers · Ancoats, Manchester</title>
+<meta name="description" content="Skin fades, beard trims, hot towel shaves and kids' cuts in Ancoats, Manchester. Walk-ins welcome, late nights Thursday and Friday. Book a chair online.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d0c0c">
+<script>window.BIZ=/*BIZ*/{"name": "Piccadilly Barber Shop", "area": "Manchester city centre", "postcode": "M1", "phone": "07919 712943", "tel": "+447919712943", "rating": 5, "reviews": 110, "instagram": "booksybiz", "mockup": true}/*ENDBIZ*/;</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Night ground: true near-black, chroma 0. Warmth comes from the photography and the oxblood accent. */
+  --night: oklch(0.13 0 0);
+  --night-2: oklch(0.17 0 0);
+  --night-3: oklch(0.22 0 0);
+  --hair: oklch(1 0 0 / 0.14);
+  --hair-strong: oklch(1 0 0 / 0.32);
+  --chalk: oklch(0.96 0 0);
+  --chalk-2: oklch(0.82 0 0);
+  --chalk-3: oklch(0.7 0 0);
+  /* Light section (booking): true off-white, no warm tint */
+  --day: oklch(0.975 0 0);
+  --day-2: oklch(0.93 0 0);
+  --day-line: oklch(0.84 0 0);
+  --ink: oklch(0.15 0 0);
+  --ink-2: oklch(0.42 0 0);
+  --taken: oklch(0.5 0 0);
+  /* Oxblood accent */
+  --ox: oklch(0.43 0.13 22);
+  --ox-deep: oklch(0.34 0.11 22);
+  --ox-light: oklch(0.74 0.1 22);
+  --live: oklch(0.8 0.17 150);
+  --focus: var(--chalk);
+
+  --serif: "Libre Caslon Display", "Times New Roman", serif;
+  --sans: "Hanken Grotesk", system-ui, sans-serif;
+
+  --z-sticky: 200;
+  --z-toast: 500;
+
+  --gutter: 16px;
+  --max: 1240px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (min-width: 640px) { :root { --gutter: 32px; } }
+@media (min-width: 1100px) { :root { --gutter: 56px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--chalk-2);
+  font: 400 1rem/1.65 var(--sans);
+  padding-bottom: 76px;
+  -webkit-font-smoothing: antialiased;
+}
+@media (min-width: 900px) { body { padding-bottom: 0; } }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.05; letter-spacing: -0.005em; margin: 0; color: var(--chalk); text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+.skip { position: absolute; left: 8px; top: -60px; background: var(--chalk); color: var(--ink); padding: 10px 14px; z-index: var(--z-toast); font-weight: 600; }
+.skip:focus { top: 8px; }
+.kicker { font: 500 0.75rem/1.2 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--chalk-3); }
+
+/* ---------- Demo bar ---------- */
+.demo-bar {
+  position: sticky; top: 0; z-index: var(--z-sticky);
+  background: oklch(0.08 0 0); color: var(--chalk);
+  font-size: 0.75rem; line-height: 1.3;
+  display: grid; grid-template-columns: auto auto; justify-content: space-between; align-items: center;
+  padding: 0 var(--gutter);
+  border-bottom: 1px solid var(--hair);
+}
+.demo-bar p { grid-column: 1 / -1; grid-row: 2; text-align: center; color: var(--chalk-2); margin-top: -6px; padding-bottom: 6px; }
+.demo-bar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; font-weight: 600; text-decoration: none; }
+.demo-bar a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.demo-bar .get { color: var(--ox-light); grid-column: 2; grid-row: 1; }
+@media (min-width: 760px) {
+  .demo-bar { grid-template-columns: auto 1fr auto; font-size: 0.8125rem; }
+  .demo-bar p { grid-column: 2; grid-row: 1; padding: 0 12px; margin-top: 0; }
+  .demo-bar .get { grid-column: 3; }
+}
+.demo-bar.is-mock { grid-template-columns: 1fr auto; column-gap: 12px; }
+.demo-bar.is-mock p { grid-column: 1; grid-row: 1; text-align: left; margin: 0; padding: 6px 0; }
+.demo-bar.is-mock .get { grid-column: 2; grid-row: 1; }
+.sample-tag { display: inline-block; font: 600 0.6875rem/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; padding: 7px 9px; border: 1px dashed currentColor; vertical-align: middle; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 0 26px;
+  font: 600 0.8125rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
+  border: 1px solid transparent; border-radius: 0; cursor: pointer;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn-light { background: var(--chalk); color: var(--ink); }
+.btn-light:hover { background: oklch(0.86 0 0); }
+.btn-line { border-color: var(--hair-strong); color: var(--chalk); background: transparent; }
+.btn-line:hover { border-color: var(--chalk); }
+.btn-dark { background: var(--ink); color: var(--chalk); }
+.btn-dark:hover { background: var(--ox-deep); }
+.btn-ox { background: var(--ox); color: var(--chalk); }
+.btn-ox:hover { background: var(--ox-deep); }
+.link-arrow { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--hair-strong); }
+.link-arrow:hover { text-decoration-color: currentColor; }
+
+/* ---------- Header ---------- */
+.site-head { position: absolute; top: 0; left: 0; right: 0; z-index: 2; color: var(--chalk); }
+.masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 84px; }
+.wordmark { text-decoration: none; display: inline-flex; flex-direction: column; line-height: 1; min-width: 0; max-width: calc(100% - 64px); }
+.wordmark b { font: 400 1.0625rem/1.1 var(--serif); text-transform: uppercase; letter-spacing: 0.24em; }
+.wordmark small { font: 500 0.625rem/1.2 var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: var(--chalk-2); margin-top: 7px; }
+.wordmark.long b { letter-spacing: 0.1em; font-size: 0.95rem; }
+.wordmark.xlong b { letter-spacing: 0.04em; font-size: 0.875rem; line-height: 1.2; }
+.nav-left, .nav-right { display: none; }
+.call-icon { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1px solid var(--hair-strong); flex: none; }
+.call-icon svg { width: 20px; height: 20px; }
+@media (min-width: 960px) {
+  .masthead { display: grid; grid-template-columns: 1fr auto 1fr; min-height: 96px; }
+  .wordmark { align-items: center; text-align: center; max-width: 34ch; }
+  .nav-left { display: block; }
+  .nav-left ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; }
+  .nav-left a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; font: 400 1rem/1 var(--serif); text-decoration: none; color: var(--chalk-2); }
+  .nav-left a:hover { color: var(--chalk); }
+  .nav-right { display: flex; justify-content: flex-end; align-items: center; gap: 10px; }
+  .nav-right .btn { min-height: 46px; padding: 0 20px; }
+  .call-icon { display: none; }
+}
+
+/* ---------- Hero ---------- */
+.hero { position: relative; min-height: min(100svh, 920px); display: flex; align-items: flex-end; color: var(--chalk); overflow: hidden; background: var(--night); }
+.hero-media { position: absolute; inset: 0; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 67% 40%; animation: settle 2.4s var(--ease) both; }
+@keyframes settle { from { transform: scale(1.06); } to { transform: scale(1); } }
+.hero-media::after { content: ""; position: absolute; inset: 0; background:
+  linear-gradient(180deg, oklch(0.08 0 0 / 0.55) 0%, oklch(0.08 0 0 / 0) 26%, oklch(0.08 0 0 / 0.15) 48%, oklch(0.1 0 0 / 0.92) 82%, var(--night) 100%); }
+.hero-copy { position: relative; padding-top: 140px; padding-bottom: 44px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 8px 14px 8px 12px; border: 1px solid var(--hair-strong); background: oklch(0.1 0 0 / 0.55);
+  font-size: 0.8125rem; font-weight: 500; line-height: 1.3; color: var(--chalk);
+}
+.badge strong { font-weight: 600; color: var(--chalk); text-decoration: underline; text-decoration-color: var(--ox-light); text-underline-offset: 4px; }
+.dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--live); flex: none; }
+.dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--live); animation: pulse 2.2s var(--ease) infinite; }
+.badge[data-state="closed"] .dot, .badge[data-state="closed"] .dot::after { background: var(--chalk-3); }
+.badge[data-state="closed"] .dot::after { animation: none; }
+@keyframes pulse { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.8); opacity: 0; } }
+.hero h1 { font-size: clamp(2.6rem, 10.5vw, 5.25rem); line-height: 1; margin: 22px 0 18px; max-width: 14ch; }
+.hero .lede { font-size: 1.0625rem; max-width: 46ch; color: var(--chalk-2); }
+.hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 28px; }
+.hero-ctas .btn { flex: 1 1 100%; }
+@media (min-width: 560px) { .hero-ctas .btn { flex: 0 0 auto; } }
+@media (min-width: 900px) {
+  .hero-copy { padding-bottom: 72px; }
+}
+
+/* ---------- Services line ---------- */
+.ticker { border-block: 1px solid var(--hair); }
+.ticker-track { width: 100%; }
+.ticker ul { list-style: none; margin: 0 auto; padding: 20px var(--gutter); display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; max-width: var(--max); }
+.ticker ul + ul { display: none; }
+.ticker li { font: 500 0.6875rem/1.4 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--chalk-2); display: flex; align-items: center; white-space: nowrap; }
+.ticker li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--ox-light); margin-right: 10px; flex: none; }
+@media (min-width: 760px) {
+  .ticker ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 0; }
+  .ticker li { font-size: 0.75rem; }
+  .ticker li::before { margin: 0 16px; }
+  .ticker li:first-child::before { display: none; }
+}
+
+/* ---------- Sections ---------- */
+section { padding-block: clamp(80px, 12vw, 150px); }
+.sec-head { display: grid; gap: 16px; margin-bottom: clamp(40px, 6vw, 72px); }
+.sec-head h2 { font-size: clamp(2.25rem, 8vw, 4rem); }
+.sec-head p { max-width: 52ch; color: var(--chalk-2); font-size: 1.0625rem; }
+@media (min-width: 900px) { .sec-head.split { grid-template-columns: 1fr 1fr; align-items: end; gap: 56px; } }
+
+/* ---------- Intro statement ---------- */
+.intro { padding-block: clamp(72px, 11vw, 140px); }
+.intro-grid { display: grid; gap: 40px; align-items: center; }
+.intro-text { font: 400 clamp(1.625rem, 5.4vw, 2.75rem)/1.22 var(--serif); color: var(--chalk); max-width: 24ch; text-wrap: balance; }
+.intro-text em { font-style: normal; color: var(--ox-light); }
+.intro figure { margin: 0; }
+.intro img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.intro figcaption { margin-top: 12px; font-size: 0.875rem; color: var(--chalk-3); }
+@media (min-width: 900px) { .intro-grid { grid-template-columns: 1.15fr 1fr; gap: 72px; } }
+
+/* ---------- Prices ---------- */
+.prices { background: var(--night-2); }
+.price-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hair); }
+.price-row {
+  display: grid; grid-template-columns: 1fr auto; column-gap: 16px; row-gap: 2px; align-items: baseline;
+  padding: 22px 0; border-bottom: 1px solid var(--hair);
+}
+.price-row h3 { font-size: clamp(1.5rem, 5.6vw, 2rem); }
+.price-row .amt { font: 400 clamp(1.5rem, 5.6vw, 2rem)/1 var(--serif); color: var(--chalk); font-variant-numeric: lining-nums; }
+.price-row .meta { color: var(--chalk-3); font-size: 0.9375rem; }
+.price-row .book-link {
+  justify-self: end; grid-column: 2; grid-row: 2;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0;
+  font: 600 0.75rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase;
+  text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--hair-strong);
+  background: none; border: 0; color: var(--chalk); cursor: pointer;
+}
+.price-row .book-link:hover { text-decoration-color: var(--ox-light); }
+.price-row.star h3::after { content: "Most booked"; display: inline-block; vertical-align: middle; margin-left: 12px; font: 600 0.625rem/1 var(--sans); text-transform: uppercase; letter-spacing: 0.14em; color: var(--ox-light); border: 1px solid currentColor; padding: 5px 7px; transform: translateY(-3px); }
+.price-notes { display: flex; flex-wrap: wrap; gap: 10px 32px; margin-top: 28px; color: var(--chalk-3); font-size: 0.9375rem; }
+.price-notes b { color: var(--chalk); font-weight: 500; }
+@media (min-width: 900px) {
+  .price-list { columns: 2; column-gap: 80px; border-top: 0; }
+  .price-row { break-inside: avoid; border-top: 1px solid var(--hair); border-bottom: 0; grid-template-columns: 1fr auto auto; }
+  .price-row .book-link { grid-column: 3; grid-row: 1 / 3; align-self: center; margin-left: 18px; }
+  .price-row .meta { grid-column: 1; }
+}
+
+/* ---------- Barbers ---------- */
+.team-grid { display: grid; gap: 56px; }
+.barber figure { margin: 0; position: relative; overflow: hidden; background: var(--night-3); }
+.barber img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1) contrast(1.08) brightness(0.92); transition: filter 0.6s var(--ease), transform 0.9s var(--ease); }
+.barber:hover img { filter: grayscale(0.2) contrast(1.02); transform: scale(1.02); }
+.barber .tag {
+  position: absolute; left: 0; bottom: 0;
+  background: var(--night); color: var(--chalk);
+  font: 600 0.6875rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; padding: 10px 12px;
+}
+.barber h3 { font-size: clamp(2rem, 7vw, 2.5rem); margin-top: 20px; }
+.barber .role { color: var(--ox-light); font-size: 0.875rem; font-weight: 500; letter-spacing: 0.04em; margin-top: 6px; }
+.barber .bio { color: var(--chalk-2); margin-top: 12px; max-width: 42ch; }
+.barber dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 16px 0 20px; font-size: 0.9375rem; padding-top: 14px; border-top: 1px solid var(--hair); }
+.barber dt { color: var(--chalk-3); }
+.barber dd { margin: 0; color: var(--chalk); }
+.barber .btn { margin-top: 4px; }
+@media (min-width: 760px) { .team-grid { grid-template-columns: repeat(3, 1fr); gap: 32px; } .barber:nth-child(2) { margin-top: 88px; } }
+
+/* ---------- Shop band ---------- */
+.shop { position: relative; padding: 0; color: var(--chalk); }
+.shop-media { position: relative; }
+.shop-media img { width: 100%; height: clamp(360px, 70vw, 760px); object-fit: cover; filter: brightness(0.78) saturate(0.85); }
+.shop-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--night) 0%, oklch(0.13 0 0 / 0) 22%, oklch(0.13 0 0 / 0) 42%, oklch(0.13 0 0 / 0.86) 74%, var(--night) 100%); }
+@media (min-width: 900px) { .shop-media::after { background: linear-gradient(180deg, var(--night) 0%, oklch(0.13 0 0 / 0) 20%), linear-gradient(90deg, oklch(0.13 0 0 / 0.88) 0%, oklch(0.13 0 0 / 0.5) 42%, oklch(0.13 0 0 / 0) 70%), linear-gradient(0deg, var(--night) 0%, oklch(0.13 0 0 / 0) 25%); } }
+.shop-copy { position: relative; padding: 0 var(--gutter) 24px; margin-top: -120px; max-width: calc(560px + var(--gutter) * 2); }
+.shop-copy h2 { font-size: clamp(2rem, 7.4vw, 3.5rem); }
+.shop-copy p { margin-top: 16px; color: var(--chalk-2); max-width: 46ch; }
+.shop-facts { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.shop-facts li { border: 1px solid var(--hair-strong); padding: 8px 12px; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.02em; }
+@media (min-width: 900px) {
+  .shop-copy { position: absolute; left: 0; bottom: clamp(48px, 7vw, 96px); margin: 0; padding: 0 var(--gutter); }
+  .shop-copy-inner { margin-left: max(0px, calc((100vw - var(--max)) / 2)); }
+}
+
+/* ---------- Gallery ---------- */
+.cut-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cut { margin: 0; }
+.cut .frame { overflow: hidden; background: var(--night-3); }
+.cut img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 5; transition: transform 0.9s var(--ease); }
+.cut:hover img { transform: scale(1.03); }
+.cut figcaption { margin-top: 10px; font-size: 0.875rem; color: var(--chalk-3); line-height: 1.4; }
+.cut figcaption b { display: block; color: var(--chalk); font: 400 1.125rem/1.2 var(--serif); margin-bottom: 2px; }
+.cut.wide, .cut.long { grid-column: 1 / -1; }
+.cut.wide img, .cut.long img { aspect-ratio: 3 / 2; }
+.insta-line { color: var(--chalk-2); }
+.insta-line b { color: var(--chalk); font-weight: 600; }
+@media (min-width: 900px) {
+  .cut-grid { grid-template-columns: 1.4fr 1fr 1fr; gap: 20px 20px; }
+  .cut.wide { grid-column: 1; grid-row: 1 / 3; display: flex; flex-direction: column; }
+  .cut.wide .frame { flex: 1; }
+  .cut.wide img { aspect-ratio: auto; }
+  .cut.long { grid-column: 2 / 4; }
+  .cut.long img { aspect-ratio: 2.1 / 1; }
+}
+
+/* ---------- Booking (light section) ---------- */
+.book { background: var(--day); color: var(--ink-2); --focus: var(--ink); }
+.book h2, .book h3 { color: var(--ink); }
+.book .sec-head p { color: var(--ink-2); }
+.book .sec-head strong { color: var(--ink); }
+.book-shell { display: grid; gap: 32px; }
+@media (min-width: 1000px) { .book-shell { grid-template-columns: 0.8fr 1.2fr; gap: 72px; align-items: start; } .book-shell .sec-head { position: sticky; top: 90px; } }
+.booker { border: 1px solid var(--ink); background: var(--day); color: var(--ink); }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); border-bottom: 1px solid var(--ink); counter-reset: step; }
+.steps li { counter-increment: step; padding: 11px 2px 10px; text-align: center; font-size: 0.625rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-2); border-right: 1px solid var(--day-line); line-height: 1.2; }
+.steps li:last-child { border-right: 0; }
+.steps li::before { content: counter(step); display: block; font: 400 1.25rem/1 var(--serif); letter-spacing: 0; margin-bottom: 4px; }
+.steps li[aria-current="step"] { background: var(--ink); color: var(--chalk); }
+.steps li.done { color: var(--ox); }
+.steps li.done::before { content: "✓"; font-family: var(--sans); font-size: 1.05rem; }
+@media (min-width: 640px) { .steps li { font-size: 0.6875rem; } }
+
+.step { border: 0; margin: 0; padding: 26px 18px 8px; min-width: 0; animation: stepIn 0.4s var(--ease); }
+@keyframes stepIn { from { transform: translateY(8px); } to { transform: none; } }
+@media (min-width: 640px) { .step { padding: 34px 34px 8px; } }
+.step legend { padding: 0; float: left; width: 100%; }
+.step legend + * { clear: both; }
+.step-title { font: 400 2rem/1.05 var(--serif); display: block; color: var(--ink); }
+.step-hint { color: var(--ink-2); font-size: 0.9375rem; display: block; margin: 8px 0 20px; }
+.step-title:focus { outline: none; }
+.step-title:focus-visible { outline: 2px solid var(--focus); }
+
+.opts { display: grid; gap: 10px; }
+.opt { position: relative; }
+.opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.opt label {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px;
+  min-height: 64px; padding: 10px 16px; border: 1px solid var(--day-line); cursor: pointer; background: var(--day);
+  transition: border-color 0.2s, background-color 0.2s;
+}
+.opt label:hover { border-color: var(--ink-2); }
+.opt input:checked + label { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: var(--day-2); }
+.opt input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 2px; }
+.opt .av { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; background: var(--day-2); filter: grayscale(1); }
+.opt .av-any { display: grid; place-items: center; background: var(--ink); color: var(--chalk); font: 400 1rem/1 var(--serif); filter: none; }
+.opt .t { font-weight: 600; display: block; color: var(--ink); }
+.opt .s { font-size: 0.875rem; color: var(--ink-2); display: block; }
+.opt .p { font: 400 1.5rem/1 var(--serif); color: var(--ink); }
+.opt.no-av label { grid-template-columns: 1fr auto; }
+
+.chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+.chip { position: relative; }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip label {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  min-height: 64px; padding: 8px 4px; border: 1px solid var(--day-line); cursor: pointer; line-height: 1.15; background: var(--day);
+  font-variant-numeric: tabular-nums; color: var(--ink);
+}
+.chip label:hover { border-color: var(--ink-2); }
+.chip label small { font-size: 0.6875rem; color: var(--ink-2); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+.chip label b { font-size: 1rem; font-weight: 600; }
+.chip input:checked + label { background: var(--ink); border-color: var(--ink); color: var(--chalk); }
+.chip input:checked + label small { color: var(--chalk-2); }
+.chip input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 2px; }
+.chip input:disabled + label { cursor: not-allowed; color: var(--taken); background: var(--day-2); border-style: dashed; }
+.chip input:disabled + label b { text-decoration: line-through; font-weight: 400; }
+.chip input:disabled + label small { color: var(--taken); }
+.times .chip label { min-height: 48px; }
+.slot-group + .slot-group { margin-top: 18px; }
+.slot-group h4 { margin: 0 0 8px; font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-2); font-weight: 600; }
+.late-flag { display: inline-block; margin-left: 6px; color: var(--ox); border: 1px solid currentColor; font-size: 0.625rem; padding: 3px 5px; vertical-align: 1px; }
+
+.field { display: grid; gap: 6px; margin-bottom: 18px; }
+.field label { font-weight: 600; color: var(--ink); }
+.field label span { font-weight: 400; color: var(--ink-2); }
+.field input, .field textarea {
+  font: 400 1.0625rem/1.4 var(--sans); color: var(--ink);
+  min-height: 52px; padding: 12px 14px; border: 1px solid var(--ink-2); border-radius: 0; background: var(--day); width: 100%;
+}
+.field textarea { min-height: 88px; resize: vertical; }
+.field input::placeholder, .field textarea::placeholder { color: var(--ink-2); }
+.field input:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; border-color: var(--ink); }
+.field .help { font-size: 0.875rem; color: var(--ink-2); }
+
+.summary { margin: 0; display: grid; grid-template-columns: auto 1fr; border-top: 1px solid var(--day-line); }
+.summary dt, .summary dd { padding: 13px 0; border-bottom: 1px solid var(--day-line); margin: 0; }
+.summary dt { color: var(--ink-2); padding-right: 18px; }
+.summary dd { font-weight: 600; text-align: right; color: var(--ink); }
+.summary dd.total { font: 400 1.75rem/1 var(--serif); }
+
+.step-err { color: var(--ox); font-weight: 600; font-size: 0.9375rem; margin: 14px 0 0; padding: 0 18px; min-height: 1.4em; }
+.step-err:empty { margin: 0; min-height: 0; }
+@media (min-width: 640px) { .step-err { padding: 0 34px; } }
+.step-nav { display: flex; gap: 10px; padding: 16px 18px 18px; border-top: 1px solid var(--day-line); margin-top: 20px; }
+@media (min-width: 640px) { .step-nav { padding: 20px 34px 26px; } }
+.step-nav .btn { flex: 1; }
+.step-nav .back { flex: 0 0 auto; background: transparent; color: var(--ink); border-color: var(--day-line); }
+.step-nav .back:hover { border-color: var(--ink); }
+
+.done-card { padding: 30px 20px 32px; }
+@media (min-width: 640px) { .done-card { padding: 40px 34px; } }
+.done-card .stamp { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--ink); color: var(--ink); font: 400 1.5rem/1 var(--sans); }
+.done-card h3 { font-size: 2.5rem; margin-top: 18px; }
+.done-card .when { font-size: 1.125rem; margin-top: 10px; color: var(--ink); }
+.demo-note { margin-top: 20px; background: var(--day-2); border: 1px dashed var(--ink-2); padding: 14px 16px; font-size: 0.9375rem; color: var(--ink); }
+.demo-note b { color: var(--ox); }
+
+/* ---------- Reviews ---------- */
+.reviews { background: var(--night); }
+.score { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; color: var(--chalk-2); }
+.score b { font: 400 clamp(3.5rem, 13vw, 5rem)/0.9 var(--serif); color: var(--chalk); }
+.stars { color: var(--ox-light); letter-spacing: 3px; font-size: 1rem; }
+.quotes { display: grid; }
+.quote { margin: 0; padding: 30px 0; border-top: 1px solid var(--hair); }
+.quote blockquote { margin: 0; font: 400 clamp(1.25rem, 4vw, 1.5rem)/1.4 var(--serif); color: var(--chalk); }
+.quote figcaption { margin-top: 14px; color: var(--chalk-3); font-size: 0.875rem; letter-spacing: 0.02em; }
+.quote figcaption b { color: var(--chalk); font-weight: 600; }
+.review-card { margin: 0; padding: 30px 0; border-top: 1px solid var(--hair); font: 400 clamp(1.375rem, 4.4vw, 2rem)/1.3 var(--serif); color: var(--chalk); max-width: 30ch; }
+.review-card b { color: var(--ox-light); font-weight: 400; }
+@media (min-width: 900px) {
+  .quotes { grid-template-columns: 1fr 1fr; column-gap: 72px; }
+  .quote.big { grid-column: 1 / -1; padding: 44px 0 48px; }
+  .quote.big blockquote { font-size: clamp(2.25rem, 4vw, 3.5rem); line-height: 1.12; max-width: 24ch; }
+}
+
+/* ---------- Visit ---------- */
+.visit { background: var(--night-2); }
+.visit-grid { display: grid; gap: 56px; }
+@media (min-width: 900px) { .visit-grid { grid-template-columns: 1fr 1.1fr; gap: 80px; } }
+.visit h3 { font-size: 1.75rem; margin-bottom: 18px; }
+.hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--hair); font-size: 1rem; }
+.hours th { font-weight: 400; color: var(--chalk-2); }
+.hours td { text-align: right; font-weight: 500; color: var(--chalk); }
+.hours tr.today th, .hours tr.today td { color: var(--chalk); }
+.hours tr.today th { font-weight: 600; }
+.hours tr.today th::after { content: " · today"; color: var(--ox-light); font-weight: 500; font-size: 0.875rem; }
+.hours .closed { color: var(--chalk-3); font-weight: 400; }
+.hours .late { display: inline-block; color: var(--ox-light); font-size: 0.625rem; font-weight: 600; letter-spacing: 0.12em; border: 1px solid currentColor; padding: 3px 5px; text-transform: uppercase; margin-right: 10px; vertical-align: 2px; }
+.map { position: relative; overflow: hidden; border: 1px solid var(--hair); }
+.map svg { width: 100%; height: auto; display: block; }
+.where { margin-top: 20px; display: grid; gap: 10px; }
+.where p { color: var(--chalk-2); }
+.where strong { color: var(--chalk); font-weight: 600; }
+.contact-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.contact-row .btn { flex: 1 1 220px; }
+.email { margin-top: 16px; color: var(--chalk-3); }
+
+/* ---------- Footer ---------- */
+footer { background: oklch(0.09 0 0); color: var(--chalk-2); padding: 72px 0 40px; border-top: 1px solid var(--hair); }
+.foot-top { display: grid; gap: 36px; }
+.foot-big { font: 400 clamp(2.75rem, 12vw, 6rem)/0.95 var(--serif); color: var(--chalk); letter-spacing: -0.01em; }
+.foot-big span { color: var(--ox-light); }
+.foot-big.long { font-size: clamp(2rem, 8vw, 4rem); overflow-wrap: anywhere; }
+.foot-cols { display: grid; gap: 24px; grid-template-columns: 1fr 1fr; font-size: 0.9375rem; }
+.foot-cols h2 { font: 600 0.6875rem/1 var(--sans); text-transform: uppercase; letter-spacing: 0.16em; color: var(--chalk-3); margin-bottom: 12px; }
+.foot-cols a { display: inline-flex; min-height: 44px; align-items: center; color: var(--chalk); }
+.foot-legal { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: 0.8125rem; color: var(--chalk-3); }
+@media (min-width: 900px) { .foot-top { grid-template-columns: 1.5fr 1fr; align-items: end; } }
+
+/* ---------- Mobile sticky bar ---------- */
+.mbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky);
+  display: grid; grid-template-columns: auto 1fr; gap: 8px;
+  padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
+  background: oklch(0.08 0 0 / 0.96); border-top: 1px solid var(--hair); --focus: var(--chalk);
+}
+.mbar .btn { min-height: 54px; }
+.mbar .btn-line { padding: 0 16px; }
+@media (min-width: 900px) { .mbar { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .dot::after { display: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="demo-bar" role="region" aria-label="About this demo">
+  <a href="../../#demos" data-mock-hide>← All demos</a>
+  <p id="bar-text">Demo website by Gunjan Chhetri · This could be your business</p>
+  <a class="get" id="bar-link" href="../../#contact">Get one like this →</a>
+</div>
+
+<header class="hero">
+  <div class="site-head">
+    <div class="wrap masthead">
+      <nav class="nav-left" aria-label="Main">
+        <ul>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#barbers">Barbers</a></li>
+          <li><a href="#cuts">Cuts</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+      <a class="wordmark" id="wordmark" href="#main" aria-label="Steady Hand Barbers, home">
+        <b>Steady Hand</b>
+        <small>Barbers · <span data-biz="area">Ancoats</span> · Est. 2014</small>
+      </a>
+      <div class="nav-right">
+        <a class="link-arrow" href="tel:01614960731" data-biz-tel><span data-biz="phone">0161 496 0731</span></a>
+        <a class="btn btn-light" href="#book">Book a chair</a>
+      </div>
+      <a class="call-icon" href="tel:01614960731" data-biz-tel aria-label="Call the shop on 0161 496 0731">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-media">
+    <img src="../../demos/barber/img/hero.jpg" width="1600" height="1066" alt="Under a single warm light, a barber sharpens a client's hairline with a straight razor" fetchpriority="high">
+  </div>
+
+  <div class="wrap hero-copy">
+    <p class="badge" id="wait-badge" data-state="open" aria-live="polite">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="wait-text">Walk-ins welcome · wait now <strong>~15 min</strong></span>
+    </p>
+    <h1>Sharp cuts, by steady hands.</h1>
+    <p class="lede" data-mock-html="Fades, beard work, hot towel shaves and kids' cuts in {area}. Book a chair online in about thirty seconds.">Fades, beard work, hot towel shaves and kids' cuts from three barbers who take their time. Canal-side in <span data-biz="area">Ancoats</span>, open late Thursday and Friday.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-light" href="#book">Book a chair</a>
+      <a class="link-arrow" href="tel:01614960731" data-biz-tel><span data-biz-call>Call 0161 496 0731</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <ul><li>Skin fades</li><li>Beard trims</li><li>Hot towel shaves</li><li>Kids' cuts</li><li>Scissor work</li><li data-mock-text="Book online">Late Thu &amp; Fri</li><li data-mock-text="{area}">Walk-ins welcome</li></ul>
+    <ul><li>Skin fades</li><li>Beard trims</li><li>Hot towel shaves</li><li>Kids' cuts</li><li>Scissor work</li><li data-mock-text="Book online">Late Thu &amp; Fri</li><li data-mock-text="{area}">Walk-ins welcome</li></ul>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="intro" aria-label="About the shop">
+  <div class="wrap intro-grid">
+    <p class="intro-text" data-mock-html="Your shop in a sentence: what you do best, and &lt;em&gt;why {area} keeps coming back&lt;/em&gt;.">A three-chair barbershop in an old Ancoats mill. Unhurried cuts, sharp fades, and <em>a hot towel on every finish</em>.</p>
+    <figure>
+      <img src="../../demos/barber/img/tools.jpg" width="1600" height="1066" loading="lazy" alt="A straight razor, comb, shaving brush, scissors and a folded hot towel on a dark walnut counter">
+      <figcaption data-mock-text="Sample photo">The kit, laid out before the first chair of the day.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="prices" id="prices" aria-labelledby="prices-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <h2 id="prices-h">Services &amp; prices</h2>
+      <p data-mock-text="What you see is what you pay. Your services, times and prices, kept up to date by you.">What you see is what you pay. Every cut finishes with a hot towel, a neck shave and a proper look in the mirror before you leave the chair.</p>
+      <p hidden data-mock-show><span class="sample-tag">Sample prices: yours go here</span></p>
+    </div>
+    <ul class="price-list">
+      <li class="price-row star">
+        <h3>Skin fade</h3><span class="amt">£22</span>
+        <span class="meta">45 min · taken down to the skin, blended up</span>
+        <button class="book-link" type="button" data-service="fade">Book this</button>
+      </li>
+      <li class="price-row">
+        <h3>Scissor cut</h3><span class="amt">£20</span>
+        <span class="meta">40 min · all scissor, any length</span>
+        <button class="book-link" type="button" data-service="scissor">Book this</button>
+      </li>
+      <li class="price-row">
+        <h3>Beard trim</h3><span class="amt">£12</span>
+        <span class="meta">20 min · shaped, lined up, hot towel finish</span>
+        <button class="book-link" type="button" data-service="beard">Book this</button>
+      </li>
+      <li class="price-row">
+        <h3>Hot towel shave</h3><span class="amt">£22</span>
+        <span class="meta">40 min · two towels, straight razor, balm</span>
+        <button class="book-link" type="button" data-service="shave">Book this</button>
+      </li>
+      <li class="price-row">
+        <h3>Kids</h3><span class="amt">£14</span>
+        <span class="meta">30 min · under 12s, booster seat included</span>
+        <button class="book-link" type="button" data-service="kids">Book this</button>
+      </li>
+      <li class="price-row">
+        <h3>OAP</h3><span class="amt">£13</span>
+        <span class="meta">30 min · 65 and over, any cut</span>
+        <button class="book-link" type="button" data-service="oap">Book this</button>
+      </li>
+      <li class="price-row">
+        <h3>Cut + beard</h3><span class="amt">£30</span>
+        <span class="meta">60 min · any cut plus a full beard trim</span>
+        <button class="book-link" type="button" data-service="combo">Book this</button>
+      </li>
+    </ul>
+    <p class="price-notes" data-mock-hide><span><b>Card or cash</b>, tap to pay</span><span><b>Students</b> £2 off Tue–Wed with ID</span><span><b>Walk-ins</b> always welcome</span></p>
+  </div>
+</section>
+
+<section id="barbers" aria-labelledby="barbers-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <h2 id="barbers-h" data-mock-text="Meet the barbers.">Three chairs. Three barbers.</h2>
+      <p data-mock-text="Book the one you like, or take whoever's free first. Each barber gets a photo, their specialities and the days they're in.">Book the one you like, or take whoever's free first. Everyone here can do a clean fade. These are the things they're best at.</p>
+    </div>
+    <div class="team-grid">
+      <article class="barber">
+        <figure>
+          <img src="../../demos/barber/img/barber1.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Sample photo of a barber" alt="Deano, bearded, arms folded in a black apron in front of the shop's brick wall">
+          <span class="tag" data-mock-text="Sample photo">Fade specialist</span>
+        </figure>
+        <h3 data-mock-text="Barber 1">Deano</h3>
+        <p class="role" data-mock-text="Specialities">Owner · skin fades &amp; textured crops</p>
+        <p class="bio" data-mock-text="Their specialities go here.">Started the shop in 2014 after ten years in the Northern Quarter. Seamless fades, sharp line-ups, and he'll tell you honestly what will suit your hair.</p>
+        <dl data-mock-hide><dt>In</dt><dd>Tue to Sat, including late nights</dd><dt>Ask for</dt><dd>Drop fade with a textured top</dd></dl>
+        <button class="btn btn-line" type="button" data-barber="deano" data-mock-text="Book with Barber 1">Book with Deano</button>
+      </article>
+      <article class="barber">
+        <figure>
+          <img src="../../demos/barber/img/barber2.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Sample photo of a barber" alt="Jess, short bleached crop, smiling and holding clippers in a green work shirt">
+          <span class="tag" data-mock-text="Sample photo">Scissors &amp; kids</span>
+        </figure>
+        <h3 data-mock-text="Barber 2">Jess</h3>
+        <p class="role" data-mock-text="Specialities">Scissor cuts, longer styles &amp; kids</p>
+        <p class="bio" data-mock-text="Their specialities go here.">Trained in a Salford salon before swapping to barbering. Best in the shop for curls, mullets and longer scissor work, and the one nervous kids ask for again.</p>
+        <dl data-mock-hide><dt>In</dt><dd>Thu to Sun</dd><dt>Ask for</dt><dd>Curly crop or a first haircut</dd></dl>
+        <button class="btn btn-line" type="button" data-barber="jess" data-mock-text="Book with Barber 2">Book with Jess</button>
+      </article>
+      <article class="barber">
+        <figure>
+          <img src="../../demos/barber/img/barber3.jpg" width="800" height="1000" loading="lazy" data-mock-alt="Sample photo of a barber" alt="Imran, neat beard greying at the temples, holding a straight razor and comb">
+          <span class="tag" data-mock-text="Sample photo">Razor man</span>
+        </figure>
+        <h3 data-mock-text="Barber 3">Imran</h3>
+        <p class="role" data-mock-text="Specialities">Hot towel shaves &amp; beard sculpting</p>
+        <p class="bio" data-mock-text="Their specialities go here.">Twenty years with a straight razor. Shaves, beard shaping and razor line-ups done slowly and properly. His hot towel shave is the best half hour of your week.</p>
+        <dl data-mock-hide><dt>In</dt><dd>Tue, Wed, Fri, Sat &amp; Sun</dd><dt>Ask for</dt><dd>Cut + beard, finished with a shave</dd></dl>
+        <button class="btn btn-line" type="button" data-barber="imran" data-mock-text="Book with Barber 3">Book with Imran</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="shop" aria-labelledby="shop-h">
+  <div class="shop-media"><img src="../../demos/barber/img/interior.jpg" width="1400" height="933" loading="lazy" data-mock-alt="Sample photo of a barbershop interior" alt="Inside the shop: three oxblood leather barber chairs facing big mirrors, brick walls and green tiles"></div>
+  <div class="shop-copy"><div class="shop-copy-inner">
+    <h2 id="shop-h" data-mock-text="Your shop, front and centre.">An old mill. A kettle that's always on.</h2>
+    <p data-mock-text="A big photo of your chairs and mirrors, and a few lines about what it's like to sit down in your shop.">Ground floor of a converted cotton mill, two minutes off the canal. Sit down, grab a brew, and nobody will try to sell you a pot of wax you don't need.</p>
+    <ul class="shop-facts" data-mock-html="&lt;li&gt;Sample photo&lt;/li&gt;">
+      <li>Free tea &amp; coffee</li><li>Step-free access</li><li>Kids' booster seat</li><li>Card &amp; cash</li>
+    </ul>
+  </div></div>
+</section>
+
+<section class="cuts" id="cuts" aria-labelledby="cuts-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <h2 id="cuts-h">Fresh off the chair.</h2>
+      <p data-mock-text="Your latest cuts go here. Show customers what you do best, updated whenever you like.">A few from this week. Show us a photo of what you want, or let us suggest something. Either way you'll leave looking sharp.</p>
+      <p class="insta-line" data-biz-show="instagram" hidden>More every week on Instagram: <b>@<span data-biz="instagram"></span></b></p>
+    </div>
+    <div class="cut-grid">
+      <figure class="cut wide">
+        <div class="frame"><img src="../../demos/barber/img/fade.jpg" width="1400" height="933" loading="lazy" alt="Close-up of a skin fade in progress, the line blending from skin to a short top"></div>
+        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Skin fade, 0 to a 3</b>45 min · £22</figcaption>
+      </figure>
+      <figure class="cut">
+        <div class="frame"><img src="../../demos/barber/img/crop.jpg" width="800" height="1000" loading="lazy" alt="Finished textured crop with a mid fade and a clean neckline, seen from the side"></div>
+        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Textured crop, mid fade</b>45 min · £22</figcaption>
+      </figure>
+      <figure class="cut">
+        <div class="frame"><img src="../../demos/barber/img/kids.jpg" width="800" height="1000" loading="lazy" alt="A young boy grinning on a booster seat in a leather barber chair while his hair is trimmed with scissors"></div>
+        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Kids' cut, scissor trim</b>30 min · £14</figcaption>
+      </figure>
+      <figure class="cut long">
+        <div class="frame"><img src="../../demos/barber/img/shave.jpg" width="1400" height="933" loading="lazy" alt="A client reclined in a leather chair under a steaming hot towel, razor and brush ready"></div>
+        <figcaption data-mock-html="&lt;b&gt;Sample photo&lt;/b&gt;"><b>Hot towel shave</b>40 min · £22</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book" aria-labelledby="book-h">
+  <div class="wrap book-shell">
+    <div class="sec-head">
+      <h2 id="book-h">Book a chair.</h2>
+      <p>Six taps, about thirty seconds. You'll get a text to confirm and a reminder the evening before. Running late or need to move it? Just reply to the text.</p>
+      <p data-mock-hide><strong>Rather walk in?</strong> Go for it. Bookings get the chair first, so give us a ring if you're coming at a busy time.</p>
+    </div>
+
+    <form class="booker" id="booker" novalidate>
+      <ol class="steps" id="steps">
+        <li aria-current="step">Barber</li><li>Service</li><li>Day</li><li>Time</li><li>You</li><li>Confirm</li>
+      </ol>
+
+      <fieldset class="step" data-step="0">
+        <legend><span class="step-title" tabindex="-1">Who's cutting?</span><span class="step-hint">Pick a barber, or take the first free chair.</span></legend>
+        <div class="opts">
+          <div class="opt"><input type="radio" name="barber" id="b-any" value="any"><label for="b-any"><span class="av av-any" aria-hidden="true">Any</span><span><span class="t">First free chair</span><span class="s">Most choice of times</span></span><span></span></label></div>
+          <div class="opt"><input type="radio" name="barber" id="b-deano" value="deano"><label for="b-deano"><img class="av" src="../../demos/barber/img/barber1.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Barber 1">Deano</span><span class="s" data-mock-text="Specialities go here · Tue–Sat">Fades &amp; textured crops · Tue–Sat</span></span><span></span></label></div>
+          <div class="opt"><input type="radio" name="barber" id="b-jess" value="jess"><label for="b-jess"><img class="av" src="../../demos/barber/img/barber2.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Barber 2">Jess</span><span class="s" data-mock-text="Specialities go here · Thu–Sun">Scissors, longer styles, kids · Thu–Sun</span></span><span></span></label></div>
+          <div class="opt"><input type="radio" name="barber" id="b-imran" value="imran"><label for="b-imran"><img class="av" src="../../demos/barber/img/barber3.jpg" width="48" height="48" alt="" loading="lazy"><span><span class="t" data-mock-text="Barber 3">Imran</span><span class="s" data-mock-text="Specialities go here · Tue, Wed, Fri–Sun">Shaves &amp; beards · Tue, Wed, Fri–Sun</span></span><span></span></label></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="1" hidden>
+        <legend><span class="step-title" tabindex="-1">What are we doing?</span><span class="step-hint" data-mock-text="Sample services and prices: yours go here.">Prices include a hot towel finish.</span></legend>
+        <div class="opts" id="svc-opts"></div>
+      </fieldset>
+
+      <fieldset class="step" data-step="2" hidden>
+        <legend><span class="step-title" tabindex="-1">Which day?</span><span class="step-hint" id="day-hint">Crossed-out days are when your barber's off or we're closed.</span></legend>
+        <div class="chips" id="day-opts"></div>
+      </fieldset>
+
+      <fieldset class="step times" data-step="3" hidden>
+        <legend><span class="step-title" tabindex="-1">What time?</span><span class="step-hint" id="time-hint">Crossed-out times are already booked.</span></legend>
+        <div id="time-opts"></div>
+      </fieldset>
+
+      <fieldset class="step" data-step="4" hidden>
+        <legend><span class="step-title" tabindex="-1">Who's coming in?</span><span class="step-hint">We only use this to text your confirmation and a reminder.</span></legend>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Mobile number</label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="phone-help">
+          <span class="help" id="phone-help">For your confirmation text, e.g. 07700 900123</span>
+        </div>
+        <div class="field">
+          <label for="f-note">Anything we should know? <span>(optional)</span></label>
+          <textarea id="f-note" name="note" placeholder="Same as last time, a bit shorter on top"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="5" hidden>
+        <legend><span class="step-title" tabindex="-1">All good?</span><span class="step-hint">Check it over, then lock it in.</span></legend>
+        <dl class="summary" id="summary"></dl>
+      </fieldset>
+
+      <div class="done-card" id="done" hidden tabindex="-1">
+        <span class="stamp" aria-hidden="true">✓</span>
+        <h3>You're in the chair.</h3>
+        <p class="when" id="done-when"></p>
+        <p class="demo-note"><b>This is a demo.</b> On your site, this booking lands straight in your diary and your inbox (and you get a text). Your customer gets a confirmation text and a reminder the evening before.</p>
+        <p style="margin-top:20px"><button class="btn btn-dark" type="button" id="again">Make another booking</button></p>
+      </div>
+
+      <p class="step-err" id="step-err" role="alert"></p>
+      <div class="step-nav" id="step-nav">
+        <button class="btn back" type="button" id="back" hidden>Back</button>
+        <button class="btn btn-dark" type="button" id="next">Next: service</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="reviews" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div>
+        <h2 id="reviews-h">Word on the street.</h2>
+        <div class="score" id="score" style="margin-top:18px" data-mock-hide><b data-biz="rating">4.9</b><span><span class="stars" aria-hidden="true">★★★★★</span><br>from <span data-biz="reviews">214</span> Google reviews</span></div>
+      </div>
+      <p data-mock-hide>We don't ask for reviews at the till. These are people who went home, looked in the mirror again, and bothered to write something.</p>
+    </div>
+    <p class="review-card" id="review-card" hidden></p>
+    <div class="quotes" data-mock-hide>
+      <figure class="quote big">
+        <blockquote>“Best skin fade I've had in Manchester, and I've tried most of them.”</blockquote>
+        <figcaption><b>Callum R.</b> · Ancoats · with Deano</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>“Took my lad for his first proper cut. Jess had him laughing the whole time and he sat dead still. Already booked in for half term.”</blockquote>
+        <figcaption><b>Sarah T.</b> · New Islington · with Jess</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>“The hot towel shave with Imran is half an hour of total peace. Walked out feeling like a new man.”</blockquote>
+        <figcaption><b>Marcus O.</b> · Northern Quarter · with Imran</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>“Walked in on a Friday at 7pm, in the chair within ten minutes. The late nights are a lifesaver when you work nine to six.”</blockquote>
+        <figcaption><b>Tom H.</b> · Miles Platting</figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>“Proper barbers. No upselling, no nonsense, a cracking chat and a fair price for us pensioners.”</blockquote>
+        <figcaption><b>Graham P.</b> · Ancoats · regular since 2015</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="visit-h">Come and find us.</h2>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <h3>Opening hours <span class="sample-tag" hidden data-mock-show>Sample hours</span></h3>
+        <table class="hours" id="hours">
+          <caption class="sr-only">Opening hours</caption>
+          <tbody>
+            <tr data-day="1"><th scope="row">Monday</th><td class="closed">Closed</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>9am – 6pm</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>9am – 6pm</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td><span class="late">Late</span>9am – 9pm</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td><span class="late">Late</span>9am – 9pm</td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>8am – 5pm</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>10am – 3pm</td></tr>
+          </tbody>
+        </table>
+        <div class="contact-row">
+          <a class="btn btn-light" href="tel:01614960731" data-biz-tel>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+            <span data-biz-call>Call 0161 496 0731</span>
+          </a>
+          <a class="btn btn-line" href="#book">Book a chair</a>
+        </div>
+        <p class="email" data-mock-hide>Email: hello@steadyhandbarbers.co.uk</p>
+      </div>
+      <div>
+        <div class="map">
+          <svg viewBox="0 0 600 400" role="img" aria-labelledby="map-t">
+            <title id="map-t" data-mock-text="Sketch map of {area}">Sketch map: the shop sits beside the canal in Ancoats, a short walk from the New Islington tram stop and ten minutes from Piccadilly</title>
+            <rect width="600" height="400" fill="oklch(0.19 0 0)"/>
+            <g fill="oklch(0.235 0 0)">
+              <rect x="30" y="30" width="140" height="90" rx="4"/><rect x="200" y="20" width="110" height="120" rx="4"/>
+              <rect x="350" y="40" width="200" height="70" rx="4"/><rect x="40" y="170" width="120" height="110" rx="4"/>
+              <rect x="400" y="160" width="160" height="80" rx="4"/><rect x="60" y="320" width="180" height="60" rx="4"/>
+              <rect x="420" y="290" width="150" height="90" rx="4"/>
+            </g>
+            <g fill="none" stroke="oklch(0.3 0 0)" stroke-width="14" stroke-linecap="round">
+              <path d="M0 150 H600"/><path d="M185 0 V400"/><path d="M330 0 L380 400"/><path d="M0 300 L600 270"/>
+            </g>
+            <path data-mock-hide d="M-10 250 C120 230 220 200 300 215 S470 260 610 210" fill="none" stroke="oklch(0.36 0.04 230)" stroke-width="22" stroke-linecap="round"/>
+            <text data-mock-hide x="470" y="262" font-family="Hanken Grotesk, sans-serif" font-size="15" font-weight="700" fill="oklch(0.78 0.04 230)">Canal</text>
+            <g data-mock-hide transform="translate(470 120)">
+              <circle r="15" fill="oklch(0.96 0 0)"/><text y="5" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="14" font-weight="700" fill="oklch(0.15 0 0)">T</text>
+              <text x="22" y="5" font-family="Hanken Grotesk, sans-serif" font-size="14" font-weight="600" fill="oklch(0.85 0 0)">Tram</text>
+            </g>
+            <g data-mock-hide transform="translate(40 75)">
+              <path d="M0 0 h70" stroke="oklch(0.7 0 0)" stroke-width="1.5" stroke-dasharray="5 5"/>
+              <text x="0" y="-10" font-family="Hanken Grotesk, sans-serif" font-size="13" font-weight="600" fill="oklch(0.85 0 0)">← Piccadilly 10 min</text>
+            </g>
+            <g transform="translate(262 196)">
+              <circle r="34" fill="oklch(0.74 0.1 22 / 0.16)"/>
+              <path d="M0 18 C-14 2 -18 -6 -18 -14 a18 18 0 0 1 36 0 c0 8 -4 16 -18 32z" fill="oklch(0.74 0.1 22)"/>
+              <circle cy="-14" r="6.5" fill="oklch(0.13 0 0)"/>
+            </g>
+            <g id="map-label" transform="translate(206 112)">
+              <rect width="122" height="30" fill="oklch(0.96 0 0)"/>
+              <text x="61" y="20" text-anchor="middle" font-family="Hanken Grotesk, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5" fill="oklch(0.15 0 0)">STEADY HAND</text>
+            </g>
+          </svg>
+        </div>
+        <div class="where">
+          <p data-mock-html="&lt;strong&gt;{areaLine}.&lt;/strong&gt; Your address and how to find the door go here."><strong><span data-biz="area">Ancoats</span>, Manchester <span data-biz="postcode">M4</span>.</strong> Ground floor of the old mill by the canal, with the green door.</p>
+          <p data-mock-text="Directions, parking and the nearest tram stop go here."><strong>Tram:</strong> New Islington, four minutes' walk. <strong>Train:</strong> Piccadilly, ten minutes. <strong>Parking:</strong> pay and display on the next street, free after 6pm.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-big" id="foot-big">Steady<br>Hand <span>Barbers</span></p>
+      <div class="foot-cols">
+        <div>
+          <h2>Visit</h2>
+          <p data-mock-html="{areaLine}"><span data-biz="area">Ancoats</span>, Manchester <span data-biz="postcode">M4</span><br>Late nights Thu &amp; Fri</p>
+        </div>
+        <div>
+          <h2>Get in touch</h2>
+          <a href="tel:01614960731" data-biz-tel><span data-biz="phone">0161 496 0731</span></a>
+          <p data-mock-hide>hello@steadyhandbarbers.co.uk</p>
+        </div>
+      </div>
+    </div>
+    <p class="foot-legal" data-mock-text="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}.">© 2026 <span data-biz="name">Steady Hand Barbers</span>. A fictional business: this is a demo website by Gunjan Chhetri. <a href="../../#contact">Get one like this →</a></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-line" href="tel:01614960731" data-biz-tel aria-label="Call the shop on 0161 496 0731">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+    <span id="mbar-call">Call</span>
+  </a>
+  <a class="btn btn-light" href="#book">Book a chair</a>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  // Shop hours: [open, close] in hours, by JS day (0 = Sunday). null = closed.
+  var HOURS = { 0: [10, 15], 1: null, 2: [9, 18], 3: [9, 18], 4: [9, 21], 5: [9, 21], 6: [8, 17] };
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var SHORT = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  var BARBERS = {
+    any:   { name: 'First free chair', days: [0, 2, 3, 4, 5, 6] },
+    deano: { name: 'Deano', days: [2, 3, 4, 5, 6] },
+    jess:  { name: 'Jess', days: [0, 4, 5, 6] },
+    imran: { name: 'Imran', days: [0, 2, 3, 5, 6] }
+  };
+
+  // ---------- Business details (window.BIZ) ----------
+  var DEFAULT_NAME = 'Steady Hand Barbers';
+  var B = window.BIZ || {};
+  var MOCK = B.mockup === true;
+  var NAME = B.name || DEFAULT_NAME;
+  var AREA = B.area || '';
+  var PC = B.postcode || '';
+  var PHONE = B.phone || '';
+  var TEL = B.tel || PHONE.replace(/[^\d+]/g, '');
+  var HAS_RATING = B.rating !== null && B.rating !== undefined && B.rating !== '';
+  var AREA_LINE = [AREA, 'Manchester'].filter(Boolean).join(', ') + (PC ? ' ' + PC : '');
+  function fill(str) {
+    return String(str).replace(/\{name\}/g, NAME).replace(/\{area\}/g, AREA || 'Manchester').replace(/\{areaLine\}/g, AREA_LINE);
+  }
+  function esc(str) { var d = document.createElement('div'); d.textContent = str; return d.innerHTML; }
+  function hide(el) { el.style.display = 'none'; }
+  function applyBiz() {
+    var $$ = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
+    var vals = { name: NAME, area: AREA, postcode: PC, phone: PHONE || 'Your phone number', rating: HAS_RATING ? B.rating : '', reviews: B.reviews || '', instagram: B.instagram || '' };
+    $$('[data-biz]').forEach(function (el) { var k = el.getAttribute('data-biz'); if (k in vals) el.textContent = vals[k]; });
+    $$('[data-biz-show]').forEach(function (el) { el.hidden = !vals[el.getAttribute('data-biz-show')]; });
+    $$('[data-biz-call]').forEach(function (el) { el.textContent = PHONE ? 'Call ' + PHONE : 'Your phone number'; });
+    $$('[data-biz-tel]').forEach(function (el) {
+      if (TEL) { el.href = 'tel:' + TEL; if (el.hasAttribute('aria-label')) el.setAttribute('aria-label', 'Call the shop on ' + PHONE); }
+      else { el.href = '#visit'; if (el.hasAttribute('aria-label')) el.setAttribute('aria-label', 'Contact details'); }
+    });
+    if (!TEL) document.getElementById('mbar-call').textContent = 'Contact';
+    if (!HAS_RATING || !B.reviews) hide(document.getElementById('score'));
+
+    var where = AREA ? AREA + ', Manchester' : 'Manchester';
+    document.title = NAME + ' · ' + where;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute('content', MOCK
+      ? NAME + ': skin fades, beard trims, hot towel shaves and kids\' cuts in ' + where + '. Book a chair online.'
+      : 'Skin fades, beard trims, hot towel shaves and kids\' cuts in ' + where + '. Walk-ins welcome, late nights Thursday and Friday. Book a chair online.');
+
+    if (NAME !== DEFAULT_NAME) {
+      var wm = document.getElementById('wordmark');
+      wm.setAttribute('aria-label', NAME + ', home');
+      wm.querySelector('b').textContent = NAME;
+      wm.querySelector('small').textContent = (/barb/i.test(NAME) ? '' : 'Barbers · ') + (AREA || 'Manchester');
+      if (NAME.length > 26) wm.classList.add('xlong'); else if (NAME.length > 14) wm.classList.add('long');
+      var fb = document.getElementById('foot-big');
+      fb.textContent = NAME;
+      if (NAME.length > 14) fb.classList.add('long');
+      hide(document.getElementById('map-label'));
+    }
+
+    if (!MOCK) return;
+    document.documentElement.classList.add('is-mock');
+    var bar = document.querySelector('.demo-bar');
+    bar.classList.add('is-mock');
+    bar.setAttribute('aria-label', 'About this mock-up');
+    document.getElementById('bar-text').textContent = 'Mock-up for ' + NAME + ' by Gunjan Chhetri · Not the official ' + NAME + ' website. Photos, prices and opening hours are samples.';
+    var link = document.getElementById('bar-link');
+    link.textContent = 'Get this website →';
+    link.href = 'https://gunjchhetri.github.io/websites/#contact';
+
+    $$('[data-mock-hide]').forEach(hide);
+    $$('[data-mock-show]').forEach(function (el) { el.hidden = false; });
+    $$('[data-mock-text]').forEach(function (el) { el.textContent = fill(el.getAttribute('data-mock-text')); });
+    $$('[data-mock-html]').forEach(function (el) {
+      var tpl = el.getAttribute('data-mock-html');
+      el.innerHTML = tpl.replace(/\{name\}/g, esc(NAME)).replace(/\{area\}/g, esc(AREA || 'Manchester')).replace(/\{areaLine\}/g, esc(AREA_LINE));
+    });
+    $$('[data-mock-alt]').forEach(function (el) { el.alt = el.getAttribute('data-mock-alt'); });
+    $$('.price-row.star').forEach(function (el) { el.classList.remove('star'); });
+
+    var badge = document.getElementById('wait-badge');
+    badge.dataset.state = 'closed';
+    badge.removeAttribute('aria-live');
+    document.getElementById('wait-text').innerHTML = 'Sample badge · <strong>your walk-in wait time</strong> shows here';
+
+    var card = document.getElementById('review-card');
+    card.innerHTML = (HAS_RATING && B.reviews)
+      ? '<b>★ ' + esc(B.rating) + '</b> from ' + esc(B.reviews) + ' Google reviews. Your newest reviews appear here automatically.'
+      : 'Your Google reviews appear here.';
+    card.hidden = false;
+
+    BARBERS.deano.name = 'Barber 1'; BARBERS.jess.name = 'Barber 2'; BARBERS.imran.name = 'Barber 3';
+  }
+  applyBiz();
+  var SERVICES = [
+    { id: 'fade', name: 'Skin fade', mins: 45, price: 22 },
+    { id: 'scissor', name: 'Scissor cut', mins: 40, price: 20 },
+    { id: 'beard', name: 'Beard trim', mins: 20, price: 12 },
+    { id: 'shave', name: 'Hot towel shave', mins: 40, price: 22 },
+    { id: 'kids', name: 'Kids (under 12)', mins: 30, price: 14 },
+    { id: 'oap', name: 'OAP (65+)', mins: 30, price: 13 },
+    { id: 'combo', name: 'Cut + beard', mins: 60, price: 30 }
+  ];
+
+  function fmtHour(h) {
+    var hh = Math.floor(h), mm = Math.round((h - hh) * 60);
+    var suffix = hh >= 12 ? 'pm' : 'am';
+    var h12 = hh % 12 === 0 ? 12 : hh % 12;
+    return h12 + (mm ? ':' + (mm < 10 ? '0' : '') + mm : '') + suffix;
+  }
+
+  // ---------- Live wait badge ----------
+  function nextOpening(now) {
+    for (var i = 0; i < 8; i++) {
+      var d = new Date(now); d.setDate(now.getDate() + i);
+      var hrs = HOURS[d.getDay()];
+      if (!hrs) continue;
+      if (i === 0 && now.getHours() + now.getMinutes() / 60 >= hrs[0]) continue;
+      return (i === 0 ? 'today' : i === 1 ? 'tomorrow' : DAYS[d.getDay()]) + ' ' + fmtHour(hrs[0]);
+    }
+    return 'soon';
+  }
+  function updateBadge() {
+    var now = new Date();
+    var hrs = HOURS[now.getDay()];
+    var t = now.getHours() + now.getMinutes() / 60;
+    var badge = document.getElementById('wait-badge');
+    var text = document.getElementById('wait-text');
+    if (hrs && t >= hrs[0] && t < hrs[1] - 0.25) {
+      var busy = (t >= 12 && t < 14) || t >= 17 || now.getDay() === 6;
+      var base = busy ? 20 : 10;
+      var wiggle = (Math.floor(now.getMinutes() / 10) * 7 + now.getHours()) % 3;
+      var wait = base + wiggle * 5;
+      badge.dataset.state = 'open';
+      text.innerHTML = 'Walk-ins welcome · wait now <strong>~' + wait + ' min</strong>';
+    } else {
+      badge.dataset.state = 'closed';
+      text.innerHTML = 'Closed right now · walk-ins from <strong>' + nextOpening(now) + '</strong>';
+    }
+  }
+  if (!MOCK) {
+    updateBadge();
+    setInterval(updateBadge, 60000);
+  }
+
+  // Highlight today in the hours table
+  var todayRow = document.querySelector('#hours tr[data-day="' + new Date().getDay() + '"]');
+  if (todayRow) todayRow.classList.add('today');
+
+  // ---------- Booking ----------
+  var form = document.getElementById('booker');
+  var steps = Array.prototype.slice.call(form.querySelectorAll('.step'));
+  var stepItems = Array.prototype.slice.call(document.querySelectorAll('#steps li'));
+  var nextBtn = document.getElementById('next');
+  var backBtn = document.getElementById('back');
+  var errEl = document.getElementById('step-err');
+  var navEl = document.getElementById('step-nav');
+  var doneEl = document.getElementById('done');
+  var NEXT_LABELS = ['Next: service', 'Next: day', 'Next: time', 'Next: your details', 'Check booking', 'Confirm booking'];
+  var current = 0;
+
+  // Build services
+  var svcWrap = document.getElementById('svc-opts');
+  svcWrap.innerHTML = SERVICES.map(function (s) {
+    return '<div class="opt no-av"><input type="radio" name="service" id="s-' + s.id + '" value="' + s.id + '">' +
+      '<label for="s-' + s.id + '"><span><span class="t">' + s.name + '</span><span class="s">' + s.mins + ' min</span></span>' +
+      '<span class="p">£' + s.price + '</span></label></div>';
+  }).join('');
+
+  function val(name) { var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; }
+  function svc() { var id = val('service'); return SERVICES.filter(function (s) { return s.id === id; })[0]; }
+  function dateFromKey(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function keyOf(d) { return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+
+  function hash(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+
+  function buildDays() {
+    var barber = BARBERS[val('barber') || 'any'];
+    var chosen = val('day');
+    var wrap = document.getElementById('day-opts');
+    var html = '';
+    var start = new Date(); start.setHours(0, 0, 0, 0);
+    for (var i = 0; i < 14; i++) {
+      var d = new Date(start); d.setDate(start.getDate() + i);
+      var dow = d.getDay();
+      var hrs = HOURS[dow];
+      var open = !!hrs && barber.days.indexOf(dow) !== -1;
+      if (i === 0 && hrs && new Date().getHours() >= hrs[1] - 1) open = false;
+      var k = keyOf(d);
+      var label = i === 0 ? 'Today' : i === 1 ? 'Tmrw' : SHORT[dow];
+      var full = DAYS[dow] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + (open ? '' : ', unavailable');
+      html += '<div class="chip"><input type="radio" name="day" id="d-' + k + '" value="' + k + '"' + (open ? '' : ' disabled') +
+        (open && chosen === k ? ' checked' : '') + ' aria-label="' + full + '"><label for="d-' + k + '"><small>' + label +
+        '</small><b>' + d.getDate() + ' ' + MONTHS[d.getMonth()] + '</b></label></div>';
+    }
+    wrap.innerHTML = html;
+    document.getElementById('day-hint').textContent = val('barber') && val('barber') !== 'any'
+      ? 'Crossed-out days are when ' + barber.name + "'s off or we're closed."
+      : "Crossed-out days are when we're closed.";
+  }
+
+  function buildTimes() {
+    var wrap = document.getElementById('time-opts');
+    var dk = val('day');
+    if (!dk) { wrap.innerHTML = ''; return; }
+    var d = dateFromKey(dk);
+    var hrs = HOURS[d.getDay()];
+    var s = svc();
+    var len = s ? s.mins / 60 : 0.5;
+    var chosen = val('time');
+    var now = new Date();
+    var isToday = keyOf(now) === dk;
+    var groups = { Morning: [], Afternoon: [], Evening: [] };
+    for (var t = hrs[0]; t + len <= hrs[1] + 0.001; t += 0.5) {
+      var taken = hash(dk + (val('barber') || 'any') + t) % 100 < 38;
+      if (isToday && t <= now.getHours() + now.getMinutes() / 60 + 0.5) taken = true;
+      var g = t < 12 ? 'Morning' : t < 17 ? 'Afternoon' : 'Evening';
+      groups[g].push({ t: t, taken: taken });
+    }
+    var html = '';
+    Object.keys(groups).forEach(function (g) {
+      if (!groups[g].length) return;
+      html += '<div class="slot-group"><h4>' + g + (g === 'Evening' ? ' <span class="late-flag">Late night</span>' : '') + '</h4><div class="chips">';
+      groups[g].forEach(function (slot) {
+        var id = 't-' + String(slot.t).replace('.', '_');
+        var lbl = fmtHour(slot.t);
+        html += '<div class="chip"><input type="radio" name="time" id="' + id + '" value="' + slot.t + '"' +
+          (slot.taken ? ' disabled aria-label="' + lbl + ', booked"' : '') +
+          (!slot.taken && chosen === String(slot.t) ? ' checked' : '') +
+          '><label for="' + id + '"><b>' + lbl + '</b></label></div>';
+      });
+      html += '</div></div>';
+    });
+    if (!html) html = '<p>No times left that day. Pick another day, or just walk in.</p>';
+    wrap.innerHTML = html;
+  }
+
+  function niceDate(dk) { var d = dateFromKey(dk); return DAYS[d.getDay()] + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()]; }
+
+  function buildSummary() {
+    var s = svc();
+    var rows = [
+      ['Barber', BARBERS[val('barber')].name],
+      ['Service', s.name + ' · ' + s.mins + ' min'],
+      ['When', niceDate(val('day')) + ', ' + fmtHour(+val('time'))],
+      ['Name', document.getElementById('f-name').value.trim()],
+      ['Mobile', document.getElementById('f-phone').value.trim()]
+    ];
+    var note = document.getElementById('f-note').value.trim();
+    if (note) rows.push(['Note', note]);
+    var dl = document.getElementById('summary');
+    dl.innerHTML = '';
+    rows.forEach(function (r) {
+      var dt = document.createElement('dt'); dt.textContent = r[0];
+      var dd = document.createElement('dd'); dd.textContent = r[1];
+      dl.appendChild(dt); dl.appendChild(dd);
+    });
+    var tdt = document.createElement('dt'); tdt.textContent = 'Pay in the shop';
+    var tdd = document.createElement('dd'); tdd.textContent = '£' + s.price; tdd.className = 'total';
+    dl.appendChild(tdt); dl.appendChild(tdd);
+  }
+
+  function validate(i) {
+    if (i === 0 && !val('barber')) return 'Pick a barber, or choose "First free chair".';
+    if (i === 1 && !val('service')) return 'Pick a service to carry on.';
+    if (i === 2 && !val('day')) return 'Pick a day that isn’t crossed out.';
+    if (i === 3 && !val('time')) return 'Pick a time that isn’t crossed out.';
+    if (i === 4) {
+      var n = document.getElementById('f-name'), p = document.getElementById('f-phone');
+      if (!n.value.trim()) { n.focus(); n.setAttribute('aria-invalid', 'true'); return 'Add your name so we know who to expect.'; }
+      n.removeAttribute('aria-invalid');
+      var digits = p.value.replace(/\D/g, '');
+      if (digits.length < 10 || digits.length > 13) { p.focus(); p.setAttribute('aria-invalid', 'true'); return 'Add a mobile number so we can text your confirmation.'; }
+      p.removeAttribute('aria-invalid');
+    }
+    return '';
+  }
+
+  function show(i, focus) {
+    current = i;
+    if (i === 2) buildDays();
+    if (i === 3) buildTimes();
+    if (i === 5) buildSummary();
+    steps.forEach(function (s, idx) { s.hidden = idx !== i; });
+    stepItems.forEach(function (li, idx) {
+      if (idx === i) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+      li.classList.toggle('done', idx < i);
+    });
+    backBtn.hidden = i === 0;
+    nextBtn.textContent = NEXT_LABELS[i];
+    errEl.textContent = '';
+    if (focus) steps[i].querySelector('.step-title').focus({ preventScroll: true });
+    if (focus) form.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  nextBtn.addEventListener('click', function () {
+    var err = validate(current);
+    if (err) { errEl.textContent = err; return; }
+    if (current < steps.length - 1) { show(current + 1, true); return; }
+    finish();
+  });
+  backBtn.addEventListener('click', function () { show(current - 1, true); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); nextBtn.click(); });
+  form.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); nextBtn.click(); }
+  });
+
+  form.addEventListener('change', function (e) {
+    var n = e.target.name;
+    errEl.textContent = '';
+    if (n === 'barber') { clearRadio('day'); clearRadio('time'); }
+    if (n === 'service' || n === 'day') clearRadio('time');
+  });
+  function clearRadio(name) { var el = form.querySelector('input[name="' + name + '"]:checked'); if (el) el.checked = false; }
+
+  function finish() {
+    var s = svc();
+    var who = val('barber') === 'any' ? 'the first free barber' : BARBERS[val('barber')].name;
+    document.getElementById('done-when').textContent =
+      s.name + ' with ' + who + ', ' + niceDate(val('day')) + ' at ' + fmtHour(+val('time')) + '. See you then, ' +
+      document.getElementById('f-name').value.trim().split(' ')[0] + '.';
+    steps.forEach(function (st) { st.hidden = true; });
+    stepItems.forEach(function (li) { li.removeAttribute('aria-current'); li.classList.add('done'); });
+    navEl.hidden = true; errEl.textContent = '';
+    doneEl.hidden = false; doneEl.focus();
+  }
+  document.getElementById('again').addEventListener('click', function () {
+    form.reset(); doneEl.hidden = true; navEl.hidden = false; show(0, true);
+  });
+
+  // Deep links: "Book this" on prices, "Book with" on barbers
+  function jumpToBooking() {
+    doneEl.hidden = true; navEl.hidden = false;
+    var first = !val('barber') ? 0 : !val('service') ? 1 : 2;
+    show(first, true);
+  }
+  document.querySelectorAll('[data-service]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var r = document.getElementById('s-' + b.dataset.service); if (r) r.checked = true;
+      clearRadio('time'); jumpToBooking();
+    });
+  });
+  document.querySelectorAll('[data-barber]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var r = document.getElementById('b-' + b.dataset.barber); if (r) r.checked = true;
+      clearRadio('day'); clearRadio('time'); jumpToBooking();
+    });
+  });
+
+  show(0, false);
+})();
+</script>
+</body>
+</html>

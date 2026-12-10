@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<script>window.BIZ=/*BIZ*/{"name": "Platinum 5 Cleaning", "area": "Manchester city centre", "postcode": "M4", "phone": "0161 327 3859", "tel": "+441613273859", "rating": 4.5, "reviews": 75, "instagram": "", "mockup": true}/*ENDBIZ*/;</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fettle Cleaning Co. · Home & end-of-tenancy cleaning, Manchester</title>
+<meta name="description" content="Fettle Cleaning Co.: independent home, deep and end-of-tenancy cleaning in Withington. Instant prices and online booking.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,700..800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --white: oklch(1 0 0);
+  --ink: oklch(0.23 0.045 256);
+  --ink-soft: oklch(0.43 0.035 256);
+  --blue: oklch(0.36 0.12 262);
+  --blue-hover: oklch(0.3 0.11 262);
+  --blue-deep: oklch(0.26 0.08 260);
+  --blue-line: oklch(0.45 0.09 260);
+  --blue-wash: oklch(0.955 0.02 260);
+  --on-blue: oklch(0.97 0.01 256);
+  --on-blue-soft: oklch(0.85 0.035 256);
+  --honey: oklch(0.82 0.13 82);
+  --honey-hover: oklch(0.87 0.12 84);
+  --honey-wash: oklch(0.96 0.04 88);
+  --sage-wash: oklch(0.955 0.03 160);
+  --mist: oklch(0.97 0.006 256);
+  --line: oklch(0.89 0.012 256);
+  --line-strong: oklch(0.78 0.02 256);
+  --ok: oklch(0.42 0.1 155);
+  --warn: oklch(0.5 0.15 35);
+
+  --z-sticky: 200;
+  --z-dropdown: 250;
+  --z-scrim: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --sans: "Hanken Grotesk", system-ui, sans-serif;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --shadow: 0 1px 2px oklch(0.23 0.06 256 / 0.08), 0 24px 60px -24px oklch(0.23 0.06 256 / 0.35);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gutter: clamp(16px, 4vw, 40px);
+  --max: 1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--white); color: var(--ink); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; font-stretch: 75%; line-height: 1.02; text-wrap: balance; margin: 0; letter-spacing: -0.005em; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+.on-blue :focus-visible, .masthead :focus-visible { outline-color: var(--honey); }
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- mock-up helpers ---------- */
+.sample-tag {
+  display: inline-block; font-family: var(--sans); font-size: 0.8rem; font-weight: 700; line-height: 1.3; letter-spacing: 0;
+  padding: 4px 10px; border-radius: 999px; background: var(--honey-wash); color: var(--ink); border: 1px dashed oklch(0.6 0.12 75);
+  vertical-align: middle;
+}
+.on-blue .sample-tag { background: var(--honey); border-color: var(--honey); }
+.sample-tag.block { display: table; margin-top: 12px; }
+.center .sample-tag.block { margin-inline: auto; }
+.photo-tag {
+  position: absolute; left: 12px; bottom: 12px; font-size: 0.8rem; font-weight: 700; padding: 4px 10px;
+  border-radius: 999px; background: oklch(1 0 0 / 0.92); color: var(--ink);
+}
+.trust-photo, .panel-photo { position: relative; }
+.mock-reviews { background: var(--blue); color: var(--on-blue); border-radius: var(--r-lg); padding: clamp(28px, 5vw, 48px); max-width: 760px; margin-inline: auto; text-align: center; }
+.mock-reviews p { font-family: var(--display); font-weight: 700; font-stretch: 80%; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem); line-height: 1.15; }
+.mock-reviews .stars { color: var(--honey); display: block; margin-bottom: 10px; }
+
+/* ---------- demo bar ---------- */
+.demo-bar { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--ink); color: var(--on-blue); font-size: 0.8125rem; line-height: 1.3; }
+.demo-bar .wrap { display: flex; align-items: center; gap: 12px; min-height: 40px; padding-block: 4px; }
+.demo-bar p { flex: 1; min-width: 0; }
+.demo-bar a { color: var(--honey); font-weight: 700; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; min-height: 32px; }
+.demo-bar a:hover { text-decoration: underline; }
+.demo-bar .all { color: var(--on-blue-soft); font-weight: 400; }
+@media (max-width: 560px) { .demo-bar .long { display: none; } }
+.demo-bar .mock-note { font-size: 0.78rem; line-height: 1.35; padding-block: 4px; }
+.demo-bar .mock-note a { display: inline; min-height: 0; white-space: nowrap; }
+
+/* ---------- masthead (photo + header + headline) ---------- */
+.masthead { position: relative; isolation: isolate; color: var(--white); background: var(--ink); overflow: hidden; }
+.mast-img { position: absolute; inset: 0; z-index: -2; }
+.mast-img img { width: 100%; height: 100%; object-fit: cover; object-position: 74% 30%; }
+.masthead::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, oklch(0.18 0.04 258 / 0.86) 0%, oklch(0.18 0.04 258 / 0.62) 45%, oklch(0.18 0.04 258 / 0.2) 75%, oklch(0.18 0.04 258 / 0.45) 100%);
+}
+.mast-tag { left: auto; right: var(--gutter); bottom: auto; top: 92px; }
+@media (min-width: 900px) {
+  .masthead::before { background: linear-gradient(90deg, oklch(0.18 0.04 258 / 0.88) 0%, oklch(0.18 0.04 258 / 0.66) 38%, oklch(0.18 0.04 258 / 0.08) 70%), linear-gradient(0deg, oklch(0.18 0.04 258 / 0.35), transparent 30%); }
+  .mast-img img { object-position: 70% 35%; }
+}
+
+.page-top { position: relative; }
+.site-head { position: absolute; top: 0; left: 0; right: 0; z-index: 2; color: var(--white); }
+.masthead { padding-top: 77px; }
+.site-head .wrap { display: flex; align-items: center; gap: 20px; min-height: 76px; }
+.site-head { border-bottom: 1px solid oklch(1 0 0 / 0.16); }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; min-width: 0; }
+.brand > span { min-width: 0; }
+.brand svg { width: 34px; height: 34px; flex: none; }
+.brand b { display: block; font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: 1.85rem; letter-spacing: 0; line-height: 0.95; }
+.brand small { display: block; font-size: 0.75rem; color: oklch(1 0 0 / 0.82); letter-spacing: 0.03em; margin-top: 4px; }
+.brand.is-long b { font-size: clamp(1.15rem, 0.9rem + 1vw, 1.5rem); line-height: 1.08; overflow-wrap: anywhere; }
+.nav { display: none; gap: 2px; }
+.nav a { text-decoration: none; padding: 10px 12px; border-radius: var(--r-sm); font-size: 0.96rem; font-weight: 500; color: oklch(1 0 0 / 0.9); }
+.nav a:hover { color: var(--white); background: oklch(1 0 0 / 0.1); }
+.head-call {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; flex: none;
+  border: 1.5px solid oklch(1 0 0 / 0.7); border-radius: var(--r-sm); text-decoration: none; font-weight: 700; font-size: 0.95rem; white-space: nowrap;
+}
+.head-call:hover { background: var(--white); color: var(--ink); }
+.head-call svg { width: 18px; height: 18px; }
+.head-call .num { display: none; }
+@media (min-width: 960px) { .nav { display: flex; } .head-call .num { display: inline; } .head-call .word { display: none; } }
+
+.hero-copy { padding-block: clamp(36px, 7vw, 88px) clamp(120px, 14vw, 190px); max-width: 640px; }
+.rating { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; font-size: 0.95rem; font-weight: 500; margin-bottom: 18px; }
+.masthead .rating { color: oklch(1 0 0 / 0.92); }
+.stars { color: var(--honey); letter-spacing: 2px; font-size: 1.05rem; }
+.hero h1, .masthead h1 { font-size: clamp(2.75rem, 1.6rem + 5vw, 5.6rem); line-height: 0.95; }
+.masthead h1 .mark { color: var(--honey); }
+.hero-lede { margin-top: 18px; font-size: clamp(1.08rem, 1rem + 0.35vw, 1.25rem); color: oklch(1 0 0 / 0.9); max-width: 44ch; }
+
+/* ---------- calculator: a booking widget overlapping the photo ---------- */
+.hero { padding-block: 0 clamp(40px, 6vw, 72px); }
+.calc {
+  position: relative; margin-top: clamp(-150px, -11vw, -90px);
+  background: var(--white); color: var(--ink); border-radius: var(--r-lg); box-shadow: var(--shadow);
+  padding: clamp(20px, 4vw, 36px);
+}
+.calc-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+.calc h2 { font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.4rem); }
+.calc-sub { color: var(--ink-soft); font-size: 0.95rem; }
+.calc-body { display: grid; gap: 0 clamp(24px, 3vw, 40px); }
+.calc fieldset { border: 0; padding: 0; margin: 22px 0 0; min-width: 0; }
+.calc legend { font-weight: 700; font-size: 0.95rem; margin-bottom: 10px; padding: 0; }
+.calc legend .quiet { font-weight: 400; color: var(--ink-soft); }
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.opt { position: relative; }
+.opt input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.opt label {
+  display: block; height: 100%; min-height: 64px; padding: 11px 13px;
+  border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--white);
+  cursor: pointer; transition: background-color 160ms var(--ease), border-color 160ms var(--ease), color 160ms var(--ease);
+  line-height: 1.3;
+}
+.opt label strong { display: block; font-size: 0.98rem; }
+.opt label span { font-size: 0.85rem; color: var(--ink-soft); }
+.opt input:hover + label { border-color: var(--line-strong); }
+.opt input:checked + label { background: var(--blue); color: var(--white); border-color: var(--blue); }
+.opt input:checked + label span { color: var(--on-blue-soft); }
+.opt input:focus-visible + label { outline: 3px solid var(--blue); outline-offset: 2px; }
+.rooms { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 22px; }
+.stepper { border: 1.5px solid var(--line); border-radius: var(--r-md); padding: 10px 12px; }
+.stepper .lbl { font-weight: 700; font-size: 0.95rem; display: block; }
+.stepper .ctrl { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+.stepper button {
+  width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line-strong); background: var(--white);
+  color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer; display: grid; place-items: center;
+}
+.stepper button:hover:not(:disabled) { background: var(--blue-wash); border-color: var(--blue); }
+.stepper button:disabled { opacity: 0.35; cursor: not-allowed; }
+.stepper output { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: 1.7rem; min-width: 3ch; text-align: center; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; }
+.chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chip label {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 8px 14px;
+  border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--white); cursor: pointer; font-size: 0.93rem; line-height: 1.2;
+  transition: background-color 160ms var(--ease), border-color 160ms var(--ease);
+}
+.chip label em { font-style: normal; color: var(--ink-soft); }
+.chip input:hover + label { border-color: var(--line-strong); }
+.chip input:checked + label { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.chip input:checked + label em { color: var(--on-blue-soft); }
+.chip input:focus-visible + label { outline: 3px solid var(--blue); outline-offset: 2px; }
+.chip input:disabled + label { border-style: dashed; cursor: default; background: var(--mist); }
+.chip input:disabled + label em { color: var(--ok); font-weight: 700; }
+.chip .box { width: 16px; height: 16px; border: 1.5px solid currentColor; border-radius: 4px; display: inline-grid; place-items: center; flex: none; }
+.chip input:disabled + label .box::after,
+.chip input:checked + label .box::after { content: ""; width: 8px; height: 5px; border: 2px solid currentColor; border-top: 0; border-right: 0; transform: translateY(-1px) rotate(-45deg); }
+.calc-total {
+  margin-top: 24px; background: var(--mist); border-radius: var(--r-md); padding: 20px;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.total { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.total .price { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: clamp(3rem, 2.4rem + 2vw, 3.8rem); line-height: 0.9; color: var(--blue); display: inline-block; }
+.total .price.bump { animation: bump 380ms var(--ease); }
+@keyframes bump { 0% { transform: translateY(0); } 35% { transform: translateY(-4px); } 100% { transform: translateY(0); } }
+.total .per { font-size: 0.95rem; color: var(--ink-soft); margin-left: 6px; }
+.total .was { display: block; font-size: 0.9rem; color: var(--ink-soft); min-height: 1.4em; }
+.total .crew { font-size: 0.92rem; color: var(--ink-soft); text-align: right; }
+.total .crew b { color: var(--ink); display: block; }
+.calc .btn { width: 100%; margin-top: 16px; }
+.calc-note { font-size: 0.85rem; color: var(--ink-soft); margin-top: 10px; text-align: center; }
+@media (min-width: 900px) {
+  .calc-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(260px, 320px); align-items: start; }
+  .calc-total { margin-top: 22px; position: sticky; top: 60px; }
+  .total { flex-direction: column; align-items: flex-start; }
+  .total .crew { text-align: left; }
+}
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 26px; border-radius: var(--r-sm); border: 0;
+  font-weight: 700; font-size: 1.05rem; cursor: pointer; text-decoration: none;
+  transition: background-color 160ms var(--ease), transform 160ms var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--blue); color: var(--white); }
+.btn-primary:hover { background: var(--blue-hover); }
+.btn-honey { background: var(--honey); color: var(--ink); }
+.btn-honey:hover { background: var(--honey-hover); }
+.btn-ink { background: var(--ink); color: var(--white); }
+.btn-ink:hover { background: var(--blue); }
+.btn-line { background: transparent; border: 1.5px solid currentColor; }
+
+/* ---------- proof strip ---------- */
+.hero-ticks { list-style: none; padding: 0; margin: clamp(28px, 4vw, 40px) 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; font-size: 1rem; font-weight: 700; }
+.hero-ticks li { display: inline-flex; align-items: center; gap: 9px; }
+.tick { width: 22px; height: 22px; flex: none; }
+
+/* ---------- section scaffolding ---------- */
+section { padding-block: clamp(64px, 9vw, 120px); }
+.sec-head { max-width: 680px; margin-bottom: clamp(32px, 4vw, 56px); }
+.sec-head.center { text-align: center; margin-inline: auto; }
+.sec-head h2 { font-size: clamp(2.3rem, 1.5rem + 3.2vw, 3.9rem); }
+.sec-head p { margin-top: 16px; color: var(--ink-soft); font-size: 1.12rem; }
+.mist { background: var(--mist); }
+
+/* ---------- trust ---------- */
+.trust-grid { display: grid; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.trust-photo { border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 3; background: var(--line); }
+.trust-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 54% 30%; }
+.promises { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.promises li { display: grid; grid-template-columns: 44px 1fr; gap: 4px 16px; padding: 18px; border-radius: var(--r-md); background: var(--white); border: 1px solid var(--line); }
+.promises .ico { grid-row: span 2; width: 44px; height: 44px; border-radius: var(--r-md); background: var(--blue-wash); display: grid; place-items: center; }
+.promises .ico svg { width: 22px; height: 22px; }
+.promises h3 { font-family: var(--sans); font-weight: 700; font-stretch: 100%; font-size: 1.1rem; line-height: 1.35; }
+.promises p { color: var(--ink-soft); }
+.promises .big { background: var(--honey-wash); border-color: oklch(0.88 0.06 85); }
+.promises .big .ico { background: var(--honey); }
+@media (min-width: 900px) { .trust-grid { grid-template-columns: 5fr 6fr; } .trust-photo { aspect-ratio: 4 / 5; } }
+
+/* ---------- how it works ---------- */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: step; }
+.step { border-radius: var(--r-lg); overflow: hidden; background: var(--white); }
+.step-art { height: 210px; display: grid; place-items: center; padding: 24px; border-radius: var(--r-lg); }
+.s1 .step-art { background: var(--blue-wash); }
+.s2 .step-art { background: var(--honey-wash); }
+.s3 .step-art { background: var(--sage-wash); }
+.step-body { padding: 22px 4px 0; text-align: center; }
+.step h3 { font-size: 1.75rem; }
+.step h3::before { counter-increment: step; content: counter(step) ". "; color: var(--blue); }
+.step p { margin: 8px auto 0; color: var(--ink-soft); max-width: 34ch; }
+.mini { width: min(100%, 250px); background: var(--white); border-radius: var(--r-md); box-shadow: 0 10px 30px -12px oklch(0.23 0.06 256 / 0.3); padding: 14px 16px; font-size: 0.85rem; line-height: 1.35; }
+.mini .k { color: var(--ink-soft); font-size: 0.78rem; }
+.mini .big-price { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: 2.2rem; color: var(--blue); line-height: 1; margin: 6px 0 10px; }
+.mini .bar { height: 32px; border-radius: var(--r-sm); background: var(--blue); color: var(--white); display: grid; place-items: center; font-weight: 700; font-size: 0.8rem; }
+.mini .slotgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+.mini .slotgrid span { border: 1.5px solid var(--line); border-radius: var(--r-sm); padding: 6px 4px; text-align: center; font-weight: 700; font-size: 0.78rem; }
+.mini .slotgrid .on { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.mini .done-row { display: flex; align-items: center; gap: 8px; padding-block: 4px; font-weight: 700; }
+.mini .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--ok); color: var(--white); display: grid; place-items: center; font-size: 0.7rem; flex: none; }
+.mini .done-head { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: 1.3rem; margin-bottom: 4px; }
+@media (min-width: 900px) { .steps { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+
+/* ---------- included (tabs) ---------- */
+.tabs { display: flex; gap: 0; overflow-x: auto; margin: 0 calc(var(--gutter) * -1); padding: 4px var(--gutter); scrollbar-width: none; border-bottom: 2px solid var(--line); }
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: 1 0 auto; min-height: 52px; padding: 0 20px; border: 0; border-radius: var(--r-sm) var(--r-sm) 0 0;
+  background: transparent; cursor: pointer; font-weight: 700; font-size: 1rem; white-space: nowrap; color: var(--ink-soft); position: relative;
+}
+.tab:hover { color: var(--ink); background: oklch(1 0 0 / 0.6); }
+.tab[aria-selected="true"] { background: var(--blue); color: var(--white); }
+.panel { margin-top: 32px; display: grid; gap: clamp(24px, 4vw, 48px); }
+.panel-intro { font-size: 1.12rem; max-width: 54ch; color: var(--ink-soft); }
+.panel-intro b { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: clamp(1.7rem, 1.3rem + 1.2vw, 2.2rem); line-height: 1.05; display: block; margin-bottom: 8px; color: var(--ink); }
+.rooms-list { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.rooms-list h3 { font-family: var(--sans); font-weight: 700; font-stretch: 100%; font-size: 1.05rem; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.rooms-list ul { list-style: none; padding: 0; margin: 10px 0 0; }
+.rooms-list li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding-block: 7px; line-height: 1.45; }
+.rooms-list li svg { margin-top: 3px; }
+.rooms-list .not li { color: var(--ink-soft); }
+.panel-photo { border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 4 / 3; background: var(--line); }
+.panel-photo img { width: 100%; height: 100%; object-fit: cover; }
+.panel-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.panel-foot p { color: var(--ink-soft); }
+@media (min-width: 980px) { .panel { grid-template-columns: 1fr 400px; } .panel-side { grid-column: 2; grid-row: 1 / span 3; } }
+
+/* ---------- reviews ---------- */
+.reviews-grid { display: grid; gap: 20px; }
+.featured {
+  background: var(--blue); color: var(--on-blue); border-radius: var(--r-lg); padding: clamp(28px, 5vw, 48px);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
+}
+.featured blockquote { margin: 14px 0 0; font-family: var(--display); font-weight: 700; font-stretch: 85%; font-size: clamp(1.6rem, 1.1rem + 1.8vw, 2.4rem); line-height: 1.12; }
+.who { font-size: 0.95rem; }
+.who b { display: block; }
+.featured .who span { color: var(--on-blue-soft); }
+.featured .stars { color: var(--honey); }
+.quote-list { display: grid; gap: 12px; }
+.quote-list figure { margin: 0; padding: 22px; border-radius: var(--r-lg); background: var(--mist); }
+.quote-list .stars { color: oklch(0.6 0.14 72); }
+.quote-list blockquote { margin: 8px 0 12px; }
+.quote-list .who span { color: var(--ink-soft); }
+.tag { display: inline-block; font-size: 0.8rem; font-weight: 700; background: var(--white); padding: 2px 10px; border-radius: 999px; margin-left: 6px; border: 1px solid var(--line); }
+@media (min-width: 900px) { .reviews-grid { grid-template-columns: 5fr 6fr; gap: 24px; } }
+
+/* ---------- areas + hours ---------- */
+.areas-grid { display: grid; gap: clamp(32px, 5vw, 64px); }
+.area-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.area-list li { padding: 7px 14px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--white); font-size: 0.95rem; font-weight: 500; }
+.pc-check { margin-top: 28px; }
+.pc-check label { font-weight: 700; display: block; margin-bottom: 8px; }
+.pc-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.pc-row input { flex: 1 1 160px; }
+.field input, .field select, .pc-row input {
+  width: 100%; min-height: 52px; padding: 10px 14px; border: 1.5px solid var(--line-strong); border-radius: var(--r-sm);
+  background: var(--white); font-size: 1rem;
+}
+.field input::placeholder, .pc-row input::placeholder { color: var(--ink-soft); }
+.field input:focus-visible, .field select:focus-visible, .pc-row input:focus-visible { outline: 3px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+.pc-msg { margin-top: 10px; font-weight: 700; min-height: 1.6em; }
+.pc-msg.ok { color: var(--ok); }
+.pc-msg.no { color: var(--warn); }
+.hours-card { background: var(--white); border-radius: var(--r-lg); padding: clamp(24px, 4vw, 36px); box-shadow: var(--shadow); }
+.hours-card h3 { font-size: 2rem; }
+.hours { width: 100%; border-collapse: collapse; margin-top: 14px; }
+.hours th, .hours td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.hours td { text-align: right; font-weight: 700; }
+.hours tr.today th, .hours tr.today td { color: var(--blue); }
+.hours tr.today th::after { content: " · today"; font-size: 0.85rem; }
+.call-big { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+.call-big .btn { width: 100%; }
+.contact-lines { margin-top: 16px; font-size: 0.95rem; color: var(--ink-soft); }
+@media (min-width: 900px) { .areas-grid { grid-template-columns: 7fr 5fr; align-items: start; } }
+
+/* ---------- faq ---------- */
+.faq { max-width: 820px; margin-inline: auto; }
+.faq details { border-top: 1px solid var(--line); }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary {
+  list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  min-height: 64px; padding-block: 16px; font-weight: 700; font-size: 1.1rem;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+"; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--blue-wash); color: var(--blue);
+  display: grid; place-items: center; font-size: 1.3rem; font-weight: 700; transition: transform 220ms var(--ease);
+}
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding-bottom: 20px; color: var(--ink-soft); max-width: 65ch; }
+
+/* ---------- cta band + footer ---------- */
+.band { background: var(--blue-deep); color: var(--on-blue); }
+.band .wrap { display: grid; gap: 24px; align-items: center; }
+.band h2 { font-size: clamp(2.2rem, 1.4rem + 3vw, 3.6rem); max-width: 18ch; }
+.band p { color: var(--on-blue-soft); margin-top: 12px; }
+.band .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.band .btn-line { color: var(--on-blue); }
+@media (min-width: 900px) { .band .wrap { grid-template-columns: 1fr auto; } }
+footer { background: var(--ink); color: var(--on-blue-soft); font-size: 0.92rem; padding-block: 40px 44px; }
+footer .wrap { display: grid; gap: 14px; }
+footer b { color: var(--on-blue); font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: 1.6rem; line-height: 1.1; }
+footer a { color: var(--on-blue); }
+
+/* ---------- mobile action bar ---------- */
+.mob-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-sticky);
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: var(--white); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px -12px oklch(0.23 0.06 256 / 0.25);
+}
+.mob-bar .btn { min-height: 48px; font-size: 1rem; padding: 0 12px; }
+.mob-bar .btn-line { color: var(--ink); }
+body { padding-bottom: 76px; }
+@media (min-width: 900px) { .mob-bar { display: none; } body { padding-bottom: 0; } }
+
+/* ---------- booking dialog ---------- */
+dialog {
+  width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 0; border-radius: var(--r-lg);
+  color: var(--ink); background: var(--white); box-shadow: 0 30px 80px -20px oklch(0.2 0.08 256 / 0.5);
+}
+dialog[open] { animation: rise 320ms var(--ease); }
+@keyframes rise { from { transform: translateY(16px); } to { transform: translateY(0); } }
+dialog::backdrop { background: oklch(0.2 0.06 256 / 0.6); }
+.dlg-head { background: var(--blue); color: var(--on-blue); padding: 20px 22px; display: flex; gap: 12px; align-items: flex-start; position: sticky; top: 0; z-index: 1; }
+.dlg-head h2 { font-size: 1.9rem; }
+.dlg-head p { color: var(--on-blue-soft); font-size: 0.95rem; margin-top: 4px; }
+.dlg-head .x { margin-left: auto; flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--on-blue-soft); background: transparent; color: var(--on-blue); font-size: 1.4rem; cursor: pointer; line-height: 1; }
+.dlg-head .x:focus-visible { outline-color: var(--honey); }
+.dlg-body { padding: 22px; display: grid; gap: 16px; }
+.summary { background: var(--blue-wash); border-radius: var(--r-md); padding: 14px 16px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.summary b { font-family: var(--display); font-weight: 800; font-stretch: 75%; font-size: 2rem; color: var(--blue); white-space: nowrap; }
+.summary span { font-size: 0.95rem; }
+.field label { display: block; font-weight: 700; margin-bottom: 6px; }
+.two { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; }
+.slots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.slots .chip label { width: 100%; justify-content: center; border-color: var(--line-strong); }
+.slots .chip input:checked + label { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.slots-fs legend { font-weight: 700; margin-bottom: 6px; padding: 0; }
+.slots-fs { border: 0; padding: 0; margin: 0; min-width: 0; }
+.dlg-body .btn { width: 100%; }
+.small { font-size: 0.85rem; color: var(--ink-soft); }
+.done { text-align: center; padding: 8px 0; }
+.done svg { width: 64px; height: 64px; margin: 0 auto 12px; }
+.done h3 { font-size: 2.1rem; }
+.done p { margin-top: 10px; color: var(--ink-soft); }
+.done .demo-note { margin-top: 16px; background: var(--mist); border-radius: var(--r-md); padding: 14px; color: var(--ink); text-align: left; }
+.done .btn { margin-top: 18px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar" role="region" aria-label="About this demo">
+  <div class="wrap">
+    <p data-mock="hide">Demo website by Gunjan Chhetri<span class="long"> · This could be your business</span></p>
+    <a class="all" href="../../#demos" data-mock="hide">← All demos</a>
+    <a href="../../#contact" data-mock="hide">Get one like this →</a>
+    <p class="mock-note" data-mock="show" hidden><span data-mock-text="Mock-up for {name} by Gunjan Chhetri · Not the official {name} website. Photos, prices and opening hours are samples."></span> <a href="https://gunjchhetri.github.io/websites/#contact">Get this website →</a></p>
+  </div>
+</div>
+
+<div class="page-top">
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Fettle Cleaning Co., home" data-biz="brand">
+      <svg viewBox="0 0 34 34" aria-hidden="true" data-mock="hide"><circle cx="17" cy="17" r="17" fill="oklch(0.8 0.13 80)"/><path d="M17 7c.9 5.2 2.8 7.1 8 8-5.2.9-7.1 2.8-8 8-.9-5.2-2.8-7.1-8-8 5.2-.9 7.1-2.8 8-8Z" fill="oklch(0.24 0.045 256)"/><circle cx="25" cy="25" r="1.8" fill="oklch(0.24 0.045 256)"/></svg>
+      <span><b data-biz="wordmark">Fettle</b><small data-biz="wordmark-sub">Cleaning Co. · Manchester</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#price">Prices</a>
+      <a href="#included">What’s included</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="head-call" href="tel:+441614960582" data-biz="tel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+      <span class="num" data-biz="phone">0161 496 0582</span><span class="word">Call</span>
+    </a>
+  </div>
+</header>
+<main id="top">
+<div class="masthead">
+  <div class="mast-img"><img src="../../demos/cleaner/img/hero-window.jpg" width="1536" height="1024" alt="A cleaner polishing a tall sash window in a sunny Victorian living room" fetchpriority="high"></div>
+  <span class="photo-tag mast-tag" data-mock="show" hidden>Sample photo</span>
+  
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="rating" data-biz="rating-line"><span class="stars" aria-hidden="true">★★★★★</span><span data-biz="rating-text">4.9 average from 340+ reviews by tenants, landlords and home owners</span></p>
+      <h1 id="hero-title">Come home to a <span class="mark">properly</span> clean house.</h1>
+      <p class="hero-lede" data-mock-text="Home, deep and end-of-tenancy cleaning in {area}. Get an instant price and book online in under a minute.">Independent home, deep and end-of-tenancy cleaners across south Manchester. Price it in ten seconds. If anything’s missed, we come back free.</p>
+    </div>
+  </div>
+</div>
+
+<section class="hero" id="price" aria-labelledby="calc-title">
+  <div class="wrap">
+    <form class="calc" id="calc" aria-labelledby="calc-title" novalidate>
+      <div class="calc-head">
+        <h2 id="calc-title">Your price, right now</h2>
+        <p class="calc-sub" data-mock="hide">Fixed price. No call-out fee, no surprises on the day.</p>
+        <p class="sample-tag" data-mock="show" hidden>Sample prices: yours go here</p>
+      </div>
+      <div class="calc-body">
+      <div class="calc-col">
+
+      <fieldset>
+        <legend>What kind of clean?</legend>
+        <div class="services">
+          <div class="opt"><input type="radio" name="service" id="s-regular" value="regular" checked><label for="s-regular"><strong>Regular clean</strong><span>from £42 a visit</span></label></div>
+          <div class="opt"><input type="radio" name="service" id="s-deep" value="deep"><label for="s-deep"><strong>Deep clean</strong><span>from £120</span></label></div>
+          <div class="opt"><input type="radio" name="service" id="s-eot" value="eot"><label for="s-eot"><strong>End of tenancy</strong><span>from £140</span></label></div>
+          <div class="opt"><input type="radio" name="service" id="s-builders" value="builders"><label for="s-builders"><strong>After builders</strong><span>from £170</span></label></div>
+        </div>
+      </fieldset>
+
+      <div class="rooms">
+        <div class="stepper" role="group" aria-labelledby="beds-lbl">
+          <span class="lbl" id="beds-lbl">Bedrooms</span>
+          <div class="ctrl">
+            <button type="button" data-step="beds" data-d="-1" aria-label="One fewer bedroom">−</button>
+            <output id="beds-out" aria-live="polite">2</output>
+            <button type="button" data-step="beds" data-d="1" aria-label="One more bedroom">+</button>
+          </div>
+        </div>
+        <div class="stepper" role="group" aria-labelledby="baths-lbl">
+          <span class="lbl" id="baths-lbl">Bathrooms</span>
+          <div class="ctrl">
+            <button type="button" data-step="baths" data-d="-1" aria-label="One fewer bathroom">−</button>
+            <output id="baths-out" aria-live="polite">1</output>
+            <button type="button" data-step="baths" data-d="1" aria-label="One more bathroom">+</button>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="calc-col">
+      <fieldset class="freq" id="freq">
+        <legend>How often? <span class="quiet">Regulars save on every visit</span></legend>
+        <div class="chips">
+          <div class="chip"><input type="radio" name="freq" id="f-weekly" value="0.15"><label for="f-weekly">Weekly <em>−15%</em></label></div>
+          <div class="chip"><input type="radio" name="freq" id="f-fort" value="0.10" checked><label for="f-fort">Fortnightly <em>−10%</em></label></div>
+          <div class="chip"><input type="radio" name="freq" id="f-month" value="0.05"><label for="f-month">Monthly <em>−5%</em></label></div>
+          <div class="chip"><input type="radio" name="freq" id="f-once" value="0"><label for="f-once">Just once</label></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Any extras?</legend>
+        <div class="chips">
+          <div class="chip"><input type="checkbox" name="extra" id="x-oven" value="oven"><label for="x-oven"><span class="box" aria-hidden="true"></span>Oven <em data-price="oven">+£45</em></label></div>
+          <div class="chip"><input type="checkbox" name="extra" id="x-fridge" value="fridge"><label for="x-fridge"><span class="box" aria-hidden="true"></span>Fridge <em data-price="fridge">+£20</em></label></div>
+          <div class="chip"><input type="checkbox" name="extra" id="x-windows" value="windows"><label for="x-windows"><span class="box" aria-hidden="true"></span>Windows inside <em data-price="windows">+£30</em></label></div>
+          <div class="chip"><input type="checkbox" name="extra" id="x-carpets" value="carpets"><label for="x-carpets"><span class="box" aria-hidden="true"></span>Carpets steamed <em data-price="carpets">+£75</em></label></div>
+        </div>
+      </fieldset>
+      </div>
+
+      <div class="calc-total">
+      <div class="total">
+        <div>
+          <span class="was" id="was"></span>
+          <span class="price" id="price-out">£63</span><span class="per" id="per">per visit</span>
+        </div>
+        <p class="crew" id="crew"><b>1 cleaner</b>about 3 hours</p>
+      </div>
+      <p class="sr-only" aria-live="polite" id="price-say"></p>
+      <button type="button" class="btn btn-primary" id="book-btn">Book this clean</button>
+      <p class="calc-note" data-mock-text="Sample prices and terms. Nothing is sent from this mock-up.">No payment now. Pay by card after the clean.</p>
+      </div>
+      </div>
+    </form>
+    <ul class="hero-ticks">
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="oklch(0.8 0.13 80)"/><path d="m6 10.3 2.6 2.5L14 7.5" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2"/></svg><span data-mock-text="Instant online prices">DBS-checked &amp; insured</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="oklch(0.8 0.13 80)"/><path d="m6 10.3 2.6 2.5L14 7.5" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2"/></svg><span data-mock-text="Book in under a minute">Eco products, our own kit</span></li>
+        <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="oklch(0.8 0.13 80)"/><path d="m6 10.3 2.6 2.5L14 7.5" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2"/></svg><span data-mock-text="Call or book from your phone">No contract, pay after</span></li>
+      </ul>
+  </div>
+</section>
+
+<section class="mist" aria-labelledby="trust-title">
+  <div class="wrap trust-grid">
+    <div class="trust-photo">
+      <img src="../../demos/cleaner/img/door.jpg" width="1400" height="933" alt="A smiling cleaner at a red-brick front door, holding a caddy of cleaning products" loading="lazy">
+      <span class="photo-tag" data-mock="show" hidden>Sample photo</span>
+    </div>
+    <div>
+      <div class="sec-head">
+        <h2 id="trust-title">Everything you need to hand over a key.</h2>
+        <p data-mock="hide">We’re a small Manchester team, not an app. The same faces turn up, and we put our promises in writing.</p>
+        <p data-mock="show" hidden><span class="sample-tag">Sample guarantees: yours go here</span></p>
+      </div>
+      <ul class="promises">
+        <li>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+          <h3 data-mock-text="Vetting and insurance">Vetted, trained and insured</h3>
+          <p data-mock-text="How you check and train your team, and what you are insured for, goes here.">Every cleaner is DBS-checked, referenced and trained by us before they set foot in your home. £5 million public liability cover on every job.</p>
+        </li>
+        <li>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19c3-4 6-6 9-8"/></svg></span>
+          <h3 data-mock-text="The products you use">Eco products as standard</h3>
+          <p data-mock-text="Say what you bring to each clean, and whether it is eco-friendly.">Plant-based, refillable cleaners that are kind to kids, pets and Manchester’s water. We bring everything, hoover included.</p>
+        </li>
+        <li>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg></span>
+          <h3 data-mock-text="Your re-clean promise">24-hour re-clean guarantee</h3>
+          <p data-mock-text="If you come back to put anything right, the details go here.">Not happy with anything? Tell us within 24 hours and we’ll come back and put it right, free. No forms, just a text.</p>
+        </li>
+        <li class="big">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9"/><path d="m17 6 2 2"/><path d="m15 8 2 2"/></svg></span>
+          <h3 data-mock-text="Your end-of-tenancy promise">Deposit-back guarantee on end of tenancy</h3>
+          <p data-mock-text="Any deposit-back or inventory guarantee you offer tenants and landlords goes here.">We clean to the standard letting agents check against. If your landlord or agent flags anything about the cleaning within 72 hours of check-out, we return and sort it at no cost.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <h2 id="how-title">How it works</h2>
+      <p>Three steps. Most people are booked before the kettle’s boiled.</p>
+    </div>
+    <ol class="steps">
+      <li class="step s1">
+        <div class="step-art" aria-hidden="true">
+          <div class="mini"><div class="k">Deep clean · 2 bed, 1 bath</div><div class="big-price">£200</div><div class="bar">Book this clean</div></div>
+        </div>
+        <div class="step-body"><h3>Price it</h3><p>Pick the clean, your rooms and any extras. The price you see is the price you pay.</p></div>
+      </li>
+      <li class="step s2">
+        <div class="step-art" aria-hidden="true">
+          <div class="mini"><div class="k">Choose an arrival time</div><div class="slotgrid"><span>Tue 8am</span><span class="on">Tue 10am</span><span>Wed 12pm</span><span>Thu 2pm</span></div></div>
+        </div>
+        <div class="step-body"><h3>Pick a slot</h3><p data-mock-text="Choose a day and arrival time. The request comes straight to {name}.">Choose a day and arrival time. We confirm by text within the hour, and remind you the day before.</p></div>
+      </li>
+      <li class="step s3">
+        <div class="step-art" aria-hidden="true">
+          <div class="mini"><div class="done-head">All done</div><div class="done-row"><span class="dot">✓</span>Kitchen</div><div class="done-row"><span class="dot">✓</span>Bathroom</div><div class="done-row"><span class="dot">✓</span>Bedrooms &amp; living</div></div>
+        </div>
+        <div class="step-body"><h3>Let us in, or don’t</h3><p data-mock-text="Be home, or arrange access when you book. How and when you pay goes here.">Be home, leave a key, or tell us the key-safe code. You pay by card once it’s done and you’re happy.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="mist" id="included" aria-labelledby="inc-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <h2 id="inc-title">What’s included, room by room</h2>
+      <p>No vague “top-to-bottom clean”. Here’s exactly what each visit covers.</p>
+      <p class="sample-tag block" data-mock="show" hidden>Sample checklists and prices: yours go here</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Type of clean">
+      <button class="tab" role="tab" id="t-regular" aria-controls="p-regular" aria-selected="true">Regular clean</button>
+      <button class="tab" role="tab" id="t-deep" aria-controls="p-deep" aria-selected="false" tabindex="-1">Deep clean</button>
+      <button class="tab" role="tab" id="t-eot" aria-controls="p-eot" aria-selected="false" tabindex="-1">End of tenancy</button>
+      <button class="tab" role="tab" id="t-builders" aria-controls="p-builders" aria-selected="false" tabindex="-1">After builders</button>
+    </div>
+    <div id="panels"></div>
+  </div>
+</section>
+
+<section id="reviews" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <h2 id="rev-title" data-mock-text="What customers say">What tenants, landlords and regulars say</h2>
+    </div>
+    <div class="mock-reviews" data-mock="show" hidden><span class="stars" aria-hidden="true" data-biz="mock-stars">★★★★★</span><p data-biz="mock-reviews">Your Google reviews appear here.</p></div>
+    <div class="reviews-grid" data-mock="hide">
+      <figure class="featured" style="margin:0">
+        <div>
+          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+          <blockquote>“Checked out of our Fallowfield flat on a Friday, agent emailed on Monday: no deductions. Full £1,150 back. Honestly the best £250 I’ve spent.”</blockquote>
+        </div>
+        <figcaption class="who"><b>Priya S.</b><span>Tenant · End of tenancy, 2-bed flat, Fallowfield</span></figcaption>
+      </figure>
+      <div class="quote-list">
+        <figure>
+          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+          <blockquote>“I use Fettle between every let on my three houses in Burnage. Photos sent to me before they lock up, and I’ve not had a single complaint from incoming tenants.”</blockquote>
+          <figcaption class="who"><b>Tom W.</b> <span class="tag">Landlord</span><span> · Burnage</span></figcaption>
+        </figure>
+        <figure>
+          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+          <blockquote>“Same cleaner every other Thursday for a year now. Joanne knows where everything lives and the house smells lovely, not like bleach.”</blockquote>
+          <figcaption class="who"><b>Hannah R.</b> <span class="tag">Fortnightly</span><span> · Didsbury</span></figcaption>
+        </figure>
+        <figure>
+          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+          <blockquote>“Plaster dust everywhere after our kitchen went in. Two of them came for the day and you’d never know there’d been builders.”</blockquote>
+          <figcaption class="who"><b>Callum and Dee</b> <span class="tag">After builders</span><span> · Chorlton</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mist" id="areas" aria-labelledby="areas-title">
+  <div class="wrap areas-grid">
+    <div>
+      <div class="sec-head">
+        <h2 id="areas-title">Where we clean</h2>
+        <p data-mock="hide">Based in <span data-biz="area">Withington</span>. We cover south and central Manchester, Salford, Trafford and the Stockport side.</p>
+        <p data-mock="show" hidden><span data-biz="based-in"></span><span class="sample-tag">Sample areas: yours go here</span></p>
+      </div>
+      <ul class="area-list">
+        <li>City Centre</li><li>Ancoats</li><li>Northern Quarter</li><li>Hulme</li><li>Salford Quays</li><li>Whalley Range</li>
+        <li>Chorlton</li><li>Stretford</li><li>Sale</li><li>Altrincham</li><li>Fallowfield</li><li>Withington</li>
+        <li>Rusholme</li><li>Levenshulme</li><li>Burnage</li><li>Didsbury</li><li>Heaton Moor</li><li>Stockport</li>
+      </ul>
+      <form class="pc-check" id="pc-form" novalidate>
+        <label for="pc">Check your postcode</label>
+        <div class="pc-row">
+          <input id="pc" name="pc" type="text" autocomplete="postal-code" placeholder="e.g. M21 9AB" aria-describedby="pc-msg">
+          <button class="btn btn-ink" type="submit">Check</button>
+        </div>
+        <p class="pc-msg" id="pc-msg" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="hours-card">
+      <h3>Opening hours <span class="sample-tag" data-mock="show" hidden>Sample hours</span></h3>
+      <table class="hours" aria-label="Cleaning hours">
+        <tbody>
+          <tr data-day="1"><th scope="row">Monday</th><td>7:30am – 7pm</td></tr>
+          <tr data-day="2"><th scope="row">Tuesday</th><td>7:30am – 7pm</td></tr>
+          <tr data-day="3"><th scope="row">Wednesday</th><td>7:30am – 7pm</td></tr>
+          <tr data-day="4"><th scope="row">Thursday</th><td>7:30am – 7pm</td></tr>
+          <tr data-day="5"><th scope="row">Friday</th><td>7:30am – 7pm</td></tr>
+          <tr data-day="6"><th scope="row">Saturday</th><td>8am – 4pm</td></tr>
+          <tr data-day="0"><th scope="row">Sunday</th><td>End of tenancy only</td></tr>
+        </tbody>
+      </table>
+      <div class="call-big">
+        <a class="btn btn-ink" href="tel:+441614960582" data-biz="tel"><span data-biz="call-phone">Call 0161 496 0582</span></a>
+        <a class="btn btn-line" href="#price">Get an instant price</a>
+      </div>
+      <p class="contact-lines" data-mock="hide">Phones answered Mon–Sat, 8am – 6pm. Or email hello@fettlecleaning.co.uk</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head center"><h2 id="faq-title">Questions people ask</h2><p class="sample-tag block" data-mock="show" hidden>Sample answers: yours go here</p></div>
+    <div class="faq">
+      <details><summary>Do I need to be in?</summary><p>No. Most of our regulars leave a key or give us a key-safe code, and we text when we arrive and when we lock up. Keys are coded and stored securely, never labelled with your address.</p></details>
+      <details><summary>How does the deposit-back guarantee work?</summary><p>Book an end-of-tenancy clean and send us your inventory if you have one. We clean to it, and send you dated photos of every room. If your landlord or agent raises any cleaning issue within 72 hours of check-out, forward it to us and we’ll come back and fix it for free.</p></details>
+      <details><summary>What happens if I’m not happy?</summary><p>Text or call us within 24 hours and we’ll come back to re-clean anything that wasn’t right, free of charge. It rarely happens, but it’s there.</p></details>
+      <details><summary>Do you bring your own products and equipment?</summary><p>Yes: eco, plant-based products, microfibre cloths, mops and a HEPA hoover. If you’d rather we used your own products, just say so when you book.</p></details>
+      <details><summary>Will I get the same cleaner each time?</summary><p>For regular cleans, yes. You’ll have one named cleaner, with a familiar cover if they’re off sick or on holiday.</p></details>
+      <details><summary>Can I cancel or move a booking?</summary><p>Free of charge up to 48 hours before. Inside 48 hours we charge 50%, because your cleaner has kept the slot for you.</p></details>
+      <details><summary>How do I pay?</summary><p>Card or bank transfer after the clean. Regular cleans can be paid automatically after each visit. No deposits, no contracts.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band on-blue" aria-labelledby="band-title">
+  <div class="wrap">
+    <div>
+      <h2 id="band-title">Moving out, or just catching up?</h2>
+      <p data-mock-text="Get your price in ten seconds, or give us a call.">Get your price in ten seconds, or call and talk to a real person in <span data-biz="area">Withington</span>.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-honey" href="#price">Price my clean</a>
+      <a class="btn btn-line" href="tel:+441614960582" data-biz="tel"><span data-biz="phone">0161 496 0582</span></a>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <b data-biz="name">Fettle Cleaning Co.</b>
+    <p data-mock="hide">Home, deep, end-of-tenancy and after-builders cleaning · <span data-biz="area">Withington</span>, Manchester <span data-biz="postcode">M20</span></p>
+    <p data-mock="show" hidden>Home cleaning · <span data-biz="area-line"></span></p>
+    <p><a href="tel:+441614960582" data-biz="tel"><span data-biz="phone">0161 496 0582</span></a><span data-mock="hide"> · hello@fettlecleaning.co.uk</span></p>
+    <p data-biz="insta-line" hidden>Instagram: @<span data-biz="instagram"></span></p>
+    <p data-mock="hide">A demo website for a fictional business, made by Gunjan Chhetri. <a href="../../#contact">Get one like this</a></p>
+    <p data-mock="show" hidden data-mock-text="Mock-up made by Gunjan Chhetri for {name}. Not affiliated with or endorsed by {name}."></p>
+  </div>
+</footer>
+
+<div class="mob-bar">
+  <a class="btn btn-line" href="tel:+441614960582" data-biz="tel">Call us</a>
+  <a class="btn btn-primary" href="#price">Price &amp; book</a>
+</div>
+
+<dialog id="book" aria-labelledby="book-title">
+  <div class="dlg-head on-blue">
+    <div>
+      <h2 id="book-title">Book this clean</h2>
+      <p data-mock-text="Takes about 30 seconds. Sample booking form.">Takes about 30 seconds. Nothing to pay now.</p>
+    </div>
+    <button type="button" class="x" id="book-close" aria-label="Close booking">×</button>
+  </div>
+  <form class="dlg-body" id="book-form">
+    <div class="summary"><span id="sum-text"></span><b id="sum-price"></b></div>
+    <div class="field">
+      <label for="b-date">Date</label>
+      <input id="b-date" name="date" type="date" required>
+    </div>
+    <fieldset class="slots-fs">
+      <legend>Arrival time</legend>
+      <div class="slots">
+        <div class="chip"><input type="radio" name="time" id="tm-8" value="8–9am" required checked><label for="tm-8">8 – 9am</label></div>
+        <div class="chip"><input type="radio" name="time" id="tm-10" value="10–11am"><label for="tm-10">10 – 11am</label></div>
+        <div class="chip"><input type="radio" name="time" id="tm-12" value="12–1pm"><label for="tm-12">12 – 1pm</label></div>
+        <div class="chip"><input type="radio" name="time" id="tm-14" value="2–3pm"><label for="tm-14">2 – 3pm</label></div>
+      </div>
+    </fieldset>
+    <div class="field">
+      <label for="b-pc">Postcode</label>
+      <input id="b-pc" name="postcode" type="text" autocomplete="postal-code" required placeholder="e.g. M20 4AB" data-biz="pc-placeholder">
+    </div>
+    <div class="two">
+      <div class="field">
+        <label for="b-name">Your name</label>
+        <input id="b-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="b-phone">Mobile</label>
+        <input id="b-phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel">
+      </div>
+    </div>
+    <p class="small" id="b-err" aria-live="assertive"></p>
+    <button type="submit" class="btn btn-primary">Request this booking</button>
+    <p class="small" data-mock-text="Nothing is sent from this mock-up.">We’ll text to confirm within the hour (Mon–Sat, 8am – 6pm).</p>
+  </form>
+  <div class="dlg-body" id="book-done" hidden>
+    <div class="done">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="oklch(0.8 0.13 80)"/><path d="m19 33 9 9 18-19" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3 id="done-title" tabindex="-1">You’re pencilled in</h3>
+      <p id="done-text"></p>
+      <p class="demo-note"><b>This is a demo.</b> On your site, this booking goes straight to your inbox (and you get a text), with the customer’s rooms, extras and price already worked out.</p>
+      <button type="button" class="btn btn-ink" id="done-close">Done</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  /* ---------- business config (BIZ) ---------- */
+  const B = Object.assign({ name: '', area: '', postcode: '', phone: '', tel: '', rating: null, reviews: null, instagram: '', mockup: false }, window.BIZ || {});
+  const MOCK = !!B.mockup;
+  const all = (sel) => document.querySelectorAll(sel);
+  const fill = (t) => t.replace(/\{name\}/g, B.name || 'this business').replace(/\{area\}/g, B.area || 'Manchester');
+  const set = (key, fn) => all(`[data-biz="${key}"]`).forEach(fn);
+  if (MOCK) {
+    document.documentElement.classList.add('mockup');
+    all('[data-mock="hide"]').forEach((el) => el.setAttribute('hidden', ''));
+    all('[data-mock="show"]').forEach((el) => { el.hidden = false; });
+    all('[data-mock-text]').forEach((el) => { el.textContent = fill(el.dataset.mockText); });
+  }
+  if (B.name) {
+    document.title = `${B.name} · Home & end-of-tenancy cleaning, Manchester`;
+    const md = document.querySelector('meta[name="description"]');
+    if (md) md.content = `${B.name}: independent home, deep and end-of-tenancy cleaning in ${B.area || 'Manchester'}. Instant prices and online booking.`;
+    set('name', (el) => { el.textContent = B.name; });
+    set('brand', (el) => el.setAttribute('aria-label', `${B.name}, home`));
+    if (MOCK || B.name !== 'Fettle Cleaning Co.') {
+      set('wordmark', (el) => { el.textContent = B.name; });
+      set('wordmark-sub', (el) => { el.textContent = `Home cleaning · ${B.area || 'Manchester'}`; });
+      if (B.name.length > 18) set('brand', (el) => el.classList.add('is-long'));
+    }
+  }
+  if (B.area) set('area', (el) => { el.textContent = B.area; });
+  if (B.postcode) set('postcode', (el) => { el.textContent = B.postcode; });
+  set('area-line', (el) => { el.textContent = [B.area, 'Manchester'].filter(Boolean).join(', ') + (B.postcode ? ` ${B.postcode}` : ''); });
+  set('based-in', (el) => { el.textContent = B.area ? `Based in ${B.area}. ` : ''; });
+  set('pc-placeholder', (el) => { el.placeholder = `e.g. ${B.postcode || 'M20'} 4AB`; });
+  const digits = (B.tel || B.phone || '').replace(/[^\d+]/g, '');
+  set('phone', (el) => { el.textContent = B.phone || 'Your phone number'; });
+  set('call-phone', (el) => { el.textContent = B.phone ? `Call ${B.phone}` : 'Your phone number'; });
+  set('tel', (el) => { el.href = digits ? `tel:${digits}` : '#price'; });
+  const has = (v) => v !== null && v !== undefined && v !== '';
+  const hasRating = has(B.rating) && has(B.reviews);
+  set('rating-line', (el) => { el.hidden = !hasRating; });
+  if (hasRating) set('rating-text', (el) => {
+    el.textContent = MOCK ? `${B.rating} from ${B.reviews} Google reviews` : `${B.rating} average from ${B.reviews}+ reviews by tenants, landlords and home owners`;
+  });
+  set('mock-stars', (el) => { el.hidden = true; });
+  set('mock-reviews', (el) => {
+    el.textContent = hasRating ? `★ ${B.rating} from ${B.reviews} Google reviews. Your newest reviews appear here automatically.` : 'Your Google reviews appear here.';
+  });
+  if (B.instagram) {
+    set('instagram', (el) => { el.textContent = String(B.instagram).replace(/^@/, ''); });
+    set('insta-line', (el) => { el.hidden = false; });
+  }
+})();
+
+(() => {
+  const MOCK = !!(window.BIZ && window.BIZ.mockup);
+  const tickSvg = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="oklch(0.8 0.13 80)"/><path d="m6 10.3 2.6 2.5L14 7.5" fill="none" stroke="oklch(0.24 0.045 256)" stroke-width="2"/></svg>';
+  const crossSvg = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="oklch(0.43 0.035 256)" stroke-width="1.5"/><path d="m7 7 6 6m0-6-6 6" stroke="oklch(0.43 0.035 256)" stroke-width="1.5"/></svg>';
+
+  /* ---------- pricing ---------- */
+  const SERVICES = {
+    regular:  { name: 'Regular clean',  base: 42,  bed: 14, bath: 12, hours: [2, 0.5, 0.5] },
+    deep:     { name: 'Deep clean',     base: 120, bed: 40, bath: 30, hours: [4, 1.25, 1] },
+    eot:      { name: 'End of tenancy', base: 140, bed: 55, bath: 30, hours: [4.5, 1.75, 1], included: ['oven', 'fridge'] },
+    builders: { name: 'After builders', base: 170, bed: 60, bath: 35, hours: [5, 2, 1.25] }
+  };
+  const EXTRAS = {
+    oven:    { name: 'oven',            price: () => 45, hrs: 1.25 },
+    fridge:  { name: 'fridge',          price: () => 20, hrs: 0.5 },
+    windows: { name: 'windows inside',  price: (b) => 20 + 5 * Math.max(b, 1), hrs: 0.75 },
+    carpets: { name: 'carpets steamed', price: (b) => 25 * (Math.max(b, 1) + 1), hrs: 1.5 }
+  };
+  const state = { beds: 2, baths: 1 };
+  const LIMITS = { beds: [0, 6], baths: [1, 4] };
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const form = $('#calc');
+  const priceOut = $('#price-out');
+  let quote = null;
+
+  function bedLabel(b) { return b === 0 ? 'Studio' : b === 6 ? '6+' : String(b); }
+
+  function calculate() {
+    const key = form.service.value;
+    const s = SERVICES[key];
+    const { beds, baths } = state;
+    let base = s.base + s.bed * beds + s.bath * (baths - 1);
+    let hours = s.hours[0] + s.hours[1] * beds + s.hours[2] * (baths - 1);
+    const discount = key === 'regular' ? Number(form.freq.value) : 0;
+    const chosen = [];
+    let extras = 0;
+    $$('input[name="extra"]', form).forEach((box) => {
+      const inc = (s.included || []).includes(box.value);
+      box.disabled = inc;
+      const em = $(`em[data-price="${box.value}"]`, form);
+      em.textContent = inc ? 'included' : `+£${EXTRAS[box.value].price(beds)}`;
+      if (box.checked && !inc) {
+        extras += EXTRAS[box.value].price(beds);
+        hours += EXTRAS[box.value].hrs;
+        chosen.push(EXTRAS[box.value].name);
+      }
+      if (inc) chosen.push(EXTRAS[box.value].name + ' (included)');
+    });
+    const full = base + extras;
+    const total = Math.round(base * (1 - discount) + extras);
+    const crew = hours > 5 ? 2 : 1;
+    const onSite = Math.round((hours / crew) * 2) / 2;
+    return { key, s, beds, baths, discount, full, total, crew, onSite, chosen };
+  }
+
+  function render(animate = true) {
+    quote = calculate();
+    const { key, discount, full, total, crew, onSite } = quote;
+    $('#freq').hidden = key !== 'regular';
+    $('#beds-out').textContent = bedLabel(state.beds);
+    $('#baths-out').textContent = state.baths;
+    $$('[data-step]').forEach((b) => {
+      const [min, max] = LIMITS[b.dataset.step];
+      const v = state[b.dataset.step];
+      b.disabled = (b.dataset.d === '-1' && v <= min) || (b.dataset.d === '1' && v >= max);
+    });
+    const regular = key === 'regular';
+    const once = regular && discount === 0;
+    $('#per').textContent = regular && !once ? 'per visit' : 'one-off, fixed';
+    $('#was').textContent = discount > 0 ? `£${full} without the regular discount` : '';
+    $('#crew').innerHTML = `<b>${crew} cleaner${crew > 1 ? 's' : ''}</b>about ${onSite} hours`;
+    const next = `£${total}`;
+    if (priceOut.textContent !== next) {
+      priceOut.textContent = next;
+      if (animate) { priceOut.classList.remove('bump'); void priceOut.offsetWidth; priceOut.classList.add('bump'); }
+    }
+    $('#price-say').textContent = `Price: £${total}${regular && !once ? ' per visit' : ''}`;
+  }
+
+  form.addEventListener('change', () => render());
+  form.addEventListener('submit', (e) => e.preventDefault());
+  $$('[data-step]').forEach((btn) => btn.addEventListener('click', () => {
+    const k = btn.dataset.step; const [min, max] = LIMITS[k];
+    state[k] = Math.min(max, Math.max(min, state[k] + Number(btn.dataset.d)));
+    render();
+  }));
+  render(false);
+
+  /* ---------- booking dialog ---------- */
+  const dlg = $('#book');
+  const bookForm = $('#book-form');
+  const done = $('#book-done');
+  const dateIn = $('#b-date');
+  const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+  function openBooking() {
+    const q = quote;
+    const rooms = `${q.beds === 0 ? 'studio' : q.beds + ' bed'}, ${q.baths} bath`;
+    const extras = q.chosen.length ? ` · ${q.chosen.join(', ')}` : '';
+    const freq = q.key === 'regular' ? ({ '0.15': ' · weekly', '0.1': ' · fortnightly', '0.05': ' · monthly', '0': ' · one-off' })[String(q.discount)] : '';
+    $('#sum-text').textContent = `${q.s.name} · ${rooms}${freq}${extras}`;
+    const regular = q.key === 'regular' && q.discount > 0;
+    $('#sum-price').textContent = `£${q.total}${regular ? ' a visit' : ''}`;
+    const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate() + 1);
+    const later = new Date(); later.setDate(later.getDate() + 90);
+    dateIn.min = iso(tomorrow); dateIn.max = iso(later);
+    if (!dateIn.value) dateIn.value = iso(tomorrow);
+    bookForm.hidden = false; done.hidden = true; $('#b-err').textContent = '';
+    dlg.showModal();
+  }
+  $('#book-btn').addEventListener('click', openBooking);
+  $('#book-close').addEventListener('click', () => dlg.close());
+  $('#done-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+  bookForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const bad = $$('input[required]', bookForm).find((i) => !i.value.trim());
+    if (bad) {
+      $('#b-err').textContent = `Please add your ${$(`label[for="${bad.id}"]`).textContent.toLowerCase()}.`;
+      bad.focus(); return;
+    }
+    const d = new Date(dateIn.value + 'T12:00:00');
+    const when = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+    const name = $('#b-name').value.trim().split(' ')[0];
+    const time = bookForm.time.value;
+    $('#done-text').textContent = `Thanks, ${name}. ${quote.s.name} on ${when}, arriving ${time}, for £${quote.total}.` + (MOCK ? '' : ` We’ll text ${$('#b-phone').value.trim()} to confirm.`);
+    bookForm.hidden = true; done.hidden = false;
+    $('#done-title').focus();
+  });
+
+  /* ---------- included tabs ---------- */
+  const INCLUDED = {
+    regular: {
+      intro: ['Keeps a lived-in home on top of itself.', 'The weekly or fortnightly reset: surfaces, floors, kitchen and bathrooms, done properly every time by the same cleaner.'],
+      img: ['../../demos/cleaner/img/living.jpg', 'A bright, freshly cleaned living room with plumped cushions and gleaming floorboards'],
+      rooms: {
+        'Kitchen': ['Worktops, splashbacks and cupboard fronts wiped', 'Hob cleaned, outside of appliances polished', 'Sink and taps descaled and shined', 'Bins emptied, floor hoovered and mopped'],
+        'Bathrooms': ['Toilet, basin, bath and shower cleaned', 'Mirrors and chrome polished', 'Tiles wiped, floor mopped', 'Towels folded or changed if left out'],
+        'Bedrooms & living': ['Dusting of reachable surfaces and skirting', 'Carpets and rugs hoovered, floors mopped', 'Beds made, linen changed on request', 'General tidy and cushions plumped']
+      },
+      not: ['Inside the oven or fridge (add as extras)', 'Outside windows']
+    },
+    deep: {
+      intro: ['For spring, before guests, or when it’s been a while.', 'Everything in a regular clean, then the parts that normally get skipped: behind, under, inside and on top.'],
+      img: ['../../demos/cleaner/img/bathroom.jpg', 'A spotless bathroom with gleaming chrome taps and a clear glass shower screen'],
+      rooms: {
+        'Kitchen': ['Cupboard fronts and handles degreased', 'Extractor hood and tiles degreased', 'Inside microwave, kettle and toaster descaled', 'Behind and under movable appliances'],
+        'Bathrooms': ['Heavy limescale removed from glass and taps', 'Grout scrubbed, sealant cleaned', 'Extractor fan and light fittings dusted', 'Behind the toilet and around pipework'],
+        'Whole home': ['Skirting boards, doors and frames washed', 'Light switches and sockets wiped', 'Radiators, window sills and frames cleaned', 'Under beds and sofas hoovered']
+      },
+      not: ['Outside windows', 'Carpet steam cleaning (add as an extra)']
+    },
+    eot: {
+      intro: ['Cleaned to the inventory, so you get your deposit back.', 'Two cleaners, a checklist that matches what letting agents look for, and dated photos of every room when we’re done.'],
+      img: ['../../demos/cleaner/img/living.jpg', 'A spotless bay-windowed living room, ready for check-out'],
+      rooms: {
+        'Kitchen': ['Oven, hob and extractor deep cleaned (included)', 'Fridge freezer cleaned inside and out (included)', 'Inside every cupboard and drawer', 'Washing machine drawer and seals'],
+        'Bathrooms': ['Full descale of shower, bath, taps and glass', 'Grout and sealant scrubbed', 'Toilet cleaned inside, outside and behind', 'Cabinets cleaned inside'],
+        'Every room': ['Inside windows, sills and frames', 'Walls spot-cleaned, skirting and doors washed', 'Wardrobes and drawers inside', 'Carpets hoovered, hard floors washed', 'Photo report for your landlord or agent']
+      },
+      not: ['Carpet steam cleaning (add as an extra)', 'Rubbish removal or repairs']
+    },
+    builders: {
+      intro: ['When the work’s finished but the dust isn’t.', 'Fine plaster dust gets everywhere. We take it off every surface, top to bottom, with HEPA hoovers and two passes on the floors.'],
+      img: ['../../demos/cleaner/img/kitchen.jpg', 'A cleaner wiping the dust from a newly fitted white kitchen worktop'],
+      rooms: {
+        'Dust': ['Every surface, including high ledges and door tops', 'Light fittings, switches and sockets', 'Inside new cupboards, drawers and units', 'HEPA hoovering of floors, skirting and vents'],
+        'Marks & residue': ['Paint splashes and plaster spots removed from glass', 'Sticker, label and sealant residue lifted', 'New sanitaryware polished', 'Window frames and sills washed'],
+        'Floors': ['Hard floors washed twice', 'Carpets hoovered twice', 'Grout lines cleaned of cement haze']
+      },
+      not: ['Removal of builders’ rubble or waste', 'Outside windows']
+    }
+  };
+
+  const panelsEl = $('#panels');
+  panelsEl.innerHTML = Object.entries(INCLUDED).map(([k, d], i) => `
+    <div class="panel" role="tabpanel" id="p-${k}" aria-labelledby="t-${k}" tabindex="0" ${i ? 'hidden' : ''}>
+      <p class="panel-intro"><b>${d.intro[0]}</b>${d.intro[1]}</p>
+      <div class="rooms-list">
+        ${Object.entries(d.rooms).map(([room, items]) => `
+          <div><h3>${room}</h3><ul>${items.map((t) => `<li>${tickSvg}<span>${t}</span></li>`).join('')}</ul></div>`).join('')}
+        <div class="not"><h3>Not included</h3><ul>${d.not.map((t) => `<li>${crossSvg}<span>${t}</span></li>`).join('')}</ul></div>
+      </div>
+      <div class="panel-side">
+        <div class="panel-photo" style="position:relative"><img src="${d.img[0]}" width="1400" height="933" alt="${d.img[1]}" loading="lazy">${MOCK ? '<span class="photo-tag">Sample photo</span>' : ''}</div>
+      </div>
+      <div class="panel-foot">
+        <a class="btn btn-ink" href="#price" data-pick="${k}">${({regular:'Price a regular clean',deep:'Price a deep clean',eot:'Price an end-of-tenancy clean',builders:'Price an after-builders clean'})[k]}</a>
+        <p>${SERVICES[k].name} from £${SERVICES[k].base}${k === 'regular' ? ' a visit' : ''}.</p>
+      </div>
+    </div>`).join('');
+
+  const tabs = $$('[role="tab"]');
+  function selectTab(tab, focus) {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      $('#' + t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => selectTab(t));
+    t.addEventListener('keydown', (e) => {
+      let n = null;
+      if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+      if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (e.key === 'Home') n = tabs[0];
+      if (e.key === 'End') n = tabs[tabs.length - 1];
+      if (n) { e.preventDefault(); selectTab(n, true); }
+    });
+  });
+  panelsEl.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-pick]');
+    if (!a) return;
+    $('#s-' + a.dataset.pick).checked = true;
+    render();
+  });
+
+  /* ---------- postcode check ---------- */
+  $('#pc-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const msg = $('#pc-msg');
+    const v = $('#pc').value.trim().toUpperCase().replace(/\s+/g, ' ');
+    if (!v) { msg.className = 'pc-msg no'; msg.textContent = 'Pop your postcode in first.'; return; }
+    const m = v.match(/^([A-Z]{1,2})(\d{1,2})/);
+    const covered = m && ((m[1] === 'M' && Number(m[2]) <= 41) || (m[1] === 'SK' && Number(m[2]) <= 8) || (m[1] === 'WA' && [14, 15].includes(Number(m[2]))));
+    if (covered) { msg.className = 'pc-msg ok'; msg.textContent = `Yes, we cover ${m[1]}${m[2]}. Pick a slot from the price box above.`; }
+    else if (m) { msg.className = 'pc-msg no'; msg.textContent = `${m[1]}${m[2]} is just outside our patch, but call us: we sometimes stretch for end-of-tenancy jobs.`; }
+    else { msg.className = 'pc-msg no'; msg.textContent = 'That doesn’t look like a postcode. Try something like M21 9AB.'; }
+  });
+
+  /* ---------- today in hours ---------- */
+  const today = $(`.hours tr[data-day="${new Date().getDay()}"]`);
+  if (today) today.classList.add('today');
+})();
+</script>
+</body>
+</html>
